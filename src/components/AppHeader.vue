@@ -7,7 +7,7 @@
         <span class="block text-[22px] font-black tracking-[-0.03em]">DigitErgo</span>
         <span class="block text-xs font-normal text-base-content/60">by Bastard Keyboards</span>
       </a>
-      <a class="btn btn-outline btn-sm" href="#work">Buying for work?</a>
+      <a class="btn btn-outline btn-sm" href="#quote">Buying for work?</a>
     </div>
   </header>
 </template>
