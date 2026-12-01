@@ -39,14 +39,6 @@ const rows = [
 <template>
   <section id="boards" class="py-[52px]">
     <div class="mx-auto max-w-[960px] px-5">
-      <h2 class="mb-3.5 text-[clamp(26px,5vw,38px)] leading-[1.08] font-black tracking-[-0.025em]">
-        Which one is for me?
-      </h2>
-      <p class="mb-3.5 max-w-[62ch] text-base-content/60">
-        New to split keyboards? Start with the Charybdis. Want something compact for a small desk or
-        travel? Pick the Dilemma Trackball. Prices exclude VAT, one board per person, assembled and
-        ready to type on.
-      </p>
       <div
         class="mt-[22px] border-t-2 border-base-content"
         role="table"
