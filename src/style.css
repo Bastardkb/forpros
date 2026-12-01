@@ -4,9 +4,9 @@
   themes: false;
 }
 
-/* Light theme, based on the DigitErgo reference palette. */
+/* Light theme, based on the ErgoDigit reference palette. */
 @plugin "daisyui/theme" {
-  name: 'digitergo';
+  name: 'ErgoDigit';
   default: true;
   prefersdark: false;
   color-scheme: light;

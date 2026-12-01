@@ -31,7 +31,7 @@ function submit() {
   ].join('\n')
   window.location.href =
     'mailto:support@bastardkb.com?subject=' +
-    encodeURIComponent('DigitErgo quote request, ' + form.company) +
+    encodeURIComponent('ErgoDigit quote request, ' + form.company) +
     '&body=' +
     encodeURIComponent(body)
   status.value =
@@ -46,20 +46,8 @@ function submit() {
         Request a quote or invoice
       </h2>
       <p class="mb-3.5 max-w-[62ch] text-base-content/60">
-        We reply within one working day with a quote or a pro forma invoice.
+      Contact us for a quote.
       </p>
-
-      <div id="talk" class="mt-[18px] mb-2 max-w-[560px] border-2 border-base-content p-4">
-        <p class="mb-3">
-          <strong>Prefer to talk it through?</strong> Not sure which board fits, or ordering for a
-          team? Email us and a real person replies.
-        </p>
-        <a
-          class="btn btn-outline"
-          href="mailto:support@bastardkb.com?subject=Question%20about%20DigitErgo"
-          >Talk to us</a
-        >
-      </div>
 
       <form class="mt-[18px] max-w-[560px]" @submit.prevent="submit">
         <div class="grid grid-cols-1 gap-x-3.5 sm:grid-cols-2">

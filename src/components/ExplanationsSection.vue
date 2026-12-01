@@ -17,7 +17,7 @@ const ergonomics = [
 const features = [
   {
     title: 'Adjustable tenting',
-    text: 'Magnets raise the inner edges up to 30 degrees, and you can change the angle any time. Included.',
+    text: 'Magnets raise the inner edges up to 30 degrees, and you can change the angle any time.',
   },
   {
     title: 'Highly customizable firmware',
@@ -29,7 +29,7 @@ const features = [
   },
   {
     title: 'Palm rests',
-    text: 'A place to rest your palms between bursts of typing. Included.',
+    text: 'A place to rest your palms between bursts of typing.',
   },
 ]
 
@@ -72,7 +72,7 @@ const subheadClass =
 
       <h3 :class="subheadClass">Ergonomics</h3>
       <p class="mb-3.5 max-w-[62ch] text-base-content/60">
-        It is a normal keyboard cut in two. You place each half where your hand wants to be, instead
+        Our keyboards are cut in two. You place each half where your hand wants to be, instead
         of squeezing both hands together in front of you. Here is what changes for you.
       </p>
       <div
@@ -119,11 +119,14 @@ const subheadClass =
           alt="Reaching sideways for a mouse, next to a trackball under the thumb on a split keyboard"
         />
       </div>
-      <p class="mt-4 text-sm text-base-content/60">
-        In short: less twisting and reaching, and a more relaxed posture over a full workday. This is
-        about comfort and posture. DigitErgo keyboards are ergonomic office equipment, not medical
-        devices, and we make no medical claims.
-      </p>
+
+      <h3 :class="['mt-9', subheadClass]">Highly customizable</h3>
+      <div class="mt-[18px] border-t-2 border-base-content">
+        <div v-for="item in firmware" :key="item.title" :class="rowClass">
+          <h4 :class="rowTitleClass">{{ item.title }}</h4>
+          <p class="text-base-content/60">{{ item.text }}</p>
+        </div>
+      </div>
 
       <h3 :class="['mt-9', subheadClass]">Our technical features</h3>
       <div class="mt-[18px] border-t-2 border-base-content">
@@ -141,13 +144,6 @@ const subheadClass =
         </div>
       </div>
 
-      <h3 :class="['mt-9', subheadClass]">Firmware details</h3>
-      <div class="mt-[18px] border-t-2 border-base-content">
-        <div v-for="item in firmware" :key="item.title" :class="rowClass">
-          <h4 :class="rowTitleClass">{{ item.title }}</h4>
-          <p class="text-base-content/60">{{ item.text }}</p>
-        </div>
-      </div>
     </div>
   </section>
 </template>
