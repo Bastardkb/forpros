@@ -24,7 +24,14 @@ const rows = [
     charybdis: 'Yes',
   },
   { label: 'Key height', dilemma: 'Low-profile', charybdis: 'Standard height' },
-  { label: 'Tilt up with magnets', dilemma: 'Included', charybdis: 'Included' },
+  {
+    label: 'Keymaps',
+    dilemma: 'QWERTY, AZERTY, QWERTZ, Dvorak, Colemak, etc.',
+    charybdis: 'QWERTY, AZERTY, QWERTZ, Dvorak, Colemak, etc.',
+  },
+  { label: 'Connection', dilemma: 'USB-C', charybdis: 'USB-C' },
+  { label: 'Tenting up to 30 degrees', dilemma: 'Included', charybdis: 'Included' },
+  { label: 'Palm rests', dilemma: 'Included', charybdis: 'Included' },
   { label: 'Warranty', dilemma: '3 years', charybdis: '3 years' },
 ]
 </script>

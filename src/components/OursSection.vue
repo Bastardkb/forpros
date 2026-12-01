@@ -9,16 +9,20 @@ const items = [
     text: 'Keys line up with the way your fingers move, so they travel up and down instead of stretching sideways.',
   },
   {
-    title: 'Tilt the halves upward',
-    text: 'Magnets let you raise the inner edges to the angle that feels right, and change it any time. Included.',
+    title: 'Tenting up to 30 degrees',
+    text: 'Magnets let you raise the inner edges up to 30 degrees, and change the angle any time. Included.',
   },
   {
     title: 'Lighting on every key',
     text: 'Each key can light up in its own color. Included.',
   },
   {
-    title: 'Palm pads',
+    title: 'Palm rests',
     text: 'A place to rest your palms between bursts of typing.',
+  },
+  {
+    title: 'USB-C connection',
+    text: 'Connect each half with a single USB-C cable. No dongle, no charging and no batteries.',
   },
   {
     title: 'Make it yours',
