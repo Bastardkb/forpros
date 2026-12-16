@@ -1,42 +1,25 @@
 <script setup lang="ts">
-import { reactive, ref } from 'vue'
+const body = [
+  'Hi Quentin,',
+  'We would like to request a quote for a keyboard.',
+  '',
+  'Name: ',
+  'Email: ',
+  'Our Company: ',
+  'Our VAT number: ',
+  'Billing address: ',
+  'Keyboard (select from Charybdis or Dilemma MAX): ',
+  'Switches (select from tactile or linear): ',
+  'Additional notes: ',
+  '',
+  'Regards,',
+].join('\n')
 
-const form = reactive({
-  name: '',
-  email: '',
-  company: '',
-  vat: '',
-  address: '',
-  board: 'Dilemma Trackball',
-  layout: 'QWERTY',
-  notes: '',
-})
-
-const status = ref('')
-
-const labelClass = 'mb-3.5 block text-[15px] font-semibold'
-const fieldClass =
-  'mt-1.5 block w-full border-2 border-base-content bg-base-100 p-3 text-base text-base-content'
-
-function submit() {
-  const body = [
-    'Name: ' + form.name,
-    'Company: ' + form.company,
-    'VAT number: ' + form.vat,
-    'Billing address: ' + form.address,
-    'Keyboard: ' + form.board,
-    'Layout: ' + form.layout,
-    'Notes: ' + form.notes,
-    'Reply to: ' + form.email,
-  ].join('\n')
-  window.location.href =
-    'mailto:support@bastardkb.com?subject=' +
-    encodeURIComponent('ErgoDigit quote request, ' + form.company) +
-    '&body=' +
-    encodeURIComponent(body)
-  status.value =
-    'Your email app should open with the request filled in. If it doesn\u2019t, send the details to support@bastardkb.com.'
-}
+const mailto =
+  'mailto:support@bastardkb.com?subject=' +
+  encodeURIComponent('Quote request') +
+  '&body=' +
+  encodeURIComponent(body)
 </script>
 
 <template>
@@ -46,74 +29,10 @@ function submit() {
         Request a quote or invoice
       </h2>
       <p class="mb-3.5 max-w-[62ch] text-base-content/60">
-      Contact us for a quote.
+        Contact us for a quote.
       </p>
 
-      <form class="mt-[18px] max-w-[560px]" @submit.prevent="submit">
-        <div class="grid grid-cols-1 gap-x-3.5 sm:grid-cols-2">
-          <label :class="labelClass">
-            Your name
-            <input v-model="form.name" :class="fieldClass" name="name" required autocomplete="name" />
-          </label>
-          <label :class="labelClass">
-            Email
-            <input
-              v-model="form.email"
-              :class="fieldClass"
-              name="email"
-              type="email"
-              required
-              autocomplete="email"
-            />
-          </label>
-        </div>
-        <div class="grid grid-cols-1 gap-x-3.5 sm:grid-cols-2">
-          <label :class="labelClass">
-            Company
-            <input
-              v-model="form.company"
-              :class="fieldClass"
-              name="company"
-              required
-              autocomplete="organization"
-            />
-          </label>
-          <label :class="labelClass">
-            VAT number
-            <input v-model="form.vat" :class="fieldClass" name="vat" />
-          </label>
-        </div>
-        <label :class="labelClass">
-          Billing address
-          <textarea v-model="form.address" :class="fieldClass" name="address" rows="3"></textarea>
-        </label>
-        <div class="grid grid-cols-1 gap-x-3.5 sm:grid-cols-2">
-          <label :class="labelClass">
-            Keyboard
-            <select v-model="form.board" :class="fieldClass" name="board" id="board">
-              <option>Dilemma Trackball</option>
-              <option>Charybdis</option>
-              <option>Not sure yet</option>
-            </select>
-          </label>
-          <label :class="labelClass">
-            Layout
-            <select v-model="form.layout" :class="fieldClass" name="layout">
-              <option>QWERTY</option>
-              <option>AZERTY</option>
-              <option>QWERTZ</option>
-              <option>Dvorak</option>
-              <option>Colemak</option>
-            </select>
-          </label>
-        </div>
-        <label :class="labelClass">
-          Anything else (quantity, questions)
-          <textarea v-model="form.notes" :class="fieldClass" name="notes" rows="3"></textarea>
-        </label>
-        <button class="btn btn-neutral" type="submit">Prepare my request</button>
-        <div class="mt-3.5 font-semibold" role="status">{{ status }}</div>
-      </form>
+      <a class="btn btn-neutral mt-[18px]" :href="mailto">Request a quote</a>
     </div>
   </section>
 </template>
