@@ -3,8 +3,8 @@
 import charybdisImg from './assets/PXL_20241023_153055325-edit-3-1536x768.webp'
 import dilemmaImg from './assets/PXL_20260930_101952938-2-1536x521.webp'
 
-export const SITE_URL = 'https://digitsergo.com'
-export const SALES_EMAIL = 'sales@digitsergo.com'
+export const SITE_URL = 'https://digitergo.com'
+export const SALES_EMAIL = 'sales@digitergo.com'
 
 // Form service endpoint that receives JSON and forwards it to SALES_EMAIL
 // (for example Formspree or a small serverless function). Set in .env as VITE_QUOTE_ENDPOINT.
@@ -151,7 +151,7 @@ export const reviews: Review[] = [
 ]
 
 export const company = {
-  legalName: 'Quentin Lebastard / DigitsErgo',
+  legalName: 'Quentin Lebastard / DigitErgo',
   address: 'Dordrecht, The Netherlands',
   kvk: '78642329',
   vat: '',

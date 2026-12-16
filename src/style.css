@@ -4,9 +4,9 @@
   themes: false;
 }
 
-/* DigitsErgo: white, near-black, one green accent. Sharp corners, no shadows. */
+/* DigitErgo: white, near-black, one green accent. Sharp corners, no shadows. */
 @plugin "daisyui/theme" {
-  name: 'DigitsErgo';
+  name: 'DigitErgo';
   default: true;
   prefersdark: false;
   color-scheme: light;

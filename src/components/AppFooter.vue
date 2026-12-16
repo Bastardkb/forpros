@@ -6,7 +6,7 @@ import { company, legalLinks, SALES_EMAIL } from '../content'
   <footer class="border-t-[3px] border-base-content pt-8 pb-10 text-sm">
     <div class="wrap space-y-3">
       <p>
-        <strong class="font-display font-black">DigitsErgo</strong>
+        <strong class="font-display font-black">DigitErgo</strong>
         <span class="muted"> is operated by Bastard Keyboards.</span>
       </p>
       <p class="muted">
