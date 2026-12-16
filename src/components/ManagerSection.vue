@@ -19,6 +19,10 @@ const points = [
     text: 'Windows, macOS and Linux.',
   },
   {
+    title: 'Adaptation period',
+    text: 'About 2 weeks for the Dilemma Max, and about a month for the Charybdis.',
+  },
+  {
     title: 'Local-only customization',
     text: 'The computer sees a normal keyboard and mouse, with no drivers and no account. Keyboard customization can be done fully locally, and settings are saved on the keyboard itself.',
   },

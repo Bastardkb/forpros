@@ -5,7 +5,7 @@ import snipMouse from '../assets/snip3.webp'
 const benefits = [
   {
     title: 'Integrated mouse.',
-    text: 'A trackball sits right below your thumb. No more reaching to the side dozens of times an hour.',
+    text: 'A trackball sits directly in the keyboard. No more reaching to the side dozens of times an hour.',
   },
   {
     title: 'Split, so your shoulders stay open.',
