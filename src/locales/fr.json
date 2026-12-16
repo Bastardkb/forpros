@@ -7,6 +7,9 @@
     "name": "Français",
     "label": "Langue"
   },
+  "common": {
+    "comingSoon": "Bientôt disponible"
+  },
   "header": {
     "tagline": "Claviers ergonomiques pour les professionnels qui tapent toute la journée"
   },
@@ -35,7 +38,8 @@
     "madeInEu": "Fabriqué dans l'UE",
     "warranty": "Garantie 3 ans",
     "returns": "Retour sous 30 jours",
-    "payment": "Facture d'entreprise, carte ou virement"
+    "payment": "Facture d'entreprise, carte ou virement",
+    "noSoftware": "Aucun logiciel requis"
   },
   "shipping": {
     "cost": "Les frais de livraison sont calculés lors du paiement.",
@@ -99,25 +103,7 @@
     }
   },
   "reviews": {
-    "title": "Ce qu'en disent nos clients.",
-    "quoted": "« {text} »",
-    "items": {
-      "r1": {
-        "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-        "name": "Lorem Ipsum",
-        "role": "Dolor sit amet"
-      },
-      "r2": {
-        "quote": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
-        "name": "Dolor Sit",
-        "role": "Consectetur adipiscing"
-      },
-      "r3": {
-        "quote": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
-        "name": "Amet Consectetur",
-        "role": "Sed do eiusmod"
-      }
-    }
+    "title": "Ce qu'en disent nos clients."
   },
   "compare": {
     "title": "Comparez les claviers.",

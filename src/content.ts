@@ -8,6 +8,9 @@ export const BRAND = 'DigitErgo'
 export const SITE_URL = 'https://digitergo.com'
 export const SALES_EMAIL = 'sales@digitergo.com'
 
+// false = the Buy, Request a quote and Send request buttons show "Coming soon" and do nothing.
+export const SALES_OPEN = false
+
 // Form service endpoint that receives JSON and forwards it to SALES_EMAIL
 // (for example Formspree or a small serverless function). Set in .env as VITE_QUOTE_ENDPOINT.
 export const QUOTE_ENDPOINT: string = import.meta.env.VITE_QUOTE_ENDPOINT ?? ''
@@ -64,14 +67,14 @@ export const comparisonRows = [
   'tents',
 ] as const
 
-export const trust = ['madeInEu', 'warranty', 'returns', 'payment'] as const
+export const trust = ['madeInEu', 'warranty', 'returns', 'payment', 'noSoftware'] as const
 
 export const benefits = ['mouse', 'split', 'tented', 'custom', 'noInstall'] as const
 
 export const details = ['invoice', 'returns', 'layouts', 'os', 'adaptation', 'local'] as const
 
-// The section stays hidden while this list is empty.
-export const reviews = ['r1', 'r2', 'r3'] as const
+// WiserReview carousel shown in the reviews section.
+export const WISER_REVIEW_ID = '6b228361b6fc33dd87d75227'
 
 export const company = {
   legalName: 'Quentin Lebastard / DigitErgo',

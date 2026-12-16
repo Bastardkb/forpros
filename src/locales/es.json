@@ -7,6 +7,9 @@
     "name": "Español",
     "label": "Idioma"
   },
+  "common": {
+    "comingSoon": "Próximamente"
+  },
   "header": {
     "tagline": "Teclados ergonómicos para profesionales que escriben todo el día"
   },
@@ -35,7 +38,8 @@
     "madeInEu": "Fabricado en la UE",
     "warranty": "3 años de garantía",
     "returns": "Devolución en 30 días",
-    "payment": "Factura de empresa, tarjeta o transferencia"
+    "payment": "Factura de empresa, tarjeta o transferencia",
+    "noSoftware": "Sin software que instalar"
   },
   "shipping": {
     "cost": "El envío se calcula al pagar.",
@@ -99,25 +103,7 @@
     }
   },
   "reviews": {
-    "title": "Lo que dice la gente.",
-    "quoted": "«{text}»",
-    "items": {
-      "r1": {
-        "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-        "name": "Lorem Ipsum",
-        "role": "Dolor sit amet"
-      },
-      "r2": {
-        "quote": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
-        "name": "Dolor Sit",
-        "role": "Consectetur adipiscing"
-      },
-      "r3": {
-        "quote": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
-        "name": "Amet Consectetur",
-        "role": "Sed do eiusmod"
-      }
-    }
+    "title": "Lo que dice la gente."
   },
   "compare": {
     "title": "Compara los teclados.",

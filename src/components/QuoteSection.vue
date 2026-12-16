@@ -1,7 +1,14 @@
 <script setup lang="ts">
 import { reactive, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { boards, countries, QUOTE_ENDPOINT, SALES_EMAIL, type Board } from '../content'
+import {
+  boards,
+  countries,
+  QUOTE_ENDPOINT,
+  SALES_EMAIL,
+  SALES_OPEN,
+  type Board,
+} from '../content'
 
 const { t, locale } = useI18n()
 
@@ -33,6 +40,7 @@ const quantityOptions = [
 const status = ref<'idle' | 'sending' | 'sent' | 'error'>('idle')
 
 async function submit() {
+  if (!SALES_OPEN) return
   if (form.website) {
     status.value = 'sent'
     return
@@ -165,7 +173,10 @@ const field = 'input w-full'
           <input id="q-website" v-model="form.website" tabindex="-1" autocomplete="off" />
         </div>
         <div class="sm:col-span-2">
-          <button class="btn btn-primary" type="submit" :disabled="status === 'sending'">
+          <button v-if="!SALES_OPEN" class="btn btn-primary" type="submit" disabled>
+            {{ t('common.comingSoon') }}
+          </button>
+          <button v-else class="btn btn-primary" type="submit" :disabled="status === 'sending'">
             {{ status === 'sending' ? t('quote.sending') : t('quote.send') }}
           </button>
           <p v-if="status === 'error'" class="mt-3 text-sm text-error" role="alert">

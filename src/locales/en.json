@@ -7,6 +7,9 @@
     "name": "English",
     "label": "Language"
   },
+  "common": {
+    "comingSoon": "Coming soon"
+  },
   "header": {
     "tagline": "Ergonomic keyboards for professionals who type all day"
   },
@@ -21,7 +24,7 @@
     "dilemmaMax": {
       "forWho": "Your first split keyboard.",
       "description": "Low, flat keys that feel close to a laptop, so the switch is easy. A trackball sits right next to your index and middle fingers.",
-      "spec": "Wired USB-C · 56 keys · tents included · per-key RGB",
+      "spec": "Wired USB-C · 56 keys · tents included · transport case · per-key RGB",
       "alt": "Dilemma Max split keyboard with a red trackball on the right half"
     },
     "charybdis": {
@@ -35,7 +38,8 @@
     "madeInEu": "Made in the EU",
     "warranty": "3-year warranty",
     "returns": "30-day return",
-    "payment": "Company invoice, card or bank transfer"
+    "payment": "Company invoice, card or bank transfer",
+    "noSoftware": "No software needed"
   },
   "shipping": {
     "cost": "Shipping is calculated at checkout.",
@@ -99,25 +103,7 @@
     }
   },
   "reviews": {
-    "title": "What people say.",
-    "quoted": "“{text}”",
-    "items": {
-      "r1": {
-        "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-        "name": "Lorem Ipsum",
-        "role": "Dolor sit amet"
-      },
-      "r2": {
-        "quote": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
-        "name": "Dolor Sit",
-        "role": "Consectetur adipiscing"
-      },
-      "r3": {
-        "quote": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
-        "name": "Amet Consectetur",
-        "role": "Sed do eiusmod"
-      }
-    }
+    "title": "What people say."
   },
   "compare": {
     "title": "Compare the keyboards.",

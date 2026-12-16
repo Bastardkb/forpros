@@ -7,6 +7,9 @@
     "name": "Nederlands",
     "label": "Taal"
   },
+  "common": {
+    "comingSoon": "Binnenkort beschikbaar"
+  },
   "header": {
     "tagline": "Ergonomische toetsenborden voor professionals die de hele dag typen"
   },
@@ -35,7 +38,8 @@
     "madeInEu": "Gemaakt in de EU",
     "warranty": "3 jaar garantie",
     "returns": "30 dagen retour",
-    "payment": "Bedrijfsfactuur, kaart of bankoverschrijving"
+    "payment": "Bedrijfsfactuur, kaart of bankoverschrijving",
+    "noSoftware": "Geen software nodig"
   },
   "shipping": {
     "cost": "Verzendkosten worden berekend bij het afrekenen.",
@@ -99,25 +103,7 @@
     }
   },
   "reviews": {
-    "title": "Wat mensen zeggen.",
-    "quoted": "“{text}”",
-    "items": {
-      "r1": {
-        "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-        "name": "Lorem Ipsum",
-        "role": "Dolor sit amet"
-      },
-      "r2": {
-        "quote": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
-        "name": "Dolor Sit",
-        "role": "Consectetur adipiscing"
-      },
-      "r3": {
-        "quote": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
-        "name": "Amet Consectetur",
-        "role": "Sed do eiusmod"
-      }
-    }
+    "title": "Wat mensen zeggen."
   },
   "compare": {
     "title": "Vergelijk de toetsenborden.",

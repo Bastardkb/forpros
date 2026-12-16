@@ -7,6 +7,9 @@
     "name": "Deutsch",
     "label": "Sprache"
   },
+  "common": {
+    "comingSoon": "Demnächst verfügbar"
+  },
   "header": {
     "tagline": "Ergonomische Tastaturen für Profis, die den ganzen Tag tippen"
   },
@@ -35,7 +38,8 @@
     "madeInEu": "Hergestellt in der EU",
     "warranty": "3 Jahre Garantie",
     "returns": "30 Tage Rückgabe",
-    "payment": "Firmenrechnung, Karte oder Überweisung"
+    "payment": "Firmenrechnung, Karte oder Überweisung",
+    "noSoftware": "Keine Software nötig"
   },
   "shipping": {
     "cost": "Die Versandkosten werden an der Kasse berechnet.",
@@ -99,25 +103,7 @@
     }
   },
   "reviews": {
-    "title": "Was andere sagen.",
-    "quoted": "„{text}“",
-    "items": {
-      "r1": {
-        "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-        "name": "Lorem Ipsum",
-        "role": "Dolor sit amet"
-      },
-      "r2": {
-        "quote": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
-        "name": "Dolor Sit",
-        "role": "Consectetur adipiscing"
-      },
-      "r3": {
-        "quote": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
-        "name": "Amet Consectetur",
-        "role": "Sed do eiusmod"
-      }
-    }
+    "title": "Was andere sagen."
   },
   "compare": {
     "title": "Die Tastaturen im Vergleich.",

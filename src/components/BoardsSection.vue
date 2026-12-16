@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n'
-import { boards, trust, type Board } from '../content'
+import { boards, SALES_OPEN, trust, type Board } from '../content'
 import { useFormatPrice } from '../i18n'
 
 const { t } = useI18n()
@@ -55,7 +55,11 @@ function buyHref(board: Board) {
                   }}</span>
                 </div>
               </div>
+              <button v-if="!SALES_OPEN" class="btn btn-primary" type="button" disabled>
+                {{ t('common.comingSoon') }}
+              </button>
               <a
+                v-else
                 class="btn btn-primary"
                 :href="buyHref(board)"
                 :rel="keycapFor(board).stripeLink ? 'noopener' : undefined"
@@ -72,7 +76,10 @@ function buyHref(board: Board) {
       >
         <p class="font-semibold">{{ t('boards.several') }}</p>
         <div class="flex flex-wrap gap-3">
-          <a href="#quote" class="btn btn-neutral">{{ t('boards.requestQuote') }}</a>
+          <button v-if="!SALES_OPEN" class="btn btn-neutral" type="button" disabled>
+            {{ t('common.comingSoon') }}
+          </button>
+          <a v-else href="#quote" class="btn btn-neutral">{{ t('boards.requestQuote') }}</a>
         </div>
       </div>
 
