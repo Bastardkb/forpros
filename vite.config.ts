@@ -11,11 +11,12 @@ export default defineConfig({
   // Pages are separate HTML entries (see build.rollupOptions.input), not client-side routes.
   base: './',
   build: {
-    // Two pages: the landing page and the English-only terms page (served at /terms/).
+    // Three pages: the landing page, and the English-only terms (/terms/) and features (/features/) pages.
     rollupOptions: {
       input: {
         main: fileURLToPath(new URL('./index.html', import.meta.url)),
         terms: fileURLToPath(new URL('./terms/index.html', import.meta.url)),
+        features: fileURLToPath(new URL('./features/index.html', import.meta.url)),
       },
     },
   },

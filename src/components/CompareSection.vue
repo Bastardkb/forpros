@@ -42,6 +42,7 @@ const formatPrice = useFormatPrice()
           </tbody>
         </table>
       </div>
+      <a class="link mt-6 inline-block font-semibold" href="/features/">See all features →</a>
     </div>
   </section>
 </template>
