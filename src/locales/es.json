@@ -1,0 +1,273 @@
+{
+  "meta": {
+    "title": "DigitErgo: teclados ergonómicos con trackball integrado",
+    "description": "Teclados ergonómicos divididos con trackball integrado. Compra con factura de empresa o pide un presupuesto para tu equipo."
+  },
+  "language": {
+    "name": "Español",
+    "label": "Idioma"
+  },
+  "header": {
+    "tagline": "Teclados ergonómicos para profesionales que escriben todo el día"
+  },
+  "hero": {
+    "title": "Teclados ergonómicos con trackball integrado."
+  },
+  "boards": {
+    "exclVat": "sin IVA",
+    "buy": "Comprar {name}",
+    "several": "¿Varios teclados u opciones a medida?",
+    "requestQuote": "Pedir presupuesto",
+    "dilemmaMax": {
+      "forWho": "Tu primer teclado dividido.",
+      "description": "Teclas bajas y planas que se sienten como un portátil, para que el cambio sea fácil. Un trackball queda justo al lado de tus dedos índice y corazón.",
+      "spec": "Con cable USB-C · 56 teclas · soportes de inclinación incluidos · RGB por tecla",
+      "alt": "Teclado dividido Dilemma Max con un trackball rojo en la mitad derecha"
+    },
+    "charybdis": {
+      "forWho": "La configuración ergonómica completa.",
+      "description": "Teclas dispuestas en un cuenco curvo que sigue la longitud de tus dedos, con un trackball bajo el pulgar derecho. El teclado más cómodo que fabricamos.",
+      "spec": "Con cable USB-C · 56 teclas · soportes de inclinación incluidos · sin RGB",
+      "alt": "Teclado dividido Charybdis con un trackball rojo en la mitad derecha"
+    }
+  },
+  "trust": {
+    "madeInEu": "Fabricado en la UE",
+    "warranty": "3 años de garantía",
+    "returns": "Devolución en 30 días",
+    "payment": "Factura de empresa, tarjeta o transferencia"
+  },
+  "shipping": {
+    "cost": "El envío se calcula al pagar.",
+    "returns": "Tú pagas el envío de la devolución."
+  },
+  "benefits": {
+    "imgWrists": "Muñecas dobladas hacia los lados en un teclado normal, junto a muñecas rectas en un teclado dividido",
+    "imgMouse": "Estirar el brazo hacia un ratón, junto a un trackball bajo el pulgar",
+    "title": "Diseñado para tus manos, no para una máquina de escribir.",
+    "intro": "Un teclado plano y un ratón juntan tus manos y llevan tu brazo hacia un lado, todo el día. Esto las devuelve a donde quieren estar.",
+    "items": {
+      "mouse": {
+        "title": "Ratón integrado.",
+        "text": "Un trackball va directamente en el teclado. Se acabó estirar el brazo hacia un lado decenas de veces por hora."
+      },
+      "split": {
+        "title": "Dividido, para que tus hombros queden abiertos.",
+        "text": "Coloca cada mitad a la anchura de los hombros. Tus manos dejan de apretarse delante del pecho."
+      },
+      "tented": {
+        "title": "Inclinado, para que tus muñecas queden rectas.",
+        "text": "Eleva los bordes interiores y tus antebrazos dejan de girar en plano. Los soportes están incluidos y se quitan cuando quieras."
+      },
+      "custom": {
+        "title": "Personalización a fondo.",
+        "text": "Cambia la distribución para poner cada tecla donde quieras, y añade macros para los atajos que usas cada día."
+      },
+      "noInstall": {
+        "title": "Se configura con clics. Nada que instalar.",
+        "text": "Cambia las teclas en una página web y los ajustes se guardan en el teclado. También funciona en portátiles de empresa bloqueados."
+      }
+    }
+  },
+  "details": {
+    "title": "Detalles",
+    "items": {
+      "invoice": {
+        "title": "Factura y pago",
+        "text": "Paga ahora con tarjeta y recibe una factura con IVA por correo electrónico. O pide un presupuesto y paga con tarjeta o transferencia. Inversión del sujeto pasivo para empresas de la UE con un número de IVA válido."
+      },
+      "returns": {
+        "title": "Devoluciones y garantía",
+        "text": "Devolución en 30 días. 3 años de garantía en piezas y reparaciones. @:shipping.returns"
+      },
+      "layouts": {
+        "title": "Distribuciones",
+        "text": "QWERTY, AZERTY, QWERTZ, Dvorak y Colemak. Totalmente personalizable."
+      },
+      "os": {
+        "title": "Compatible con",
+        "text": "Windows, macOS y Linux."
+      },
+      "adaptation": {
+        "title": "Periodo de adaptación",
+        "text": "Unas 2 semanas para el Dilemma Max, y alrededor de un mes para el Charybdis."
+      },
+      "local": {
+        "title": "Personalización solo en local",
+        "text": "El ordenador ve un teclado y un ratón normales, sin drivers ni cuenta. La personalización del teclado se hace totalmente en local, y los ajustes se guardan en el propio teclado."
+      }
+    }
+  },
+  "reviews": {
+    "title": "Lo que dice la gente.",
+    "quoted": "«{text}»",
+    "items": {
+      "r1": {
+        "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "name": "Lorem Ipsum",
+        "role": "Dolor sit amet"
+      },
+      "r2": {
+        "quote": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "name": "Dolor Sit",
+        "role": "Consectetur adipiscing"
+      },
+      "r3": {
+        "quote": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+        "name": "Amet Consectetur",
+        "role": "Sed do eiusmod"
+      }
+    }
+  },
+  "compare": {
+    "title": "Compara los teclados.",
+    "feature": "Característica",
+    "price": "Precio",
+    "rows": {
+      "bestFor": {
+        "label": "Ideal para",
+        "dilemmaMax": "Tu primer teclado dividido",
+        "charybdis": "La configuración ergonómica completa"
+      },
+      "keyShape": {
+        "label": "Forma de las teclas",
+        "dilemmaMax": "Bajas y planas, como un portátil",
+        "charybdis": "Cuenco curvo que sigue tus dedos"
+      },
+      "keycaps": {
+        "label": "Teclas (keycaps)",
+        "dilemmaMax": "Planas con leyendas, o curvas sin leyendas",
+        "charybdis": "Curvas con leyendas, o curvas sin leyendas"
+      },
+      "trackball": {
+        "label": "Trackball",
+        "dilemmaMax": "Junto a tus dedos índice y corazón",
+        "charybdis": "Bajo tu pulgar derecho"
+      },
+      "keys": {
+        "label": "Teclas",
+        "dilemmaMax": "56",
+        "charybdis": "56"
+      },
+      "lighting": {
+        "label": "Iluminación",
+        "dilemmaMax": "RGB por tecla",
+        "charybdis": "Sin RGB"
+      },
+      "connection": {
+        "label": "Conexión",
+        "dilemmaMax": "Con cable USB-C",
+        "charybdis": "Con cable USB-C"
+      },
+      "tents": {
+        "label": "Soportes de inclinación",
+        "dilemmaMax": "Incluidos",
+        "charybdis": "Incluidos"
+      }
+    }
+  },
+  "about": {
+    "title": "Quién está detrás.",
+    "text": "Cada teclado se fabrica en los Países Bajos por el equipo de BKB. Llevamos años diseñando y vendiendo teclados divididos, y más de 5000 personas los usan y se ayudan en nuestra comunidad."
+  },
+  "quote": {
+    "title": "Pide un presupuesto.",
+    "intro": "Para varios teclados u opciones a medida. Respondemos en 2 días con un presupuesto y un enlace de pago. Paga con tarjeta o transferencia, y la factura se genera por ti.",
+    "orEmail": "O escribe a {email}.",
+    "sentTitle": "Gracias, hemos recibido tu solicitud.",
+    "sentText": "Te enviaremos el presupuesto a {email} en 2 días. ¿Tienes preguntas mientras tanto? Escribe a {sales}.",
+    "name": "Nombre completo",
+    "email": "Correo electrónico",
+    "company": "Empresa",
+    "optional": "(opcional)",
+    "country": "País",
+    "choose": "Elige…",
+    "keyboard": "Teclado",
+    "both": "Ambos",
+    "quantity": "Cantidad",
+    "fiveOrMore": "5 o más",
+    "phone": "Teléfono",
+    "notes": "Notas",
+    "notesPlaceholder": "Opciones a medida, distribuciones, dirección de entrega o plazo",
+    "website": "Sitio web",
+    "send": "Enviar solicitud",
+    "sending": "Enviando…",
+    "error": "No se pudo enviar tu solicitud. Envíala por correo a {email}."
+  },
+  "faq": {
+    "title": "Preguntas.",
+    "items": {
+      "payment": {
+        "q": "¿Cómo paga mi empresa?",
+        "a": "Compra un teclado con tarjeta y recibe al momento una factura con IVA por correo. Para varios teclados, pide un presupuesto: te lo enviamos en 2 días con un enlace de pago, y pagas con tarjeta o transferencia."
+      },
+      "vat": {
+        "q": "¿Los precios incluyen IVA?",
+        "a": "Los precios se muestran sin IVA. Esta página es solo para empresas."
+      },
+      "shipping": {
+        "q": "¿Cuánto cuesta el envío?",
+        "a": "@:shipping.cost"
+      },
+      "returns": {
+        "q": "¿Puedo devolverlo? ¿Quién paga el envío de la devolución?",
+        "a": "Sí, en un plazo de 30 días. @:shipping.returns"
+      },
+      "warranty": {
+        "q": "¿Qué cubre la garantía?",
+        "a": "Tres años en piezas y reparaciones. Escríbenos y lo reparamos o lo sustituimos."
+      },
+      "adaptation": {
+        "q": "¿Cuánto se tarda en acostumbrarse?",
+        "a": "Unas 2 semanas para el Dilemma Max, y alrededor de un mes para el Charybdis. Si no te funciona, tienes 30 días para devolverlo."
+      },
+      "lockedDown": {
+        "q": "¿Funciona en un portátil de empresa bloqueado?",
+        "a": "Sí. El ordenador ve un teclado y un ratón normales, sin drivers ni software que instalar. Cambias los ajustes en una página web y se guardan en el propio teclado."
+      },
+      "wireless": {
+        "q": "¿Es inalámbrico?",
+        "a": "No. Ambos teclados se conectan con un cable USB-C. No hay nada que cargar ni retraso, y el cable permite usarlo en portátiles con el Bluetooth desactivado."
+      },
+      "volume": {
+        "q": "¿Hacéis pedidos por volumen?",
+        "a": "Sí. Pide un presupuesto con el número de teclados y las opciones a medida que necesites, y respondemos en 2 días."
+      }
+    }
+  },
+  "footer": {
+    "operatedBy": "está gestionado por {operator}.",
+    "address": "Dordrecht, Países Bajos",
+    "registration": "{name}, {address}. KvK {kvk}",
+    "vat": "IVA {vat}",
+    "legal": {
+      "terms": "Condiciones",
+      "privacy": "Política de privacidad",
+      "returns": "Política de devoluciones"
+    }
+  },
+  "countries": {
+    "NL": "Países Bajos",
+    "BE": "Bélgica",
+    "DE": "Alemania",
+    "FR": "Francia",
+    "LU": "Luxemburgo",
+    "AT": "Austria",
+    "IE": "Irlanda",
+    "IT": "Italia",
+    "ES": "España",
+    "PT": "Portugal",
+    "DK": "Dinamarca",
+    "SE": "Suecia",
+    "FI": "Finlandia",
+    "PL": "Polonia",
+    "CZ": "Chequia",
+    "otherEu": "Otro país de la UE",
+    "GB": "Reino Unido",
+    "CH": "Suiza",
+    "NO": "Noruega",
+    "US": "Estados Unidos",
+    "CA": "Canadá",
+    "other": "Otro"
+  }
+}

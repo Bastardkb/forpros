@@ -1,0 +1,273 @@
+{
+  "meta": {
+    "title": "DigitErgo : claviers ergonomiques avec trackball intégré",
+    "description": "Claviers ergonomiques séparés avec trackball intégré. Achetez sur facture d'entreprise ou demandez un devis pour votre équipe."
+  },
+  "language": {
+    "name": "Français",
+    "label": "Langue"
+  },
+  "header": {
+    "tagline": "Claviers ergonomiques pour les professionnels qui tapent toute la journée"
+  },
+  "hero": {
+    "title": "Claviers ergonomiques avec trackball intégré."
+  },
+  "boards": {
+    "exclVat": "HT",
+    "buy": "Acheter le {name}",
+    "several": "Plusieurs claviers ou des options sur mesure ?",
+    "requestQuote": "Demander un devis",
+    "dilemmaMax": {
+      "forWho": "Votre premier clavier séparé.",
+      "description": "Des touches basses et plates, proches d'un ordinateur portable, pour une transition facile. Un trackball se trouve juste à côté de l'index et du majeur.",
+      "spec": "Filaire USB-C · 56 touches · supports d'inclinaison inclus · RGB par touche",
+      "alt": "Clavier séparé Dilemma Max avec un trackball rouge sur la moitié droite"
+    },
+    "charybdis": {
+      "forWho": "L'installation ergonomique complète.",
+      "description": "Des touches disposées dans un creux incurvé qui suit la longueur de vos doigts, avec un trackball sous le pouce droit. Le clavier le plus confortable que nous fabriquons.",
+      "spec": "Filaire USB-C · 56 touches · supports d'inclinaison inclus · sans RGB",
+      "alt": "Clavier séparé Charybdis avec un trackball rouge sur la moitié droite"
+    }
+  },
+  "trust": {
+    "madeInEu": "Fabriqué dans l'UE",
+    "warranty": "Garantie 3 ans",
+    "returns": "Retour sous 30 jours",
+    "payment": "Facture d'entreprise, carte ou virement"
+  },
+  "shipping": {
+    "cost": "Les frais de livraison sont calculés lors du paiement.",
+    "returns": "Les frais de retour sont à votre charge."
+  },
+  "benefits": {
+    "imgWrists": "Poignets pliés sur le côté sur un clavier classique, à côté de poignets droits sur un clavier séparé",
+    "imgMouse": "Bras tendu sur le côté vers une souris, à côté d'un trackball sous le pouce",
+    "title": "Conçu autour de vos mains, pas d'une machine à écrire.",
+    "intro": "Un clavier plat et une souris rapprochent vos mains et écartent votre bras sur le côté, toute la journée. Ce clavier les remet là où elles veulent être.",
+    "items": {
+      "mouse": {
+        "title": "Souris intégrée.",
+        "text": "Un trackball est intégré directement au clavier. Fini de tendre le bras sur le côté des dizaines de fois par heure."
+      },
+      "split": {
+        "title": "Séparé, pour garder les épaules ouvertes.",
+        "text": "Placez chaque moitié à la largeur des épaules. Vos mains ne se serrent plus devant votre poitrine."
+      },
+      "tented": {
+        "title": "Incliné, pour garder les poignets droits.",
+        "text": "Relevez les bords intérieurs et vos avant-bras n'ont plus à pivoter à plat. Les supports sont inclus et s'enlèvent quand vous voulez."
+      },
+      "custom": {
+        "title": "Entièrement personnalisable.",
+        "text": "Modifiez la disposition pour placer chaque touche où vous le souhaitez, et ajoutez des macros pour les raccourcis que vous utilisez tous les jours."
+      },
+      "noInstall": {
+        "title": "Configuré en quelques clics. Rien à installer.",
+        "text": "Modifiez les touches dans une page web et les réglages sont enregistrés sur le clavier. Fonctionne aussi sur les ordinateurs d'entreprise verrouillés."
+      }
+    }
+  },
+  "details": {
+    "title": "Détails",
+    "items": {
+      "invoice": {
+        "title": "Facture et paiement",
+        "text": "Payez par carte maintenant et recevez une facture avec TVA par e-mail. Ou demandez un devis et payez par carte ou virement. Autoliquidation pour les entreprises de l'UE avec un numéro de TVA valide."
+      },
+      "returns": {
+        "title": "Retours et garantie",
+        "text": "Retour sous 30 jours. Garantie 3 ans sur les pièces et les réparations. @:shipping.returns"
+      },
+      "layouts": {
+        "title": "Dispositions",
+        "text": "QWERTY, AZERTY, QWERTZ, Dvorak et Colemak. Entièrement personnalisable."
+      },
+      "os": {
+        "title": "Compatible avec",
+        "text": "Windows, macOS et Linux."
+      },
+      "adaptation": {
+        "title": "Période d'adaptation",
+        "text": "Environ 2 semaines pour le Dilemma Max, et environ un mois pour le Charybdis."
+      },
+      "local": {
+        "title": "Personnalisation 100 % locale",
+        "text": "L'ordinateur voit un clavier et une souris standard, sans pilote ni compte. La personnalisation du clavier se fait entièrement en local, et les réglages sont enregistrés sur le clavier lui-même."
+      }
+    }
+  },
+  "reviews": {
+    "title": "Ce qu'en disent nos clients.",
+    "quoted": "« {text} »",
+    "items": {
+      "r1": {
+        "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "name": "Lorem Ipsum",
+        "role": "Dolor sit amet"
+      },
+      "r2": {
+        "quote": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "name": "Dolor Sit",
+        "role": "Consectetur adipiscing"
+      },
+      "r3": {
+        "quote": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+        "name": "Amet Consectetur",
+        "role": "Sed do eiusmod"
+      }
+    }
+  },
+  "compare": {
+    "title": "Comparez les claviers.",
+    "feature": "Caractéristique",
+    "price": "Prix",
+    "rows": {
+      "bestFor": {
+        "label": "Idéal pour",
+        "dilemmaMax": "Votre premier clavier séparé",
+        "charybdis": "L'installation ergonomique complète"
+      },
+      "keyShape": {
+        "label": "Forme des touches",
+        "dilemmaMax": "Basses et plates, proches d'un portable",
+        "charybdis": "Creux incurvé qui suit vos doigts"
+      },
+      "keycaps": {
+        "label": "Capuchons",
+        "dilemmaMax": "Plats avec légendes, ou incurvés vierges",
+        "charybdis": "Incurvés avec légendes, ou incurvés vierges"
+      },
+      "trackball": {
+        "label": "Trackball",
+        "dilemmaMax": "À côté de l'index et du majeur",
+        "charybdis": "Sous le pouce droit"
+      },
+      "keys": {
+        "label": "Touches",
+        "dilemmaMax": "56",
+        "charybdis": "56"
+      },
+      "lighting": {
+        "label": "Éclairage",
+        "dilemmaMax": "RGB par touche",
+        "charybdis": "Sans RGB"
+      },
+      "connection": {
+        "label": "Connexion",
+        "dilemmaMax": "Filaire USB-C",
+        "charybdis": "Filaire USB-C"
+      },
+      "tents": {
+        "label": "Supports d'inclinaison",
+        "dilemmaMax": "Inclus",
+        "charybdis": "Inclus"
+      }
+    }
+  },
+  "about": {
+    "title": "Qui sommes-nous.",
+    "text": "Chaque clavier est fabriqué aux Pays-Bas par l'équipe derrière BKB. Nous concevons et vendons des claviers séparés depuis des années, et plus de 5 000 personnes les utilisent et s'entraident dans notre communauté."
+  },
+  "quote": {
+    "title": "Demander un devis.",
+    "intro": "Pour plusieurs claviers ou des options sur mesure. Nous répondons sous 2 jours avec un devis et un lien de paiement. Payez par carte ou virement, la facture est établie pour vous.",
+    "orEmail": "Ou écrivez à {email}.",
+    "sentTitle": "Merci, nous avons bien reçu votre demande.",
+    "sentText": "Nous enverrons votre devis à {email} sous 2 jours. Des questions d'ici là ? Écrivez à {sales}.",
+    "name": "Nom complet",
+    "email": "E-mail",
+    "company": "Entreprise",
+    "optional": "(facultatif)",
+    "country": "Pays",
+    "choose": "Choisir…",
+    "keyboard": "Clavier",
+    "both": "Les deux",
+    "quantity": "Quantité",
+    "fiveOrMore": "5 ou plus",
+    "phone": "Téléphone",
+    "notes": "Remarques",
+    "notesPlaceholder": "Options sur mesure, dispositions, adresse de livraison ou délai",
+    "website": "Site web",
+    "send": "Envoyer la demande",
+    "sending": "Envoi…",
+    "error": "Votre demande n'a pas pu être envoyée. Merci de l'envoyer par e-mail à {email}."
+  },
+  "faq": {
+    "title": "Questions.",
+    "items": {
+      "payment": {
+        "q": "Comment mon entreprise paie-t-elle ?",
+        "a": "Achetez un clavier par carte et recevez immédiatement une facture avec TVA par e-mail. Pour plusieurs claviers, demandez un devis : nous l'envoyons sous 2 jours avec un lien de paiement, et vous payez par carte ou virement."
+      },
+      "vat": {
+        "q": "Les prix sont-ils TTC ou HT ?",
+        "a": "Les prix sont affichés HT. Cette page s'adresse uniquement aux entreprises."
+      },
+      "shipping": {
+        "q": "Combien coûte la livraison ?",
+        "a": "@:shipping.cost"
+      },
+      "returns": {
+        "q": "Puis-je le retourner ? Qui paie le retour ?",
+        "a": "Oui, sous 30 jours. @:shipping.returns"
+      },
+      "warranty": {
+        "q": "Que couvre la garantie ?",
+        "a": "Trois ans sur les pièces et les réparations. Écrivez-nous et nous le réparons ou le remplaçons."
+      },
+      "adaptation": {
+        "q": "Combien de temps faut-il pour s'y habituer ?",
+        "a": "Environ 2 semaines pour le Dilemma Max, et environ un mois pour le Charybdis. Si cela ne vous convient pas, vous avez 30 jours pour le retourner."
+      },
+      "lockedDown": {
+        "q": "Fonctionne-t-il sur un ordinateur d'entreprise verrouillé ?",
+        "a": "Oui. L'ordinateur voit un clavier et une souris standard, sans pilote ni logiciel à installer. Vous modifiez les réglages dans une page web et ils sont enregistrés sur le clavier lui-même."
+      },
+      "wireless": {
+        "q": "Est-il sans fil ?",
+        "a": "Non. Les deux claviers se branchent avec un câble USB-C. Rien à recharger, aucune latence, et le câble permet de l'utiliser sur les portables où le Bluetooth est désactivé."
+      },
+      "volume": {
+        "q": "Proposez-vous des commandes en volume ?",
+        "a": "Oui. Demandez un devis avec le nombre de claviers et les éventuelles options sur mesure, et nous répondons sous 2 jours."
+      }
+    }
+  },
+  "footer": {
+    "operatedBy": "est exploité par {operator}.",
+    "address": "Dordrecht, Pays-Bas",
+    "registration": "{name}, {address}. KvK {kvk}",
+    "vat": "TVA {vat}",
+    "legal": {
+      "terms": "Conditions générales",
+      "privacy": "Politique de confidentialité",
+      "returns": "Politique de retour"
+    }
+  },
+  "countries": {
+    "NL": "Pays-Bas",
+    "BE": "Belgique",
+    "DE": "Allemagne",
+    "FR": "France",
+    "LU": "Luxembourg",
+    "AT": "Autriche",
+    "IE": "Irlande",
+    "IT": "Italie",
+    "ES": "Espagne",
+    "PT": "Portugal",
+    "DK": "Danemark",
+    "SE": "Suède",
+    "FI": "Finlande",
+    "PL": "Pologne",
+    "CZ": "Tchéquie",
+    "otherEu": "Autre pays de l'UE",
+    "GB": "Royaume-Uni",
+    "CH": "Suisse",
+    "NO": "Norvège",
+    "US": "États-Unis",
+    "CA": "Canada",
+    "other": "Autre"
+  }
+}

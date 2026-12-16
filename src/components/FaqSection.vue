@@ -1,22 +1,25 @@
 <script setup lang="ts">
+import { useI18n } from 'vue-i18n'
 import { faq } from '../content'
+
+const { t } = useI18n()
 </script>
 
 <template>
   <section id="faq" class="py-14">
     <div class="wrap">
-      <h2 class="h-section mb-6">Questions.</h2>
+      <h2 class="h-section mb-6">{{ t('faq.title') }}</h2>
       <div class="border-t-2 border-base-content">
-        <details v-for="item in faq" :key="item.q" class="group border-b border-base-300">
+        <details v-for="item in faq" :key="item" class="group border-b border-base-300">
           <summary
             class="flex cursor-pointer list-none items-center justify-between gap-4 py-4 font-semibold"
           >
-            {{ item.q }}
+            {{ t(`faq.items.${item}.q`) }}
             <span class="text-xl leading-none text-primary group-open:rotate-45" aria-hidden="true"
               >+</span
             >
           </summary>
-          <p class="muted max-w-[62ch] pb-4">{{ item.a }}</p>
+          <p class="muted max-w-[62ch] pb-4">{{ t(`faq.items.${item}.a`) }}</p>
         </details>
       </div>
     </div>

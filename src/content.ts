@@ -1,8 +1,10 @@
-// All page data and launch settings live here.
+// Page data and launch settings. All visible text lives in src/locales/<lang>.json;
+// the keys below decide which entries are shown and in what order.
 
 import charybdisImg from './assets/PXL_20241023_153055325-edit-3-1536x768.webp'
 import dilemmaImg from './assets/PXL_20260930_101952938-2-1536x521.webp'
 
+export const BRAND = 'DigitErgo'
 export const SITE_URL = 'https://digitergo.com'
 export const SALES_EMAIL = 'sales@digitergo.com'
 
@@ -12,222 +14,112 @@ export const QUOTE_ENDPOINT: string = import.meta.env.VITE_QUOTE_ENDPOINT ?? ''
 
 export interface Keycap {
   id: string
-  name: string
   swatch: string // CSS colour for the swatch
   stripeLink: string // Stripe Payment Link; empty = Buy falls back to the quote form
 }
 
 export interface Board {
   id: 'dilemma-max' | 'charybdis'
-  name: string
-  forWho: string
-  description: string
+  key: 'dilemmaMax' | 'charybdis' // text under boards.<key> in the locale files
+  name: string // product name, the same in every language
   priceExVat: number
-  spec: string[]
   img: string
-  alt: string
   keycaps: Keycap[]
 }
 
 export const boards: Board[] = [
   {
     id: 'dilemma-max',
+    key: 'dilemmaMax',
     name: 'Dilemma Max',
-    forWho: 'Your first split keyboard.',
-    description:
-      'Low, flat keys that feel close to a laptop, so the switch is easy. A trackball sits right next to your index and middle fingers.',
     priceExVat: 299,
-    spec: ['Wired USB-C', '56 keys', 'tents included', 'per-key RGB'],
     img: dilemmaImg,
-    alt: 'Dilemma Max split keyboard with a red trackball on the right half',
     keycaps: [
-      { id: 'a', name: 'Keycap option A', swatch: '#1a1a1a', stripeLink: '' },
-      { id: 'b', name: 'Keycap option B', swatch: '#e8e6e1', stripeLink: '' },
+      { id: 'a', swatch: '#1a1a1a', stripeLink: '' },
+      { id: 'b', swatch: '#e8e6e1', stripeLink: '' },
     ],
   },
   {
     id: 'charybdis',
+    key: 'charybdis',
     name: 'Charybdis',
-    forWho: 'The full ergonomic setup.',
-    description:
-      'Keys set in a curved bowl that follows the length of your fingers, with a trackball under your right thumb. The most comfortable board we make.',
     priceExVat: 399,
-    spec: ['Wired USB-C', '56 keys', 'tents included', 'no RGB'],
     img: charybdisImg,
-    alt: 'Charybdis split keyboard with a red trackball on the right half',
     keycaps: [
-      { id: 'a', name: 'Keycap option A', swatch: '#1a1a1a', stripeLink: '' },
-      { id: 'b', name: 'Keycap option B', swatch: '#e8e6e1', stripeLink: '' },
+      { id: 'a', swatch: '#1a1a1a', stripeLink: '' },
+      { id: 'b', swatch: '#e8e6e1', stripeLink: '' },
     ],
   },
 ]
 
-// Rows of the comparison table. Price is added from boards, so it stays in sync.
-export const comparison: {
-  label: string
-  values: Record<Board['id'], string>
-}[] = [
-  {
-    label: 'Best for',
-    values: {
-      'dilemma-max': 'Your first split keyboard',
-      charybdis: 'The full ergonomic setup',
-    },
-  },
-  {
-    label: 'Key shape',
-    values: {
-      'dilemma-max': 'Low and flat, close to a laptop',
-      charybdis: 'Curved bowl that follows your fingers',
-    },
-  },
-  {
-    label: 'Keycaps',
-    values: {
-      'dilemma-max': 'Flat with legends, or curved blank',
-      charybdis: 'Curved with legends, or curved blank',
-    },
-  },
-  {
-    label: 'Trackball',
-    values: {
-      'dilemma-max': 'Next to your index and middle fingers',
-      charybdis: 'Under your right thumb',
-    },
-  },
-  { label: 'Keys', values: { 'dilemma-max': '56', charybdis: '56' } },
-  {
-    label: 'Lighting',
-    values: { 'dilemma-max': 'Per-key RGB', charybdis: 'No RGB' },
-  },
-  {
-    label: 'Connection',
-    values: { 'dilemma-max': 'Wired USB-C', charybdis: 'Wired USB-C' },
-  },
-  {
-    label: 'Tents',
-    values: { 'dilemma-max': 'Included', charybdis: 'Included' },
-  },
-]
+// Rows of the comparison table (compare.rows.<key>). Price is added from boards, so it stays in sync.
+export const comparisonRows = [
+  'bestFor',
+  'keyShape',
+  'keycaps',
+  'trackball',
+  'keys',
+  'lighting',
+  'connection',
+  'tents',
+] as const
 
-export const trust = [
-  'Made in the EU',
-  '3-year warranty',
-  '30-day return',
-  'Company invoice, card or bank transfer',
-]
+export const trust = ['madeInEu', 'warranty', 'returns', 'payment'] as const
 
-export const shipping = {
-  cost: 'Shipping is calculated at checkout.',
-  returns: 'You pay the return shipping.',
-}
+export const benefits = ['mouse', 'split', 'tented', 'custom', 'noInstall'] as const
 
-export interface Review {
-  quote: string
-  name: string
-  role: string
-}
+export const details = ['invoice', 'returns', 'layouts', 'os', 'adaptation', 'local'] as const
 
 // The section stays hidden while this list is empty.
-export const reviews: Review[] = [
-  {
-    quote:
-      'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
-    name: 'Lorem Ipsum',
-    role: 'Dolor sit amet',
-  },
-  {
-    quote:
-      'Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
-    name: 'Dolor Sit',
-    role: 'Consectetur adipiscing',
-  },
-  {
-    quote:
-      'Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.',
-    name: 'Amet Consectetur',
-    role: 'Sed do eiusmod',
-  },
-]
+export const reviews = ['r1', 'r2', 'r3'] as const
 
 export const company = {
   legalName: 'Quentin Lebastard / DigitErgo',
-  address: 'Dordrecht, The Netherlands',
+  operator: 'Quentin Lebastard',
   kvk: '78642329',
   vat: '',
 }
 
 export const legalLinks = [
-  { label: 'Terms', href: '/terms' },
-  { label: 'Privacy policy', href: '/privacy' },
-  { label: 'Returns policy', href: '/returns' },
-]
+  { key: 'terms', href: '/terms' },
+  { key: 'privacy', href: '/privacy' },
+  { key: 'returns', href: '/returns' },
+] as const
 
 export const faq = [
-  {
-    q: 'How does my company pay?',
-    a: 'Buy one keyboard by card and get a VAT invoice by email right away. For several keyboards, request a quote: we send it within 2 days with a payment link, and you pay by card or bank transfer.',
-  },
-  {
-    q: 'Are prices with or without VAT?',
-    a: 'Prices are shown without VAT. This page is for businesses only.',
-  },
-  { q: 'How much is shipping?', a: shipping.cost },
-  {
-    q: 'Can I return it? Who pays return shipping?',
-    a: `Yes, within 30 days. ${shipping.returns}`,
-  },
-  {
-    q: 'What does the warranty cover?',
-    a: 'Three years on parts and repairs. Write to us and we fix or replace it.',
-  },
-  {
-    q: 'How long does it take to get used to?',
-    a: 'About 2 weeks for the Dilemma Max, and about a month for the Charybdis. If it does not work for you, you have 30 days to return it.',
-  },
-  {
-    q: 'Does it work on a locked-down company laptop?',
-    a: 'Yes. The computer sees a normal keyboard and mouse, with no driver or software to install. You change settings in a web page and they are saved on the keyboard itself.',
-  },
-  {
-    q: 'Is it wireless?',
-    a: 'No. Both keyboards connect with a USB-C cable. There is nothing to charge and no lag, and the cable keeps it working on laptops where Bluetooth is turned off.',
-  },
-  {
-    q: 'Do you offer volume orders?',
-    a: 'Yes. Request a quote with the number of keyboards and any custom options, and we reply within 2 days.',
-  },
-]
+  'payment',
+  'vat',
+  'shipping',
+  'returns',
+  'warranty',
+  'adaptation',
+  'lockedDown',
+  'wireless',
+  'volume',
+] as const
 
+// Country codes for the quote form (countries.<code>). The request sends the English name.
 export const countries = [
-  'Netherlands',
-  'Belgium',
-  'Germany',
-  'France',
-  'Luxembourg',
-  'Austria',
-  'Ireland',
-  'Italy',
-  'Spain',
-  'Portugal',
-  'Denmark',
-  'Sweden',
-  'Finland',
-  'Poland',
-  'Czechia',
-  'Other EU country',
-  'United Kingdom',
-  'Switzerland',
-  'Norway',
-  'United States',
-  'Canada',
-  'Other',
-]
-
-const eur = new Intl.NumberFormat('en-IE', {
-  style: 'currency',
-  currency: 'EUR',
-  maximumFractionDigits: 0,
-})
-
-export const formatPrice = (n: number) => eur.format(n)
+  'NL',
+  'BE',
+  'DE',
+  'FR',
+  'LU',
+  'AT',
+  'IE',
+  'IT',
+  'ES',
+  'PT',
+  'DK',
+  'SE',
+  'FI',
+  'PL',
+  'CZ',
+  'otherEu',
+  'GB',
+  'CH',
+  'NO',
+  'US',
+  'CA',
+  'other',
+] as const

@@ -1,0 +1,273 @@
+{
+  "meta": {
+    "title": "DigitErgo: ergonomic keyboards with integrated trackball",
+    "description": "Split ergonomic keyboards with a built-in trackball. Buy with a company invoice or request a quote for your team."
+  },
+  "language": {
+    "name": "English",
+    "label": "Language"
+  },
+  "header": {
+    "tagline": "Ergonomic keyboards for professionals who type all day"
+  },
+  "hero": {
+    "title": "Ergonomic keyboards with integrated trackball."
+  },
+  "boards": {
+    "exclVat": "excl. VAT",
+    "buy": "Buy {name}",
+    "several": "Several keyboards or custom options?",
+    "requestQuote": "Request a quote",
+    "dilemmaMax": {
+      "forWho": "Your first split keyboard.",
+      "description": "Low, flat keys that feel close to a laptop, so the switch is easy. A trackball sits right next to your index and middle fingers.",
+      "spec": "Wired USB-C · 56 keys · tents included · per-key RGB",
+      "alt": "Dilemma Max split keyboard with a red trackball on the right half"
+    },
+    "charybdis": {
+      "forWho": "The full ergonomic setup.",
+      "description": "Keys set in a curved bowl that follows the length of your fingers, with a trackball under your right thumb. The most comfortable board we make.",
+      "spec": "Wired USB-C · 56 keys · tents included · no RGB",
+      "alt": "Charybdis split keyboard with a red trackball on the right half"
+    }
+  },
+  "trust": {
+    "madeInEu": "Made in the EU",
+    "warranty": "3-year warranty",
+    "returns": "30-day return",
+    "payment": "Company invoice, card or bank transfer"
+  },
+  "shipping": {
+    "cost": "Shipping is calculated at checkout.",
+    "returns": "You pay the return shipping."
+  },
+  "benefits": {
+    "imgWrists": "Wrists bent sideways on a normal keyboard, next to straight wrists on a split keyboard",
+    "imgMouse": "Reaching sideways for a mouse, next to a trackball under the thumb",
+    "title": "Built around your hands, not a typewriter.",
+    "intro": "A flat keyboard and a mouse pull your hands together and your arm out to the side, all day. This puts them back where they want to be.",
+    "items": {
+      "mouse": {
+        "title": "Integrated mouse.",
+        "text": "A trackball sits directly in the keyboard. No more reaching to the side dozens of times an hour."
+      },
+      "split": {
+        "title": "Split, so your shoulders stay open.",
+        "text": "Put each half at shoulder width. Your hands stop crowding together in front of your chest."
+      },
+      "tented": {
+        "title": "Tented, so your wrists stay straight.",
+        "text": "Raise the inner edges and your forearms stop twisting flat. Tents are included and come off when you want."
+      },
+      "custom": {
+        "title": "Deep customization.",
+        "text": "Change the keymap to put any key where you want it, and add macros for the shortcuts you use every day."
+      },
+      "noInstall": {
+        "title": "Set up with clicks. Nothing to install.",
+        "text": "Change keys in a web page and the settings are saved on the keyboard. It also works on locked-down company laptops."
+      }
+    }
+  },
+  "details": {
+    "title": "Details",
+    "items": {
+      "invoice": {
+        "title": "Invoice and payment",
+        "text": "Pay by card now and get a VAT invoice by email. Or request a quote and pay by card or bank transfer. Reverse charge for EU businesses with a valid VAT number."
+      },
+      "returns": {
+        "title": "Returns and warranty",
+        "text": "30-day return. 3-year warranty on parts and repairs. @:shipping.returns"
+      },
+      "layouts": {
+        "title": "Layouts",
+        "text": "QWERTY, AZERTY, QWERTZ, Dvorak and Colemak. Can be fully customized."
+      },
+      "os": {
+        "title": "Works with",
+        "text": "Windows, macOS and Linux."
+      },
+      "adaptation": {
+        "title": "Adaptation period",
+        "text": "About 2 weeks for the Dilemma Max, and about a month for the Charybdis."
+      },
+      "local": {
+        "title": "Local-only customization",
+        "text": "The computer sees a normal keyboard and mouse, with no drivers and no account. Keyboard customization can be done fully locally, and settings are saved on the keyboard itself."
+      }
+    }
+  },
+  "reviews": {
+    "title": "What people say.",
+    "quoted": "“{text}”",
+    "items": {
+      "r1": {
+        "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "name": "Lorem Ipsum",
+        "role": "Dolor sit amet"
+      },
+      "r2": {
+        "quote": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "name": "Dolor Sit",
+        "role": "Consectetur adipiscing"
+      },
+      "r3": {
+        "quote": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+        "name": "Amet Consectetur",
+        "role": "Sed do eiusmod"
+      }
+    }
+  },
+  "compare": {
+    "title": "Compare the keyboards.",
+    "feature": "Feature",
+    "price": "Price",
+    "rows": {
+      "bestFor": {
+        "label": "Best for",
+        "dilemmaMax": "Your first split keyboard",
+        "charybdis": "The full ergonomic setup"
+      },
+      "keyShape": {
+        "label": "Key shape",
+        "dilemmaMax": "Low and flat, close to a laptop",
+        "charybdis": "Curved bowl that follows your fingers"
+      },
+      "keycaps": {
+        "label": "Keycaps",
+        "dilemmaMax": "Flat with legends, or curved blank",
+        "charybdis": "Curved with legends, or curved blank"
+      },
+      "trackball": {
+        "label": "Trackball",
+        "dilemmaMax": "Next to your index and middle fingers",
+        "charybdis": "Under your right thumb"
+      },
+      "keys": {
+        "label": "Keys",
+        "dilemmaMax": "56",
+        "charybdis": "56"
+      },
+      "lighting": {
+        "label": "Lighting",
+        "dilemmaMax": "Per-key RGB",
+        "charybdis": "No RGB"
+      },
+      "connection": {
+        "label": "Connection",
+        "dilemmaMax": "Wired USB-C",
+        "charybdis": "Wired USB-C"
+      },
+      "tents": {
+        "label": "Tents",
+        "dilemmaMax": "Included",
+        "charybdis": "Included"
+      }
+    }
+  },
+  "about": {
+    "title": "Who is behind this.",
+    "text": "Every keyboard is built in the Netherlands by the team behind BKB. We have designed and sold split keyboards for years, and more than 5,000 people use them and help each other in our community."
+  },
+  "quote": {
+    "title": "Request a quote.",
+    "intro": "For several keyboards or custom options. We reply within 2 days with a quote and a payment link. Pay by card or bank transfer, and the invoice is made for you.",
+    "orEmail": "Or email {email}.",
+    "sentTitle": "Thanks, we have your request.",
+    "sentText": "We will send your quote to {email} within 2 days. Questions in the meantime? Write to {sales}.",
+    "name": "Full name",
+    "email": "Email",
+    "company": "Company",
+    "optional": "(optional)",
+    "country": "Country",
+    "choose": "Choose…",
+    "keyboard": "Keyboard",
+    "both": "Both",
+    "quantity": "Quantity",
+    "fiveOrMore": "5 or more",
+    "phone": "Phone",
+    "notes": "Notes",
+    "notesPlaceholder": "Custom options, layouts, delivery address or deadline",
+    "website": "Website",
+    "send": "Send request",
+    "sending": "Sending…",
+    "error": "Your request could not be sent. Please email it to {email}."
+  },
+  "faq": {
+    "title": "Questions.",
+    "items": {
+      "payment": {
+        "q": "How does my company pay?",
+        "a": "Buy one keyboard by card and get a VAT invoice by email right away. For several keyboards, request a quote: we send it within 2 days with a payment link, and you pay by card or bank transfer."
+      },
+      "vat": {
+        "q": "Are prices with or without VAT?",
+        "a": "Prices are shown without VAT. This page is for businesses only."
+      },
+      "shipping": {
+        "q": "How much is shipping?",
+        "a": "@:shipping.cost"
+      },
+      "returns": {
+        "q": "Can I return it? Who pays return shipping?",
+        "a": "Yes, within 30 days. @:shipping.returns"
+      },
+      "warranty": {
+        "q": "What does the warranty cover?",
+        "a": "Three years on parts and repairs. Write to us and we fix or replace it."
+      },
+      "adaptation": {
+        "q": "How long does it take to get used to?",
+        "a": "About 2 weeks for the Dilemma Max, and about a month for the Charybdis. If it does not work for you, you have 30 days to return it."
+      },
+      "lockedDown": {
+        "q": "Does it work on a locked-down company laptop?",
+        "a": "Yes. The computer sees a normal keyboard and mouse, with no driver or software to install. You change settings in a web page and they are saved on the keyboard itself."
+      },
+      "wireless": {
+        "q": "Is it wireless?",
+        "a": "No. Both keyboards connect with a USB-C cable. There is nothing to charge and no lag, and the cable keeps it working on laptops where Bluetooth is turned off."
+      },
+      "volume": {
+        "q": "Do you offer volume orders?",
+        "a": "Yes. Request a quote with the number of keyboards and any custom options, and we reply within 2 days."
+      }
+    }
+  },
+  "footer": {
+    "operatedBy": "is operated by {operator}.",
+    "address": "Dordrecht, The Netherlands",
+    "registration": "{name}, {address}. KvK {kvk}",
+    "vat": "VAT {vat}",
+    "legal": {
+      "terms": "Terms",
+      "privacy": "Privacy policy",
+      "returns": "Returns policy"
+    }
+  },
+  "countries": {
+    "NL": "Netherlands",
+    "BE": "Belgium",
+    "DE": "Germany",
+    "FR": "France",
+    "LU": "Luxembourg",
+    "AT": "Austria",
+    "IE": "Ireland",
+    "IT": "Italy",
+    "ES": "Spain",
+    "PT": "Portugal",
+    "DK": "Denmark",
+    "SE": "Sweden",
+    "FI": "Finland",
+    "PL": "Poland",
+    "CZ": "Czechia",
+    "otherEu": "Other EU country",
+    "GB": "United Kingdom",
+    "CH": "Switzerland",
+    "NO": "Norway",
+    "US": "United States",
+    "CA": "Canada",
+    "other": "Other"
+  }
+}

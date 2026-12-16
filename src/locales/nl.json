@@ -1,0 +1,273 @@
+{
+  "meta": {
+    "title": "DigitErgo: ergonomische toetsenborden met geïntegreerde trackball",
+    "description": "Gesplitste ergonomische toetsenborden met ingebouwde trackball. Koop op factuur van je bedrijf of vraag een offerte aan voor je team."
+  },
+  "language": {
+    "name": "Nederlands",
+    "label": "Taal"
+  },
+  "header": {
+    "tagline": "Ergonomische toetsenborden voor professionals die de hele dag typen"
+  },
+  "hero": {
+    "title": "Ergonomische toetsenborden met geïntegreerde trackball."
+  },
+  "boards": {
+    "exclVat": "excl. btw",
+    "buy": "Koop {name}",
+    "several": "Meerdere toetsenborden of opties op maat?",
+    "requestQuote": "Vraag een offerte aan",
+    "dilemmaMax": {
+      "forWho": "Je eerste gesplitste toetsenbord.",
+      "description": "Lage, platte toetsen die aanvoelen als een laptop, dus overstappen is makkelijk. Een trackball zit vlak naast je wijs- en middelvinger.",
+      "spec": "Bedraad USB-C · 56 toetsen · tenting-steunen inbegrepen · RGB per toets",
+      "alt": "Dilemma Max gesplitst toetsenbord met een rode trackball op de rechterhelft"
+    },
+    "charybdis": {
+      "forWho": "De complete ergonomische opstelling.",
+      "description": "Toetsen in een gebogen kom die de lengte van je vingers volgt, met een trackball onder je rechterduim. Het comfortabelste toetsenbord dat we maken.",
+      "spec": "Bedraad USB-C · 56 toetsen · tenting-steunen inbegrepen · geen RGB",
+      "alt": "Charybdis gesplitst toetsenbord met een rode trackball op de rechterhelft"
+    }
+  },
+  "trust": {
+    "madeInEu": "Gemaakt in de EU",
+    "warranty": "3 jaar garantie",
+    "returns": "30 dagen retour",
+    "payment": "Bedrijfsfactuur, kaart of bankoverschrijving"
+  },
+  "shipping": {
+    "cost": "Verzendkosten worden berekend bij het afrekenen.",
+    "returns": "Je betaalt zelf de retourzending."
+  },
+  "benefits": {
+    "imgWrists": "Zijwaarts geknikte polsen op een gewoon toetsenbord, naast rechte polsen op een gesplitst toetsenbord",
+    "imgMouse": "Opzij reiken naar een muis, naast een trackball onder de duim",
+    "title": "Gebouwd rond je handen, niet rond een typemachine.",
+    "intro": "Een plat toetsenbord en een muis trekken je handen naar elkaar toe en je arm opzij, de hele dag. Dit zet ze terug waar ze willen zijn.",
+    "items": {
+      "mouse": {
+        "title": "Geïntegreerde muis.",
+        "text": "Een trackball zit direct in het toetsenbord. Niet meer tientallen keren per uur opzij reiken."
+      },
+      "split": {
+        "title": "Gesplitst, zodat je schouders open blijven.",
+        "text": "Zet elke helft op schouderbreedte. Je handen kruipen niet meer samen voor je borst."
+      },
+      "tented": {
+        "title": "Gekanteld, zodat je polsen recht blijven.",
+        "text": "Til de binnenranden op en je onderarmen hoeven niet meer plat te draaien. De steunen zijn inbegrepen en gaan eraf wanneer je wilt."
+      },
+      "custom": {
+        "title": "Volledig aan te passen.",
+        "text": "Pas de keymap aan om elke toets te zetten waar je wilt, en voeg macro's toe voor de sneltoetsen die je elke dag gebruikt."
+      },
+      "noInstall": {
+        "title": "Instellen met een paar klikken. Niets te installeren.",
+        "text": "Wijzig toetsen in een webpagina en de instellingen worden op het toetsenbord opgeslagen. Werkt ook op dichtgetimmerde bedrijfslaptops."
+      }
+    }
+  },
+  "details": {
+    "title": "Details",
+    "items": {
+      "invoice": {
+        "title": "Factuur en betaling",
+        "text": "Betaal nu met kaart en ontvang een btw-factuur per e-mail. Of vraag een offerte aan en betaal met kaart of bankoverschrijving. Btw verlegd voor EU-bedrijven met een geldig btw-nummer."
+      },
+      "returns": {
+        "title": "Retour en garantie",
+        "text": "30 dagen retour. 3 jaar garantie op onderdelen en reparaties. @:shipping.returns"
+      },
+      "layouts": {
+        "title": "Indelingen",
+        "text": "QWERTY, AZERTY, QWERTZ, Dvorak en Colemak. Volledig aan te passen."
+      },
+      "os": {
+        "title": "Werkt met",
+        "text": "Windows, macOS en Linux."
+      },
+      "adaptation": {
+        "title": "Gewenningsperiode",
+        "text": "Ongeveer 2 weken voor de Dilemma Max, en ongeveer een maand voor de Charybdis."
+      },
+      "local": {
+        "title": "Alleen lokaal aanpassen",
+        "text": "De computer ziet een gewoon toetsenbord en een muis, zonder drivers en zonder account. Het toetsenbord kan volledig lokaal worden aangepast, en de instellingen worden op het toetsenbord zelf opgeslagen."
+      }
+    }
+  },
+  "reviews": {
+    "title": "Wat mensen zeggen.",
+    "quoted": "“{text}”",
+    "items": {
+      "r1": {
+        "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "name": "Lorem Ipsum",
+        "role": "Dolor sit amet"
+      },
+      "r2": {
+        "quote": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "name": "Dolor Sit",
+        "role": "Consectetur adipiscing"
+      },
+      "r3": {
+        "quote": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+        "name": "Amet Consectetur",
+        "role": "Sed do eiusmod"
+      }
+    }
+  },
+  "compare": {
+    "title": "Vergelijk de toetsenborden.",
+    "feature": "Kenmerk",
+    "price": "Prijs",
+    "rows": {
+      "bestFor": {
+        "label": "Het best voor",
+        "dilemmaMax": "Je eerste gesplitste toetsenbord",
+        "charybdis": "De complete ergonomische opstelling"
+      },
+      "keyShape": {
+        "label": "Toetsvorm",
+        "dilemmaMax": "Laag en plat, zoals een laptop",
+        "charybdis": "Gebogen kom die je vingers volgt"
+      },
+      "keycaps": {
+        "label": "Keycaps",
+        "dilemmaMax": "Plat met opdruk, of gebogen zonder opdruk",
+        "charybdis": "Gebogen met opdruk, of gebogen zonder opdruk"
+      },
+      "trackball": {
+        "label": "Trackball",
+        "dilemmaMax": "Naast je wijs- en middelvinger",
+        "charybdis": "Onder je rechterduim"
+      },
+      "keys": {
+        "label": "Toetsen",
+        "dilemmaMax": "56",
+        "charybdis": "56"
+      },
+      "lighting": {
+        "label": "Verlichting",
+        "dilemmaMax": "RGB per toets",
+        "charybdis": "Geen RGB"
+      },
+      "connection": {
+        "label": "Aansluiting",
+        "dilemmaMax": "Bedraad USB-C",
+        "charybdis": "Bedraad USB-C"
+      },
+      "tents": {
+        "label": "Tenting-steunen",
+        "dilemmaMax": "Inbegrepen",
+        "charybdis": "Inbegrepen"
+      }
+    }
+  },
+  "about": {
+    "title": "Wie zit hierachter.",
+    "text": "Elk toetsenbord wordt in Nederland gebouwd door het team achter BKB. We ontwerpen en verkopen al jaren gesplitste toetsenborden, en meer dan 5.000 mensen gebruiken ze en helpen elkaar in onze community."
+  },
+  "quote": {
+    "title": "Vraag een offerte aan.",
+    "intro": "Voor meerdere toetsenborden of opties op maat. We reageren binnen 2 dagen met een offerte en een betaallink. Betaal met kaart of bankoverschrijving, en de factuur wordt voor je gemaakt.",
+    "orEmail": "Of mail naar {email}.",
+    "sentTitle": "Bedankt, we hebben je aanvraag ontvangen.",
+    "sentText": "We sturen je offerte binnen 2 dagen naar {email}. Vragen in de tussentijd? Schrijf naar {sales}.",
+    "name": "Volledige naam",
+    "email": "E-mail",
+    "company": "Bedrijf",
+    "optional": "(optioneel)",
+    "country": "Land",
+    "choose": "Kies…",
+    "keyboard": "Toetsenbord",
+    "both": "Beide",
+    "quantity": "Aantal",
+    "fiveOrMore": "5 of meer",
+    "phone": "Telefoon",
+    "notes": "Opmerkingen",
+    "notesPlaceholder": "Opties op maat, indelingen, afleveradres of deadline",
+    "website": "Website",
+    "send": "Aanvraag versturen",
+    "sending": "Versturen…",
+    "error": "Je aanvraag kon niet worden verstuurd. Mail hem naar {email}."
+  },
+  "faq": {
+    "title": "Vragen.",
+    "items": {
+      "payment": {
+        "q": "Hoe betaalt mijn bedrijf?",
+        "a": "Koop één toetsenbord met kaart en ontvang direct een btw-factuur per e-mail. Voor meerdere toetsenborden vraag je een offerte aan: we sturen die binnen 2 dagen met een betaallink, en je betaalt met kaart of bankoverschrijving."
+      },
+      "vat": {
+        "q": "Zijn de prijzen met of zonder btw?",
+        "a": "Prijzen worden zonder btw getoond. Deze pagina is alleen voor bedrijven."
+      },
+      "shipping": {
+        "q": "Wat kost verzending?",
+        "a": "@:shipping.cost"
+      },
+      "returns": {
+        "q": "Kan ik het terugsturen? Wie betaalt de retourzending?",
+        "a": "Ja, binnen 30 dagen. @:shipping.returns"
+      },
+      "warranty": {
+        "q": "Wat dekt de garantie?",
+        "a": "Drie jaar op onderdelen en reparaties. Schrijf ons en we repareren of vervangen het."
+      },
+      "adaptation": {
+        "q": "Hoe lang duurt het om eraan te wennen?",
+        "a": "Ongeveer 2 weken voor de Dilemma Max, en ongeveer een maand voor de Charybdis. Werkt het niet voor je, dan heb je 30 dagen om het terug te sturen."
+      },
+      "lockedDown": {
+        "q": "Werkt het op een dichtgetimmerde bedrijfslaptop?",
+        "a": "Ja. De computer ziet een gewoon toetsenbord en een muis, zonder driver of software om te installeren. Je wijzigt instellingen in een webpagina en ze worden op het toetsenbord zelf opgeslagen."
+      },
+      "wireless": {
+        "q": "Is het draadloos?",
+        "a": "Nee. Beide toetsenborden worden aangesloten met een USB-C-kabel. Er valt niets op te laden en er is geen vertraging, en dankzij de kabel werkt het ook op laptops waar Bluetooth is uitgeschakeld."
+      },
+      "volume": {
+        "q": "Bieden jullie grotere bestellingen aan?",
+        "a": "Ja. Vraag een offerte aan met het aantal toetsenborden en eventuele opties op maat, en we reageren binnen 2 dagen."
+      }
+    }
+  },
+  "footer": {
+    "operatedBy": "wordt beheerd door {operator}.",
+    "address": "Dordrecht, Nederland",
+    "registration": "{name}, {address}. KvK {kvk}",
+    "vat": "btw {vat}",
+    "legal": {
+      "terms": "Voorwaarden",
+      "privacy": "Privacybeleid",
+      "returns": "Retourbeleid"
+    }
+  },
+  "countries": {
+    "NL": "Nederland",
+    "BE": "België",
+    "DE": "Duitsland",
+    "FR": "Frankrijk",
+    "LU": "Luxemburg",
+    "AT": "Oostenrijk",
+    "IE": "Ierland",
+    "IT": "Italië",
+    "ES": "Spanje",
+    "PT": "Portugal",
+    "DK": "Denemarken",
+    "SE": "Zweden",
+    "FI": "Finland",
+    "PL": "Polen",
+    "CZ": "Tsjechië",
+    "otherEu": "Ander EU-land",
+    "GB": "Verenigd Koninkrijk",
+    "CH": "Zwitserland",
+    "NO": "Noorwegen",
+    "US": "Verenigde Staten",
+    "CA": "Canada",
+    "other": "Anders"
+  }
+}

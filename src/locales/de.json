@@ -1,0 +1,273 @@
+{
+  "meta": {
+    "title": "DigitErgo: ergonomische Tastaturen mit integriertem Trackball",
+    "description": "Geteilte ergonomische Tastaturen mit eingebautem Trackball. Kaufen Sie auf Firmenrechnung oder fordern Sie ein Angebot für Ihr Team an."
+  },
+  "language": {
+    "name": "Deutsch",
+    "label": "Sprache"
+  },
+  "header": {
+    "tagline": "Ergonomische Tastaturen für Profis, die den ganzen Tag tippen"
+  },
+  "hero": {
+    "title": "Ergonomische Tastaturen mit integriertem Trackball."
+  },
+  "boards": {
+    "exclVat": "zzgl. MwSt.",
+    "buy": "{name} kaufen",
+    "several": "Mehrere Tastaturen oder individuelle Optionen?",
+    "requestQuote": "Angebot anfordern",
+    "dilemmaMax": {
+      "forWho": "Ihre erste geteilte Tastatur.",
+      "description": "Flache, niedrige Tasten, die sich fast wie ein Laptop anfühlen, damit der Umstieg leichtfällt. Ein Trackball sitzt direkt neben Zeige- und Mittelfinger.",
+      "spec": "Kabelgebunden USB-C · 56 Tasten · Tenting-Füße inklusive · RGB pro Taste",
+      "alt": "Geteilte Tastatur Dilemma Max mit rotem Trackball auf der rechten Hälfte"
+    },
+    "charybdis": {
+      "forWho": "Das komplette ergonomische Setup.",
+      "description": "Tasten in einer gewölbten Mulde, die der Länge Ihrer Finger folgt, mit einem Trackball unter dem rechten Daumen. Die bequemste Tastatur, die wir bauen.",
+      "spec": "Kabelgebunden USB-C · 56 Tasten · Tenting-Füße inklusive · kein RGB",
+      "alt": "Geteilte Tastatur Charybdis mit rotem Trackball auf der rechten Hälfte"
+    }
+  },
+  "trust": {
+    "madeInEu": "Hergestellt in der EU",
+    "warranty": "3 Jahre Garantie",
+    "returns": "30 Tage Rückgabe",
+    "payment": "Firmenrechnung, Karte oder Überweisung"
+  },
+  "shipping": {
+    "cost": "Die Versandkosten werden an der Kasse berechnet.",
+    "returns": "Die Kosten für den Rückversand tragen Sie."
+  },
+  "benefits": {
+    "imgWrists": "Seitlich abgeknickte Handgelenke auf einer normalen Tastatur, daneben gerade Handgelenke auf einer geteilten Tastatur",
+    "imgMouse": "Seitliches Greifen nach der Maus, daneben ein Trackball unter dem Daumen",
+    "title": "Für Ihre Hände gebaut, nicht für eine Schreibmaschine.",
+    "intro": "Eine flache Tastatur und eine Maus ziehen Ihre Hände zusammen und Ihren Arm zur Seite, den ganzen Tag. Das bringt sie dorthin zurück, wo sie hingehören.",
+    "items": {
+      "mouse": {
+        "title": "Integrierte Maus.",
+        "text": "Ein Trackball sitzt direkt in der Tastatur. Kein seitliches Greifen mehr, dutzende Male pro Stunde."
+      },
+      "split": {
+        "title": "Geteilt, damit Ihre Schultern offen bleiben.",
+        "text": "Stellen Sie jede Hälfte auf Schulterbreite. Ihre Hände drängen sich nicht mehr vor der Brust zusammen."
+      },
+      "tented": {
+        "title": "Angewinkelt, damit Ihre Handgelenke gerade bleiben.",
+        "text": "Heben Sie die Innenkanten an, und Ihre Unterarme müssen sich nicht mehr flach verdrehen. Die Füße sind inklusive und lassen sich jederzeit abnehmen."
+      },
+      "custom": {
+        "title": "Umfassend anpassbar.",
+        "text": "Ändern Sie die Tastenbelegung, um jede Taste dorthin zu legen, wo Sie sie wollen, und fügen Sie Makros für Ihre täglichen Tastenkürzel hinzu."
+      },
+      "noInstall": {
+        "title": "Mit ein paar Klicks eingerichtet. Nichts zu installieren.",
+        "text": "Ändern Sie Tasten auf einer Webseite, die Einstellungen werden auf der Tastatur gespeichert. Funktioniert auch auf abgesicherten Firmenlaptops."
+      }
+    }
+  },
+  "details": {
+    "title": "Details",
+    "items": {
+      "invoice": {
+        "title": "Rechnung und Zahlung",
+        "text": "Jetzt per Karte zahlen und eine Rechnung mit MwSt. per E-Mail erhalten. Oder ein Angebot anfordern und per Karte oder Überweisung zahlen. Reverse-Charge für EU-Unternehmen mit gültiger USt-IdNr."
+      },
+      "returns": {
+        "title": "Rückgabe und Garantie",
+        "text": "30 Tage Rückgabe. 3 Jahre Garantie auf Teile und Reparaturen. @:shipping.returns"
+      },
+      "layouts": {
+        "title": "Layouts",
+        "text": "QWERTY, AZERTY, QWERTZ, Dvorak und Colemak. Vollständig anpassbar."
+      },
+      "os": {
+        "title": "Funktioniert mit",
+        "text": "Windows, macOS und Linux."
+      },
+      "adaptation": {
+        "title": "Eingewöhnungszeit",
+        "text": "Etwa 2 Wochen für die Dilemma Max und etwa einen Monat für die Charybdis."
+      },
+      "local": {
+        "title": "Anpassung nur lokal",
+        "text": "Der Computer erkennt eine normale Tastatur und Maus, ohne Treiber und ohne Konto. Die Tastatur lässt sich vollständig lokal anpassen, und die Einstellungen werden auf der Tastatur selbst gespeichert."
+      }
+    }
+  },
+  "reviews": {
+    "title": "Was andere sagen.",
+    "quoted": "„{text}“",
+    "items": {
+      "r1": {
+        "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "name": "Lorem Ipsum",
+        "role": "Dolor sit amet"
+      },
+      "r2": {
+        "quote": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "name": "Dolor Sit",
+        "role": "Consectetur adipiscing"
+      },
+      "r3": {
+        "quote": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+        "name": "Amet Consectetur",
+        "role": "Sed do eiusmod"
+      }
+    }
+  },
+  "compare": {
+    "title": "Die Tastaturen im Vergleich.",
+    "feature": "Merkmal",
+    "price": "Preis",
+    "rows": {
+      "bestFor": {
+        "label": "Ideal für",
+        "dilemmaMax": "Ihre erste geteilte Tastatur",
+        "charybdis": "Das komplette ergonomische Setup"
+      },
+      "keyShape": {
+        "label": "Tastenform",
+        "dilemmaMax": "Niedrig und flach, wie ein Laptop",
+        "charybdis": "Gewölbte Mulde, die Ihren Fingern folgt"
+      },
+      "keycaps": {
+        "label": "Tastenkappen",
+        "dilemmaMax": "Flach mit Beschriftung oder gewölbt ohne Beschriftung",
+        "charybdis": "Gewölbt mit Beschriftung oder gewölbt ohne Beschriftung"
+      },
+      "trackball": {
+        "label": "Trackball",
+        "dilemmaMax": "Neben Zeige- und Mittelfinger",
+        "charybdis": "Unter dem rechten Daumen"
+      },
+      "keys": {
+        "label": "Tasten",
+        "dilemmaMax": "56",
+        "charybdis": "56"
+      },
+      "lighting": {
+        "label": "Beleuchtung",
+        "dilemmaMax": "RGB pro Taste",
+        "charybdis": "Kein RGB"
+      },
+      "connection": {
+        "label": "Anschluss",
+        "dilemmaMax": "Kabelgebunden USB-C",
+        "charybdis": "Kabelgebunden USB-C"
+      },
+      "tents": {
+        "label": "Tenting-Füße",
+        "dilemmaMax": "Inklusive",
+        "charybdis": "Inklusive"
+      }
+    }
+  },
+  "about": {
+    "title": "Wer dahintersteht.",
+    "text": "Jede Tastatur wird in den Niederlanden vom Team hinter BKB gebaut. Wir entwickeln und verkaufen seit Jahren geteilte Tastaturen, und mehr als 5.000 Menschen nutzen sie und helfen sich gegenseitig in unserer Community."
+  },
+  "quote": {
+    "title": "Angebot anfordern.",
+    "intro": "Für mehrere Tastaturen oder individuelle Optionen. Wir antworten innerhalb von 2 Tagen mit einem Angebot und einem Zahlungslink. Zahlen Sie per Karte oder Überweisung, die Rechnung wird für Sie erstellt.",
+    "orEmail": "Oder schreiben Sie an {email}.",
+    "sentTitle": "Danke, Ihre Anfrage ist eingegangen.",
+    "sentText": "Wir senden Ihr Angebot innerhalb von 2 Tagen an {email}. Fragen in der Zwischenzeit? Schreiben Sie an {sales}.",
+    "name": "Vollständiger Name",
+    "email": "E-Mail",
+    "company": "Firma",
+    "optional": "(optional)",
+    "country": "Land",
+    "choose": "Auswählen…",
+    "keyboard": "Tastatur",
+    "both": "Beide",
+    "quantity": "Anzahl",
+    "fiveOrMore": "5 oder mehr",
+    "phone": "Telefon",
+    "notes": "Anmerkungen",
+    "notesPlaceholder": "Individuelle Optionen, Layouts, Lieferadresse oder Termin",
+    "website": "Website",
+    "send": "Anfrage senden",
+    "sending": "Wird gesendet…",
+    "error": "Ihre Anfrage konnte nicht gesendet werden. Bitte schicken Sie sie per E-Mail an {email}."
+  },
+  "faq": {
+    "title": "Fragen.",
+    "items": {
+      "payment": {
+        "q": "Wie bezahlt mein Unternehmen?",
+        "a": "Kaufen Sie eine Tastatur per Karte und erhalten Sie sofort eine Rechnung mit MwSt. per E-Mail. Für mehrere Tastaturen fordern Sie ein Angebot an: Wir senden es innerhalb von 2 Tagen mit einem Zahlungslink, und Sie zahlen per Karte oder Überweisung."
+      },
+      "vat": {
+        "q": "Sind die Preise mit oder ohne MwSt.?",
+        "a": "Die Preise werden ohne MwSt. angezeigt. Diese Seite richtet sich nur an Unternehmen."
+      },
+      "shipping": {
+        "q": "Was kostet der Versand?",
+        "a": "@:shipping.cost"
+      },
+      "returns": {
+        "q": "Kann ich sie zurückgeben? Wer zahlt den Rückversand?",
+        "a": "Ja, innerhalb von 30 Tagen. @:shipping.returns"
+      },
+      "warranty": {
+        "q": "Was deckt die Garantie ab?",
+        "a": "Drei Jahre auf Teile und Reparaturen. Schreiben Sie uns, und wir reparieren oder ersetzen sie."
+      },
+      "adaptation": {
+        "q": "Wie lange dauert die Eingewöhnung?",
+        "a": "Etwa 2 Wochen für die Dilemma Max und etwa einen Monat für die Charybdis. Wenn es für Sie nicht passt, haben Sie 30 Tage Zeit für die Rückgabe."
+      },
+      "lockedDown": {
+        "q": "Funktioniert sie auf einem abgesicherten Firmenlaptop?",
+        "a": "Ja. Der Computer erkennt eine normale Tastatur und Maus, ohne Treiber oder Software zum Installieren. Sie ändern die Einstellungen auf einer Webseite, und sie werden auf der Tastatur selbst gespeichert."
+      },
+      "wireless": {
+        "q": "Ist sie kabellos?",
+        "a": "Nein. Beide Tastaturen werden mit einem USB-C-Kabel angeschlossen. Nichts muss geladen werden, es gibt keine Verzögerung, und dank Kabel funktioniert sie auch auf Laptops, auf denen Bluetooth deaktiviert ist."
+      },
+      "volume": {
+        "q": "Bieten Sie Großbestellungen an?",
+        "a": "Ja. Fordern Sie ein Angebot mit der Anzahl der Tastaturen und eventuellen individuellen Optionen an, und wir antworten innerhalb von 2 Tagen."
+      }
+    }
+  },
+  "footer": {
+    "operatedBy": "wird betrieben von {operator}.",
+    "address": "Dordrecht, Niederlande",
+    "registration": "{name}, {address}. KvK {kvk}",
+    "vat": "USt-IdNr. {vat}",
+    "legal": {
+      "terms": "AGB",
+      "privacy": "Datenschutzerklärung",
+      "returns": "Rückgaberichtlinie"
+    }
+  },
+  "countries": {
+    "NL": "Niederlande",
+    "BE": "Belgien",
+    "DE": "Deutschland",
+    "FR": "Frankreich",
+    "LU": "Luxemburg",
+    "AT": "Österreich",
+    "IE": "Irland",
+    "IT": "Italien",
+    "ES": "Spanien",
+    "PT": "Portugal",
+    "DK": "Dänemark",
+    "SE": "Schweden",
+    "FI": "Finnland",
+    "PL": "Polen",
+    "CZ": "Tschechien",
+    "otherEu": "Anderes EU-Land",
+    "GB": "Vereinigtes Königreich",
+    "CH": "Schweiz",
+    "NO": "Norwegen",
+    "US": "Vereinigte Staaten",
+    "CA": "Kanada",
+    "other": "Anderes"
+  }
+}

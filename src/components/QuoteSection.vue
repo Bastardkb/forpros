@@ -1,18 +1,34 @@
 <script setup lang="ts">
 import { reactive, ref } from 'vue'
-import { countries, QUOTE_ENDPOINT, SALES_EMAIL } from '../content'
+import { useI18n } from 'vue-i18n'
+import { boards, countries, QUOTE_ENDPOINT, SALES_EMAIL, type Board } from '../content'
+
+const { t, locale } = useI18n()
 
 const form = reactive({
   name: '',
   email: '',
   company: '',
   phone: '',
-  country: '',
+  country: '', // country code, see countries in content.ts
   keyboard: 'Charybdis',
   quantity: '1',
   notes: '',
   website: '', // honeypot: bots fill it, people never see it
 })
+
+// Option values are what sales receives, so they stay the same in every language.
+const boardName = (id: Board['id']) => boards.find((b) => b.id === id)!.name
+const keyboardOptions = [
+  { value: boardName('charybdis'), label: () => boardName('charybdis') },
+  { value: boardName('dilemma-max'), label: () => boardName('dilemma-max') },
+  { value: 'Both', label: () => t('quote.both') },
+]
+
+const quantityOptions = [
+  ...['1', '2', '3', '4'].map((q) => ({ value: q, label: () => q })),
+  { value: '5 or more', label: () => t('quote.fiveOrMore') },
+]
 
 const status = ref<'idle' | 'sending' | 'sent' | 'error'>('idle')
 
@@ -31,7 +47,13 @@ async function submit() {
     const res = await fetch(QUOTE_ENDPOINT, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({ ...data, _subject: `Quote request: ${data.quantity} × ${data.keyboard}` }),
+      body: JSON.stringify({
+        ...data,
+        // English country name for the sales inbox, whatever language the visitor uses.
+        country: data.country ? t(`countries.${data.country}`, {}, { locale: 'en' }) : '',
+        language: locale.value, // so the reply can be in the visitor's language
+        _subject: `Quote request: ${data.quantity} × ${data.keyboard}`,
+      }),
     })
     status.value = res.ok ? 'sent' : 'error'
   } catch {
@@ -47,18 +69,17 @@ const field = 'input w-full'
   <section id="quote" class="border-t-2 border-base-content bg-base-200 py-14">
     <div class="wrap grid grid-cols-1 gap-8 md:grid-cols-[1fr_1.6fr] md:gap-10">
       <div>
-        <h2 class="h-section mb-3">Request a quote.</h2>
+        <h2 class="h-section mb-3">{{ t('quote.title') }}</h2>
         <p class="muted mb-3">
-          For several keyboards or custom options. We reply within 2 days with a quote and a payment
-          link. Pay by card or bank transfer, and the invoice is made for you.
+          {{ t('quote.intro') }}
         </p>
-        <p class="muted text-[15px]">
-          Or email
-          <a class="link font-semibold text-base-content" :href="`mailto:${SALES_EMAIL}`">{{
-            SALES_EMAIL
-          }}</a
-          >.
-        </p>
+        <i18n-t keypath="quote.orEmail" tag="p" class="muted text-[15px]" scope="global">
+          <template #email>
+            <a class="link font-semibold text-base-content" :href="`mailto:${SALES_EMAIL}`">{{
+              SALES_EMAIL
+            }}</a>
+          </template>
+        </i18n-t>
       </div>
 
       <div
@@ -67,20 +88,19 @@ const field = 'input w-full'
         role="status"
         aria-live="polite"
       >
-        <h3 class="h-item mb-2 text-primary">Thanks, we have your request.</h3>
+        <h3 class="h-item mb-2 text-primary">{{ t('quote.sentTitle') }}</h3>
         <p class="muted">
-          We will send your quote to {{ form.email }} within 2 days. Questions in the meantime?
-          Write to {{ SALES_EMAIL }}.
+          {{ t('quote.sentText', { email: form.email, sales: SALES_EMAIL }) }}
         </p>
       </div>
 
       <form v-else class="grid grid-cols-1 gap-4 sm:grid-cols-2" @submit.prevent="submit">
         <div>
-          <label :class="label" for="q-name">Full name</label>
+          <label :class="label" for="q-name">{{ t('quote.name') }}</label>
           <input id="q-name" v-model="form.name" :class="field" required autocomplete="name" />
         </div>
         <div>
-          <label :class="label" for="q-email">Email</label>
+          <label :class="label" for="q-email">{{ t('quote.email') }}</label>
           <input
             id="q-email"
             v-model="form.email"
@@ -92,7 +112,7 @@ const field = 'input w-full'
         </div>
         <div>
           <label :class="label" for="q-company">
-            Company <span class="muted font-normal">(optional)</span>
+            {{ t('quote.company') }} <span class="muted font-normal">{{ t('quote.optional') }}</span>
           </label>
           <input
             id="q-company"
@@ -102,52 +122,54 @@ const field = 'input w-full'
           />
         </div>
         <div>
-          <label :class="label" for="q-country">Country</label>
+          <label :class="label" for="q-country">{{ t('quote.country') }}</label>
           <select id="q-country" v-model="form.country" class="select w-full" required>
-            <option value="" disabled>Choose…</option>
-            <option v-for="c in countries" :key="c">{{ c }}</option>
+            <option value="" disabled>{{ t('quote.choose') }}</option>
+            <option v-for="c in countries" :key="c" :value="c">{{ t(`countries.${c}`) }}</option>
           </select>
         </div>
         <div>
-          <label :class="label" for="q-keyboard">Keyboard</label>
+          <label :class="label" for="q-keyboard">{{ t('quote.keyboard') }}</label>
           <select id="q-keyboard" v-model="form.keyboard" class="select w-full">
-            <option>Charybdis</option>
-            <option>Dilemma Max</option>
-            <option>Both</option>
+            <option v-for="o in keyboardOptions" :key="o.value" :value="o.value">
+              {{ o.label() }}
+            </option>
           </select>
         </div>
         <div>
-          <label :class="label" for="q-qty">Quantity</label>
+          <label :class="label" for="q-qty">{{ t('quote.quantity') }}</label>
           <select id="q-qty" v-model="form.quantity" class="select w-full">
-            <option v-for="q in ['1', '2', '3', '4', '5 or more']" :key="q">{{ q }}</option>
+            <option v-for="o in quantityOptions" :key="o.value" :value="o.value">
+              {{ o.label() }}
+            </option>
           </select>
         </div>
         <div class="sm:col-span-2">
           <label :class="label" for="q-phone">
-            Phone <span class="muted font-normal">(optional)</span>
+            {{ t('quote.phone') }} <span class="muted font-normal">{{ t('quote.optional') }}</span>
           </label>
           <input id="q-phone" v-model="form.phone" :class="field" type="tel" autocomplete="tel" />
         </div>
         <div class="sm:col-span-2">
-          <label :class="label" for="q-notes">Notes</label>
+          <label :class="label" for="q-notes">{{ t('quote.notes') }}</label>
           <textarea
             id="q-notes"
             v-model="form.notes"
             class="textarea w-full"
             rows="4"
-            placeholder="Custom options, layouts, delivery address or deadline"
+            :placeholder="t('quote.notesPlaceholder')"
           ></textarea>
         </div>
         <div class="hidden" aria-hidden="true">
-          <label for="q-website">Website</label>
+          <label for="q-website">{{ t('quote.website') }}</label>
           <input id="q-website" v-model="form.website" tabindex="-1" autocomplete="off" />
         </div>
         <div class="sm:col-span-2">
           <button class="btn btn-primary" type="submit" :disabled="status === 'sending'">
-            {{ status === 'sending' ? 'Sending…' : 'Send request' }}
+            {{ status === 'sending' ? t('quote.sending') : t('quote.send') }}
           </button>
           <p v-if="status === 'error'" class="mt-3 text-sm text-error" role="alert">
-            Your request could not be sent. Please email it to {{ SALES_EMAIL }}.
+            {{ t('quote.error', { email: SALES_EMAIL }) }}
           </p>
         </div>
       </form>
