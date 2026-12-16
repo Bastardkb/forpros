@@ -3,7 +3,7 @@ import { watchEffect } from 'vue'
 import { useI18n } from 'vue-i18n'
 import AppFooter from './components/AppFooter.vue'
 import AppHeader from './components/AppHeader.vue'
-import { BRAND, company, SALES_EMAIL, SITE_URL } from './content'
+import { BRAND, company, SITE_URL } from './content'
 
 // The terms are English only. i18n still drives the header and footer, and resets the
 // tab title on a language change, so keep the title in step with the locale.

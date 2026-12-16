@@ -10,7 +10,7 @@ const { t } = useI18n()
     <div class="wrap space-y-3">
       <p>
         <strong class="font-display font-black">{{ BRAND }}</strong>
-        <span class="muted"> {{ t('footer.operatedBy', { operator: company.operator }) }}</span>
+        <span class="muted ml-1">{{ t('footer.operatedBy', { operator: company.operator }) }}</span>
       </p>
       <p class="muted">
         {{

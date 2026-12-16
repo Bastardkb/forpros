@@ -36,7 +36,7 @@ const formatPrice = useFormatPrice()
               <th scope="row" class="py-3 pr-4 font-semibold">{{ t('compare.price') }}</th>
               <td v-for="board in boards" :key="board.id" class="py-3 pr-4">
                 <span class="font-semibold">{{ formatPrice(board.priceExVat) }}</span>
-                <span class="muted"> {{ t('boards.exclVat') }}</span>
+                <span class="muted ml-1">{{ t('boards.exclVat') }}</span>
               </td>
             </tr>
           </tbody>
