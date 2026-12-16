@@ -188,7 +188,7 @@ footer{border-top:3px solid var(--ink);padding:28px 0 36px;color:var(--mute);fon
   <div class="wrap">
     <h2>Request a quote or invoice</h2>
     <p>We reply within one working day with a quote or a pro forma invoice.</p>
-    <div id="talk" class="talk"><p><strong>Prefer to talk it through?</strong> Not sure which board fits, or ordering for a team? Email us and a real person replies.</p><a class="btn alt" href="mailto:support@bastardkb.com?subject=Question%20about%20ErgoDigit">Talk to us</a></div>
+    <div id="talk" class="talk"><p><strong>Prefer to talk it through?</strong> Not sure which board fits, or ordering for a team? Email us and a real person replies.</p><a class="btn alt" href="mailto:sales@digitergo.com?subject=Question%20about%20ErgoDigit">Talk to us</a></div>
     <form id="qform">
       <div class="row">
         <label>Your name<input name="name" required autocomplete="name"></label>
@@ -212,7 +212,7 @@ footer{border-top:3px solid var(--ink);padding:28px 0 36px;color:var(--mute);fon
 </main>
 
 <footer><div class="wrap">
-  <p><strong>ErgoDigit</strong> by Quentin Lebastard. Quentin Lebastard / Ergodigit, Dordrecht, The Netherlands. KvK 78642329. support@bastardkb.com</p>
+  <p><strong>ErgoDigit</strong> by Quentin Lebastard. Quentin Lebastard / Ergodigit, Dordrecht, The Netherlands. KvK 78642329. sales@digitergo.com</p>
   <p>ErgoDigit keyboards are ergonomic office equipment, not medical devices.</p>
 </div></footer>
 
@@ -227,8 +227,8 @@ document.getElementById('qform').addEventListener('submit', function(e){
   e.preventDefault();
   var f = e.target, v = function(n){ return f.elements[n].value; };
   var body = 'Name: ' + v('name') + '\nCompany: ' + v('company') + '\nVAT number: ' + v('vat') + '\nBilling address: ' + v('address') + '\nKeyboard: ' + v('board') + '\nLayout: ' + v('layout') + '\nNotes: ' + v('notes') + '\nReply to: ' + v('email');
-  window.location.href = 'mailto:support@bastardkb.com?subject=' + encodeURIComponent('ErgoDigit quote request, ' + v('company')) + '&body=' + encodeURIComponent(body);
-  document.getElementById('qstatus').textContent = 'Your email app should open with the request filled in. If it doesn’t, send the details to support@bastardkb.com.';
+  window.location.href = 'mailto:sales@digitergo.com?subject=' + encodeURIComponent('ErgoDigit quote request, ' + v('company')) + '&body=' + encodeURIComponent(body);
+  document.getElementById('qstatus').textContent = 'Your email app should open with the request filled in. If it doesn’t, send the details to sales@digitergo.com.';
 });
 </script>
 </body>
