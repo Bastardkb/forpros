@@ -3,8 +3,8 @@
 import charybdisImg from './assets/PXL_20241023_153055325-edit-3-1536x768.webp'
 import dilemmaImg from './assets/PXL_20260930_101952938-2-1536x521.webp'
 
-export const SITE_URL = 'https://ergodigit.com'
-export const SALES_EMAIL = 'sales@ergodigit.com'
+export const SITE_URL = 'https://digitsergo.com'
+export const SALES_EMAIL = 'sales@digitsergo.com'
 
 // Form service endpoint that receives JSON and forwards it to SALES_EMAIL
 // (for example Formspree or a small serverless function). Set in .env as VITE_QUOTE_ENDPOINT.
@@ -151,7 +151,7 @@ export const reviews: Review[] = [
 ]
 
 export const company = {
-  legalName: 'Quentin Lebastard / Ergodigit',
+  legalName: 'Quentin Lebastard / DigitsErgo',
   address: 'Dordrecht, The Netherlands',
   kvk: '78642329',
   vat: '',
@@ -183,7 +183,7 @@ export const faq = [
   },
   {
     q: 'How long does it take to get used to?',
-    a: 'Most people type at full speed again after a week or two. If it does not work for you, you have 30 days to return it.',
+    a: 'About 2 weeks for the Dilemma Max, and about a month for the Charybdis. If it does not work for you, you have 30 days to return it.',
   },
   {
     q: 'Does it work on a locked-down company laptop?',
