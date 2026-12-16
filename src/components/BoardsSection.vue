@@ -1,55 +1,80 @@
 <script setup lang="ts">
-import charybdis from '../assets/PXL_20241023_153055325-edit-3-1536x768.webp'
-import dilemmaTrackball from '../assets/PXL_20260930_101952938-2-1536x521.webp'
+import { boards, formatPrice, trust, type Board } from '../content'
 
-const boards = [
-  {
-    name: 'Dilemma Trackball',
-    level: 'Beginner',
-    price: 'From €229',
-    src: dilemmaTrackball,
-    alt: 'Dilemma Trackball split keyboard with a red trackball',
-    text: 'A compact, low-profile split keyboard with 36 keys and a trackball under your thumb. The simplest way to try a split layout without changing much at your desk.',
-  },
-  {
-    name: 'Charybdis',
-    level: 'Advanced',
-    price: 'From €395',
-    src: charybdis,
-    alt: 'Charybdis split keyboard with a red trackball',
-    text: 'A full-size 56-key split keyboard with standard-height keys and a built-in trackball. Made for people who want every key within reach while keeping their hands apart.',
-  },
-]
+// Keycap choice is hidden for now; Buy uses the first option.
+function keycapFor(board: Board) {
+  return board.keycaps[0]!
+}
+
+// Without a Stripe link yet, Buy sends the visitor to the quote form instead of a dead end.
+function buyHref(board: Board) {
+  return keycapFor(board).stripeLink || '#quote'
+}
 </script>
 
 <template>
-  <section id="keyboards" class="py-[52px]">
-    <div class="mx-auto max-w-[960px] px-5">
-      <div class="mt-[22px] grid grid-cols-1 gap-4 md:grid-cols-2">
+  <section id="keyboards" class="py-14">
+    <div class="wrap">
+      <div class="grid grid-cols-1 gap-5 md:grid-cols-2">
         <article
           v-for="board in boards"
-          :key="board.name"
-          class="flex flex-col border-2 border-base-content bg-base-100 p-[18px]"
+          :key="board.id"
+          class="flex min-w-0 flex-col border-2 border-base-content"
         >
-          <div class="relative mb-4">
-            <img
-              class="block w-full bg-white"
-              :src="board.src"
-              :alt="board.alt"
-            />
-          </div>
-          <h3 class="mb-1 text-lg leading-[1.08] font-black tracking-[-0.025em]">
-            {{ board.name }}
-          </h3>
-          <p class="mb-3 text-[15px] text-base-content/60">{{ board.text }}</p>
-          <div class="mt-auto flex items-center justify-between gap-3">
-            <span class="text-sm font-semibold text-base-content/60">
-              {{ board.price }} <span class="font-normal">excl. VAT</span>
-            </span>
-            <a class="btn btn-outline btn-sm" href="#quote">Contact us</a>
+          <img
+            class="block aspect-[2/1] w-full bg-white object-cover object-right"
+            :src="board.img"
+            :alt="board.alt"
+            loading="lazy"
+          />
+          <div class="flex flex-1 flex-col border-t-2 border-base-content p-5">
+            <h3 class="font-display text-2xl leading-tight font-black tracking-[-0.03em]">
+              {{ board.name }}
+            </h3>
+            <p class="mb-2 font-semibold text-primary">{{ board.forWho }}</p>
+            <p class="mb-4 text-base text-base-content/85">{{ board.description }}</p>
+
+
+            <p class="muted mb-4 text-sm">
+              {{ board.spec.join(' · ') }}
+            </p>
+
+            <div class="mt-auto flex flex-wrap items-end justify-between gap-3">
+              <div>
+                <div class="font-display text-3xl leading-none font-black tracking-[-0.03em]">
+                  {{ formatPrice(board.priceExVat) }}
+                  <span class="font-sans text-sm font-semibold tracking-normal">excl. VAT</span>
+                </div>
+              </div>
+              <a
+                class="btn btn-primary"
+                :href="buyHref(board)"
+                :rel="keycapFor(board).stripeLink ? 'noopener' : undefined"
+              >
+                Buy {{ board.name }}
+              </a>
+            </div>
           </div>
         </article>
       </div>
+
+      <div
+        class="mt-6 flex flex-col gap-4 border-2 border-base-content bg-base-200 p-5 sm:flex-row sm:items-center sm:justify-between"
+      >
+        <p class="font-semibold">Several keyboards or custom options?</p>
+        <div class="flex flex-wrap gap-3">
+          <a href="#quote" class="btn btn-neutral">Request a quote</a>
+        </div>
+      </div>
+
+      <ul
+        class="mt-5 flex flex-wrap gap-x-6 gap-y-2 py-4 text-[15px] font-semibold"
+      >
+        <li v-for="item in trust" :key="item" class="flex items-center gap-2">
+          <span class="h-2 w-2 shrink-0 bg-primary" aria-hidden="true"></span>
+          {{ item }}
+        </li>
+      </ul>
     </div>
   </section>
 </template>

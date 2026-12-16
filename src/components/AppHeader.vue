@@ -1,13 +1,9 @@
 <template>
-  <header class="border-b border-base-300">
-    <div
-      class="mx-auto flex max-w-[960px] items-center justify-between gap-3 px-5 py-[14px]"
-    >
-      <a class="leading-tight" href="#top">
-        <span class="block text-[22px] font-black tracking-[-0.03em]">ErgoDigit</span>
-        <span class="block text-xs font-normal text-base-content/60">by Bastard Keyboards</span>
+  <header class="sticky top-0 z-20 border-b border-base-300 bg-base-100">
+    <div class="wrap flex items-center justify-between gap-2 py-3">
+      <a href="#top" class="font-display text-[22px] leading-none font-black tracking-[-0.04em]">
+        ErgoDigit
       </a>
-      <a class="btn btn-outline btn-sm" href="#quote">Buying for work?</a>
     </div>
   </header>
 </template>

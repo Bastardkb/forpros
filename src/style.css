@@ -4,7 +4,7 @@
   themes: false;
 }
 
-/* Light theme, based on the ErgoDigit reference palette. */
+/* ErgoDigit: white, near-black, one green accent. Sharp corners, no shadows. */
 @plugin "daisyui/theme" {
   name: 'ErgoDigit';
   default: true;
@@ -12,29 +12,28 @@
   color-scheme: light;
 
   --color-base-100: #ffffff;
-  --color-base-200: #f3f3f1;
-  --color-base-300: #d6d6d2;
-  --color-base-content: #000000;
+  --color-base-200: #f7f7f6;
+  --color-base-300: #e4e4e1;
+  --color-base-content: #111111;
 
-  --color-primary: #1d4ed8;
+  --color-primary: #297a37;
   --color-primary-content: #ffffff;
   --color-secondary: #555555;
   --color-secondary-content: #ffffff;
-  --color-accent: #1d4ed8;
+  --color-accent: #297a37;
   --color-accent-content: #ffffff;
-  --color-neutral: #000000;
+  --color-neutral: #111111;
   --color-neutral-content: #ffffff;
 
-  --color-info: #1d4ed8;
+  --color-info: #111111;
   --color-info-content: #ffffff;
-  --color-success: #15803d;
+  --color-success: #297a37;
   --color-success-content: #ffffff;
   --color-warning: #b45309;
   --color-warning-content: #ffffff;
   --color-error: #b91c1c;
   --color-error-content: #ffffff;
 
-  /* Square corners to match the reference design. */
   --radius-selector: 0rem;
   --radius-field: 0rem;
   --radius-box: 0rem;
@@ -47,17 +46,45 @@
 }
 
 @theme {
-  --font-sans:
-    'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Manrope', system-ui, sans-serif;
+  --color-green-dark: #1f5c29;
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 72px;
   }
 
   body {
     font-size: 17px;
     line-height: 1.6;
+    overflow-x: hidden;
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto max-w-[1040px] px-5;
+  }
+  .h-display {
+    @apply font-display text-[clamp(36px,8vw,64px)] leading-[1.02] font-black tracking-[-0.04em];
+  }
+  .h-section {
+    @apply font-display text-[clamp(26px,5vw,40px)] leading-[1.08] font-black tracking-[-0.03em];
+  }
+  .h-item {
+    @apply font-display text-lg leading-[1.15] font-black tracking-[-0.02em];
+  }
+  .kicker {
+    @apply text-xs font-semibold tracking-[0.14em] text-primary uppercase;
+  }
+  .muted {
+    @apply text-base-content/65;
+  }
+  .btn-primary:hover {
+    --btn-bg: var(--color-green-dark);
+    --btn-border: var(--color-green-dark);
   }
 }

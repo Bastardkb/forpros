@@ -1,10 +1,23 @@
+<script setup lang="ts">
+import { company, legalLinks, SALES_EMAIL } from '../content'
+</script>
+
 <template>
-  <footer class="border-t-[3px] border-base-content pt-7 pb-9 text-sm text-base-content/60">
-    <div class="mx-auto max-w-[960px] space-y-2 px-5">
+  <footer class="border-t-[3px] border-base-content pt-8 pb-10 text-sm">
+    <div class="wrap space-y-3">
       <p>
-        <strong class="text-base-content">ErgoDigit</strong> by Bastard Keyboards. Quentin Lebastard
-        / Ergodigit, Dordrecht, The Netherlands. KvK 78642329. support@bastardkb.com
+        <strong class="font-display font-black">ErgoDigit</strong>
+        <span class="muted"> is operated by Bastard Keyboards.</span>
       </p>
-       </div>
+      <p class="muted">
+        {{ company.legalName }}, {{ company.address }}. KvK {{ company.kvk
+        }}<template v-if="company.vat">, VAT {{ company.vat }}</template
+        >.
+        <a class="link" :href="`mailto:${SALES_EMAIL}`">{{ SALES_EMAIL }}</a>
+      </p>
+      <nav class="flex flex-wrap gap-x-5 gap-y-1">
+        <a v-for="l in legalLinks" :key="l.href" class="link muted" :href="l.href">{{ l.label }}</a>
+      </nav>
+    </div>
   </footer>
 </template>

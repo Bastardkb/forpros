@@ -1,10 +1,15 @@
 <script setup lang="ts">
+import AboutSection from './components/AboutSection.vue'
 import AppFooter from './components/AppFooter.vue'
 import AppHeader from './components/AppHeader.vue'
+import BenefitsSection from './components/BenefitsSection.vue'
 import BoardsSection from './components/BoardsSection.vue'
-import ExplanationsSection from './components/ExplanationsSection.vue'
+import CompareSection from './components/CompareSection.vue'
+import FaqSection from './components/FaqSection.vue'
 import HeroSection from './components/HeroSection.vue'
+import ManagerSection from './components/ManagerSection.vue'
 import QuoteSection from './components/QuoteSection.vue'
+import ReviewsSection from './components/ReviewsSection.vue'
 </script>
 
 <template>
@@ -13,9 +18,13 @@ import QuoteSection from './components/QuoteSection.vue'
     <main class="flex-1">
       <HeroSection />
       <BoardsSection />
-      <!-- <TrustStrip /> -->
-      <ExplanationsSection />
+      <BenefitsSection />
+      <ManagerSection />
+      <ReviewsSection />
+      <CompareSection />
+      <AboutSection />
       <QuoteSection />
+      <FaqSection />
     </main>
     <AppFooter />
   </div>
