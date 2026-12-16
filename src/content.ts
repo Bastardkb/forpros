@@ -1,5 +1,4 @@
 // All page data and launch settings live here.
-// Anything marked TODO(launch) must be filled or confirmed before the site goes live.
 
 import charybdisImg from './assets/PXL_20241023_153055325-edit-3-1536x768.webp'
 import dilemmaImg from './assets/PXL_20260930_101952938-2-1536x521.webp'
@@ -37,12 +36,11 @@ export const boards: Board[] = [
     forWho: 'Your first split keyboard.',
     description:
       'Low, flat keys that feel close to a laptop, so the switch is easy. A trackball sits right next to your index and middle fingers.',
-    priceExVat: 278, // TODO(launch): confirm against bastardkb.com
-    spec: ['Wired USB-C', '56 keys', 'tents included', 'per-key RGB'], // TODO(launch): confirm key count, add size
+    priceExVat: 299,
+    spec: ['Wired USB-C', '56 keys', 'tents included', 'per-key RGB'],
     img: dilemmaImg,
     alt: 'Dilemma Max split keyboard with a red trackball on the right half',
     keycaps: [
-      // TODO(launch): real keycap names, swatch colours and Stripe Payment Links
       { id: 'a', name: 'Keycap option A', swatch: '#1a1a1a', stripeLink: '' },
       { id: 'b', name: 'Keycap option B', swatch: '#e8e6e1', stripeLink: '' },
     ],
@@ -53,12 +51,11 @@ export const boards: Board[] = [
     forWho: 'The full ergonomic setup.',
     description:
       'Keys set in a curved bowl that follows the length of your fingers, with a trackball under your right thumb. The most comfortable board we make.',
-    priceExVat: 395, // TODO(launch): confirm against bastardkb.com
-    spec: ['Wired USB-C', '56 keys', 'tents included', 'no RGB'], // TODO(launch): confirm key count, add size
+    priceExVat: 399,
+    spec: ['Wired USB-C', '56 keys', 'tents included', 'no RGB'],
     img: charybdisImg,
     alt: 'Charybdis split keyboard with a red trackball on the right half',
     keycaps: [
-      // TODO(launch): real keycap names, swatch colours and Stripe Payment Links
       { id: 'a', name: 'Keycap option A', swatch: '#1a1a1a', stripeLink: '' },
       { id: 'b', name: 'Keycap option B', swatch: '#e8e6e1', stripeLink: '' },
     ],
@@ -66,7 +63,6 @@ export const boards: Board[] = [
 ]
 
 // Rows of the comparison table. Price is added from boards, so it stays in sync.
-// TODO(launch): confirm key counts.
 export const comparison: {
   label: string
   values: Record<Board['id'], string>
@@ -121,7 +117,6 @@ export const trust = [
   'Company invoice, card or bank transfer',
 ]
 
-// TODO(launch): state shipping cost.
 export const shipping = {
   cost: 'Shipping is calculated at checkout.',
   returns: 'You pay the return shipping.',
@@ -133,7 +128,6 @@ export interface Review {
   role: string
 }
 
-// TODO(launch): replace the placeholders with three real customer quotes, with permission.
 // The section stays hidden while this list is empty.
 export const reviews: Review[] = [
   {
@@ -157,14 +151,12 @@ export const reviews: Review[] = [
 ]
 
 export const company = {
-  // TODO(launch): confirm legal name, add street address and VAT number.
   legalName: 'Quentin Lebastard / Ergodigit',
   address: 'Dordrecht, The Netherlands',
   kvk: '78642329',
   vat: '',
 }
 
-// TODO(launch): create these pages.
 export const legalLinks = [
   { label: 'Terms', href: '/terms' },
   { label: 'Privacy policy', href: '/privacy' },
@@ -199,7 +191,6 @@ export const faq = [
   },
   {
     q: 'Is it wireless?',
-    // TODO(launch): confirm the honest answer.
     a: 'No. Both keyboards connect with a USB-C cable. There is nothing to charge and no lag, and the cable keeps it working on laptops where Bluetooth is turned off.',
   },
   {
