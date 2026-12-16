@@ -8,8 +8,17 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   // Relative base: the built site works both on a project page
   // (https://<user>.github.io/forpros/) and on a custom domain at the root.
-  // Safe while the site is a single page without path-based routes.
+  // Pages are separate HTML entries (see build.rollupOptions.input), not client-side routes.
   base: './',
+  build: {
+    // Two pages: the landing page and the English-only terms page (served at /terms/).
+    rollupOptions: {
+      input: {
+        main: fileURLToPath(new URL('./index.html', import.meta.url)),
+        terms: fileURLToPath(new URL('./terms/index.html', import.meta.url)),
+      },
+    },
+  },
   define: {
     // The i18n plugin below sets the __VUE_I18N_* flags but not this one.
     __INTLIFY_PROD_DEVTOOLS__: false,
