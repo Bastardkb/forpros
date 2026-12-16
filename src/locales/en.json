@@ -45,11 +45,47 @@
     "cost": "Shipping is calculated at checkout.",
     "returns": "You pay the return shipping."
   },
+  "trackball": {
+    "title": "A trackball that does more than point.",
+    "intro": "The ball can transform to fully control your software. Here are some examples.",
+    "items": {
+      "orbit": {
+        "label": "Blender · Fusion 360 · CAD",
+        "title": "Orbit and pan your model.",
+        "text": "Roll to turn the 3D view, without your hand leaving the keyboard."
+      },
+      "scrub": {
+        "label": "Premiere · DaVinci Resolve",
+        "title": "Scrub the timeline.",
+        "text": "Roll sideways to move through your edit."
+      },
+      "brush": {
+        "label": "Photoshop",
+        "title": "Change brush size.",
+        "text": "Roll to make the brush bigger or smaller, right where you're painting."
+      },
+      "pan": {
+        "label": "Figma",
+        "title": "Pan the canvas.",
+        "text": "Roll in any direction to move around your file."
+      },
+      "shortcuts": {
+        "label": "App shortcuts",
+        "title": "Shortcuts, ready to use.",
+        "text": "Radial menus come filled in with the shortcuts for your software, so the keys you need are one move away."
+      },
+      "custom": {
+        "label": "Any software",
+        "title": "Make it yours.",
+        "text": "Assign keys to trackball movements: roll one way for one shortcut, another way for the next. Set it up in the same web page as your keys."
+      }
+    }
+  },
   "benefits": {
     "imgWrists": "Wrists bent sideways on a normal keyboard, next to straight wrists on a split keyboard",
     "imgMouse": "Reaching sideways for a mouse, next to a trackball under the thumb",
     "title": "Built around your hands, not a typewriter.",
-    "intro": "A flat keyboard and a mouse pull your hands together and your arm out to the side, all day. This puts them back where they want to be.",
+    "intro": "We designed these keyboards to fit the ergonomy of humans, and provide you a relaxed posture.",
     "items": {
       "mouse": {
         "title": "Integrated mouse.",

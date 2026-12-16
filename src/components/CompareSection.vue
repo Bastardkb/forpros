@@ -8,7 +8,7 @@ const formatPrice = useFormatPrice()
 </script>
 
 <template>
-  <section id="compare" class="border-t-2 border-base-content py-14">
+  <section id="compare" class="border-t border-base-300 bg-base-200 py-14">
     <div class="wrap">
       <h2 class="h-section mb-8">{{ t('compare.title') }}</h2>
       <div class="overflow-x-auto">
