@@ -8,7 +8,7 @@ const { t } = useI18n()
 </script>
 
 <template>
-  <section id="benefits" class="border-t border-base-300 py-14">
+  <section id="benefits" class="border-t border-base-content/20 py-14">
     <div class="wrap">
       <div class="mb-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
         <img
