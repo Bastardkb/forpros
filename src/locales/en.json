@@ -11,7 +11,8 @@
     "comingSoon": "Coming soon"
   },
   "header": {
-    "tagline": "Ergonomic keyboards for professionals who type all day"
+    "tagline": "Ergonomic keyboards for professionals who type all day",
+    "features": "Features"
   },
   "hero": {
     "title": "Ergonomic keyboards with integrated trackball."
@@ -239,6 +240,141 @@
       "volume": {
         "q": "Do you offer volume orders?",
         "a": "Yes. Request a quote with the number of keyboards and any custom options, and we reply within 2 days."
+      }
+    }
+  },
+  "features": {
+    "description": "Hardware and firmware features of {brand} keyboards.",
+    "privacy": {
+      "title": "Private by design.",
+      "intro": "Nothing to install, nothing in the cloud, nothing wireless.",
+      "items": {
+        "noSoftware": {
+          "title": "No software needed",
+          "text": "The computer sees a normal keyboard and mouse. No drivers, no account, nothing to install."
+        },
+        "onKeyboard": {
+          "title": "Everything lives on the keyboard",
+          "text": "Your keymap and settings are saved on the keyboard itself, not in the cloud or on the computer."
+        },
+        "openSource": {
+          "title": "Auditable open-source code",
+          "text": "The firmware source code is public, so your IT team can review exactly what runs on the keyboard."
+        },
+        "localTool": {
+          "title": "Configuration tool you can run locally",
+          "text": "Argos is a web app that runs in your browser, and can be deployed on your own machine or network."
+        },
+        "noBluetooth": {
+          "title": "No Bluetooth",
+          "text": "Wired USB-C only. Nothing is broadcast wirelessly, and it works where Bluetooth is turned off."
+        }
+      }
+    },
+    "customization": {
+      "title": "What you can customize.",
+      "intro": "All in Argos, from your browser. Settings are saved on the keyboard and work on any computer.",
+      "items": {
+        "keymap": {
+          "title": "Keymap",
+          "text": "Put any key where you want it. Changes are instant and stored on your keyboard: they work anywhere, with no need for compilation."
+        },
+        "layers": {
+          "title": "Layers",
+          "text": "Press a layer key and it changes the full keymap. It’s like the Shift key, but turbo-charged. Up to 8 layers, each one configurable."
+        },
+        "pointer": {
+          "title": "Pointer modes and DPI",
+          "text": "Set the pointer DPI and a precision DPI. Hold a mode key to change what the trackball does: precision, drag-scroll, arrow keys, zoom, volume, tab switch, undo/redo, or four keys of your own. Each mode has its own DPI."
+        },
+        "macros": {
+          "title": "Macros",
+          "text": "Create any combination of text, keys, and delays, for the shortcuts you use every day."
+        },
+        "languages": {
+          "title": "Multiple language support",
+          "text": "Use an AZERTY, QWERTZ or other national layout? Change it directly in the interface. Set the same language in your OS and the keymap works with no other changes."
+        }
+      }
+    },
+    "included": {
+      "title": "Here’s everything that you get.",
+      "intro": "Hardware and firmware, built to last.",
+      "items": {
+        "firmware": {
+          "title": "Feature-full firmware",
+          "text": "Drag-scroll, macros, layers, DPI: all included. Regular updates."
+        },
+        "warranty": {
+          "title": "3-year warranty",
+          "text": "Handcrafted in The Netherlands, EU. Fully covered. We’ve got your back."
+        },
+        "materials": {
+          "title": "Premium materials",
+          "text": "Prusament PLA, custom PCBs, selected hardware. Built to outlast."
+        },
+        "qa": {
+          "title": "Rigorous QA",
+          "text": "Multiple checkpoints during assembly. Spare parts in every box."
+        },
+        "guides": {
+          "title": "Guides that don’t assume",
+          "text": "Illustrated, step-by-step: tweak keymaps with ease."
+        },
+        "futureProof": {
+          "title": "Future-proof",
+          "text": "RP2040, 16MB storage. New features keep coming, backwards compatible."
+        },
+        "support": {
+          "title": "Real human support",
+          "text": "By email. No bots, no AI, just people who know the board."
+        },
+        "openSource": {
+          "title": "Open-source",
+          "text": "3D models, PCB schematics, Bills of Materials and firmware are public. Easy to repair, no lock-in."
+        }
+      }
+    },
+    "specs": {
+      "title": "Technical specifications.",
+      "questions": "Any questions? Email us at {email}.",
+      "groups": {
+        "physical": "Physical",
+        "electronics": "Electronics",
+        "trackball": "Trackball",
+        "compatibility": "Compatibility",
+        "box": "In the box",
+        "support": "Support"
+      },
+      "labels": {
+        "material": "Material",
+        "tenting": "Tenting",
+        "keys": "Keys",
+        "mcu": "MCU",
+        "memory": "Memory",
+        "connectivity": "Connectivity",
+        "position": "Position",
+        "dpi": "DPI",
+        "features": "Features",
+        "switches": "Switches",
+        "keycaps": "Keycaps",
+        "os": "OS",
+        "prebuilt": "Prebuilt",
+        "warranty": "Warranty",
+        "support": "Support",
+        "origin": "Origin"
+      },
+      "values": {
+        "tenting": "30 degrees, included, adjustable",
+        "memory": "16MB flash",
+        "position": "Right thumb (left optional)",
+        "dpi": "400-3600, adjustable by firmware",
+        "features": "Left and right click, scroll, precision move",
+        "switches": "MX format (Cherry, Gateron, Kailh…)",
+        "prebuilt": "Assembled keyboard, keycaps, tents, cables, spare switches and hardware",
+        "warranty": "3 years",
+        "support": "Email",
+        "origin": "Dordrecht, The Netherlands"
       }
     }
   },

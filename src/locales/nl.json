@@ -11,7 +11,8 @@
     "comingSoon": "Binnenkort beschikbaar"
   },
   "header": {
-    "tagline": "Ergonomische toetsenborden voor professionals die de hele dag typen"
+    "tagline": "Ergonomische toetsenborden voor professionals die de hele dag typen",
+    "features": "Functies"
   },
   "hero": {
     "title": "Ergonomische toetsenborden met geïntegreerde trackball."
@@ -239,6 +240,141 @@
       "volume": {
         "q": "Bieden jullie grotere bestellingen aan?",
         "a": "Ja. Vraag een offerte aan met het aantal toetsenborden en eventuele opties op maat, en we reageren binnen 2 dagen."
+      }
+    }
+  },
+  "features": {
+    "description": "Hardware- en firmwarefuncties van {brand}-toetsenborden.",
+    "privacy": {
+      "title": "Privacy by design.",
+      "intro": "Niets te installeren, niets in de cloud, niets draadloos.",
+      "items": {
+        "noSoftware": {
+          "title": "Geen software nodig",
+          "text": "De computer ziet een gewoon toetsenbord en een gewone muis. Geen drivers, geen account, niets te installeren."
+        },
+        "onKeyboard": {
+          "title": "Alles staat op het toetsenbord",
+          "text": "Je keymap en instellingen worden op het toetsenbord zelf opgeslagen, niet in de cloud of op de computer."
+        },
+        "openSource": {
+          "title": "Controleerbare open-source code",
+          "text": "De broncode van de firmware is openbaar, zodat je IT-team precies kan nagaan wat er op het toetsenbord draait."
+        },
+        "localTool": {
+          "title": "Configuratietool die je lokaal kunt draaien",
+          "text": "Argos is een webapp die in je browser draait, en die je op je eigen computer of netwerk kunt installeren."
+        },
+        "noBluetooth": {
+          "title": "Geen Bluetooth",
+          "text": "Alleen bekabeld via USB-C. Er wordt niets draadloos uitgezonden, en het werkt ook waar Bluetooth uitgeschakeld is."
+        }
+      }
+    },
+    "customization": {
+      "title": "Wat je kunt aanpassen.",
+      "intro": "Alles in Argos, vanuit je browser. Instellingen worden op het toetsenbord opgeslagen en werken op elke computer.",
+      "items": {
+        "keymap": {
+          "title": "Keymap",
+          "text": "Zet elke toets waar je wilt. Wijzigingen zijn direct actief en worden op je toetsenbord opgeslagen: ze werken overal, zonder te compileren."
+        },
+        "layers": {
+          "title": "Lagen",
+          "text": "Druk op een laagtoets en de hele keymap verandert. Net als de Shift-toets, maar dan turbo. Tot 8 lagen, elk volledig in te stellen."
+        },
+        "pointer": {
+          "title": "Pointermodi en DPI",
+          "text": "Stel de pointer-DPI en een precisie-DPI in. Houd een modustoets ingedrukt om te veranderen wat de trackball doet: precisie, drag-scroll, pijltjestoetsen, zoomen, volume, tabbladen wisselen, ongedaan maken/opnieuw, of vier toetsen naar keuze. Elke modus heeft zijn eigen DPI."
+        },
+        "macros": {
+          "title": "Macro’s",
+          "text": "Maak elke combinatie van tekst, toetsen en pauzes, voor de sneltoetsen die je elke dag gebruikt."
+        },
+        "languages": {
+          "title": "Ondersteuning voor meerdere talen",
+          "text": "Gebruik je AZERTY, QWERTZ of een andere nationale indeling? Wijzig die direct in de interface. Stel dezelfde taal in je besturingssysteem in en de keymap werkt zonder verdere aanpassingen."
+        }
+      }
+    },
+    "included": {
+      "title": "Dit krijg je allemaal.",
+      "intro": "Hardware en firmware, gebouwd om lang mee te gaan.",
+      "items": {
+        "firmware": {
+          "title": "Firmware boordevol functies",
+          "text": "Drag-scroll, macro’s, lagen, DPI: alles inbegrepen. Regelmatige updates."
+        },
+        "warranty": {
+          "title": "3 jaar garantie",
+          "text": "Met de hand gebouwd in Nederland, EU. Volledig gedekt. Wij staan achter je."
+        },
+        "materials": {
+          "title": "Hoogwaardige materialen",
+          "text": "Prusament PLA, eigen printplaten, zorgvuldig gekozen hardware. Gebouwd om lang mee te gaan."
+        },
+        "qa": {
+          "title": "Grondige kwaliteitscontrole",
+          "text": "Meerdere controlepunten tijdens de assemblage. Reserveonderdelen in elke doos."
+        },
+        "guides": {
+          "title": "Handleidingen die niets veronderstellen",
+          "text": "Geïllustreerd, stap voor stap: pas je keymap eenvoudig aan."
+        },
+        "futureProof": {
+          "title": "Toekomstbestendig",
+          "text": "RP2040, 16 MB opslag. Er komen steeds nieuwe functies bij, achterwaarts compatibel."
+        },
+        "support": {
+          "title": "Ondersteuning door echte mensen",
+          "text": "Per e-mail. Geen bots, geen AI, alleen mensen die het toetsenbord kennen."
+        },
+        "openSource": {
+          "title": "Open source",
+          "text": "3D-modellen, PCB-schema’s, stuklijsten en firmware zijn openbaar. Makkelijk te repareren, geen lock-in."
+        }
+      }
+    },
+    "specs": {
+      "title": "Technische specificaties.",
+      "questions": "Vragen? Mail ons op {email}.",
+      "groups": {
+        "physical": "Fysiek",
+        "electronics": "Elektronica",
+        "trackball": "Trackball",
+        "compatibility": "Compatibiliteit",
+        "box": "In de doos",
+        "support": "Ondersteuning"
+      },
+      "labels": {
+        "material": "Materiaal",
+        "tenting": "Kanteling",
+        "keys": "Toetsen",
+        "mcu": "MCU",
+        "memory": "Geheugen",
+        "connectivity": "Aansluiting",
+        "position": "Positie",
+        "dpi": "DPI",
+        "features": "Functies",
+        "switches": "Switches",
+        "keycaps": "Keycaps",
+        "os": "OS",
+        "prebuilt": "Kant-en-klaar",
+        "warranty": "Garantie",
+        "support": "Support",
+        "origin": "Herkomst"
+      },
+      "values": {
+        "tenting": "30 graden, inbegrepen, verstelbaar",
+        "memory": "16 MB flash",
+        "position": "Rechterduim (links optioneel)",
+        "dpi": "400-3600, instelbaar via firmware",
+        "features": "Linker- en rechterklik, scrollen, precisiebeweging",
+        "switches": "MX-formaat (Cherry, Gateron, Kailh…)",
+        "prebuilt": "Gemonteerd toetsenbord, keycaps, steunen, kabels, reserveswitches en -hardware",
+        "warranty": "3 jaar",
+        "support": "E-mail",
+        "origin": "Dordrecht, Nederland"
       }
     }
   },

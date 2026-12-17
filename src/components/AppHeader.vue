@@ -20,7 +20,9 @@ const { t } = useI18n()
       <span class="muted hidden text-base leading-none font-normal sm:inline">
         {{ t('header.tagline') }}
       </span>
-      <a href="/features/" class="link-hover ml-auto text-[15px] font-semibold">Features</a>
+      <a href="/features/" class="link-hover ml-auto text-[15px] font-semibold">{{
+        t('header.features')
+      }}</a>
       <LanguageSwitcher class="self-center" />
     </div>
   </header>

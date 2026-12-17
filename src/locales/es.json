@@ -11,7 +11,8 @@
     "comingSoon": "Próximamente"
   },
   "header": {
-    "tagline": "Teclados ergonómicos para profesionales que escriben todo el día"
+    "tagline": "Teclados ergonómicos para profesionales que escriben todo el día",
+    "features": "Características"
   },
   "hero": {
     "title": "Teclados ergonómicos con trackball integrado."
@@ -239,6 +240,141 @@
       "volume": {
         "q": "¿Hacéis pedidos por volumen?",
         "a": "Sí. Pide un presupuesto con el número de teclados y las opciones a medida que necesites, y respondemos en 2 días."
+      }
+    }
+  },
+  "features": {
+    "description": "Características de hardware y firmware de los teclados {brand}.",
+    "privacy": {
+      "title": "Privado desde el diseño.",
+      "intro": "Nada que instalar, nada en la nube, nada inalámbrico.",
+      "items": {
+        "noSoftware": {
+          "title": "Sin software",
+          "text": "El ordenador ve un teclado y un ratón normales. Sin drivers, sin cuenta, nada que instalar."
+        },
+        "onKeyboard": {
+          "title": "Todo vive en el teclado",
+          "text": "Tu distribución y tus ajustes se guardan en el propio teclado, no en la nube ni en el ordenador."
+        },
+        "openSource": {
+          "title": "Código abierto auditable",
+          "text": "El código fuente del firmware es público, así que tu equipo de TI puede revisar exactamente qué se ejecuta en el teclado."
+        },
+        "localTool": {
+          "title": "Herramienta de configuración que puedes ejecutar en local",
+          "text": "Argos es una aplicación web que funciona en tu navegador, y se puede desplegar en tu propio equipo o red."
+        },
+        "noBluetooth": {
+          "title": "Sin Bluetooth",
+          "text": "Solo con cable USB-C. No se emite nada de forma inalámbrica, y funciona donde el Bluetooth está desactivado."
+        }
+      }
+    },
+    "customization": {
+      "title": "Lo que puedes personalizar.",
+      "intro": "Todo en Argos, desde tu navegador. Los ajustes se guardan en el teclado y funcionan en cualquier ordenador.",
+      "items": {
+        "keymap": {
+          "title": "Distribución",
+          "text": "Pon cada tecla donde quieras. Los cambios son instantáneos y se guardan en tu teclado: funcionan en cualquier sitio, sin necesidad de compilar."
+        },
+        "layers": {
+          "title": "Capas",
+          "text": "Pulsa una tecla de capa y cambia toda la distribución. Como la tecla Mayús, pero con turbo. Hasta 8 capas, cada una configurable."
+        },
+        "pointer": {
+          "title": "Modos del puntero y DPI",
+          "text": "Ajusta los DPI del puntero y unos DPI de precisión. Mantén pulsada una tecla de modo para cambiar lo que hace el trackball: precisión, desplazamiento por arrastre, flechas, zoom, volumen, cambio de pestaña, deshacer/rehacer, o cuatro teclas a tu elección. Cada modo tiene sus propios DPI."
+        },
+        "macros": {
+          "title": "Macros",
+          "text": "Crea cualquier combinación de texto, teclas y pausas, para los atajos que usas cada día."
+        },
+        "languages": {
+          "title": "Compatible con varios idiomas",
+          "text": "¿Usas una distribución QWERTY española, AZERTY, QWERTZ u otra nacional? Cámbiala directamente en la interfaz. Elige el mismo idioma en tu sistema operativo y la distribución funciona sin más cambios."
+        }
+      }
+    },
+    "included": {
+      "title": "Esto es todo lo que recibes.",
+      "intro": "Hardware y firmware, hechos para durar.",
+      "items": {
+        "firmware": {
+          "title": "Firmware completo",
+          "text": "Desplazamiento por arrastre, macros, capas, DPI: todo incluido. Actualizaciones periódicas."
+        },
+        "warranty": {
+          "title": "3 años de garantía",
+          "text": "Hecho a mano en los Países Bajos, UE. Cobertura total. Te respaldamos."
+        },
+        "materials": {
+          "title": "Materiales de primera",
+          "text": "PLA Prusament, PCB propias, piezas seleccionadas. Hecho para durar."
+        },
+        "qa": {
+          "title": "Control de calidad riguroso",
+          "text": "Varios puntos de control durante el montaje. Piezas de repuesto en cada caja."
+        },
+        "guides": {
+          "title": "Guías que no dan nada por sabido",
+          "text": "Ilustradas, paso a paso: ajusta tu distribución con facilidad."
+        },
+        "futureProof": {
+          "title": "Preparado para el futuro",
+          "text": "RP2040, 16 MB de almacenamiento. Siguen llegando funciones nuevas, compatibles con versiones anteriores."
+        },
+        "support": {
+          "title": "Soporte de personas reales",
+          "text": "Por correo. Sin bots, sin IA, solo personas que conocen el teclado."
+        },
+        "openSource": {
+          "title": "Código abierto",
+          "text": "Los modelos 3D, los esquemas de las PCB, las listas de materiales y el firmware son públicos. Fácil de reparar, sin dependencias."
+        }
+      }
+    },
+    "specs": {
+      "title": "Especificaciones técnicas.",
+      "questions": "¿Alguna pregunta? Escríbenos a {email}.",
+      "groups": {
+        "physical": "Físico",
+        "electronics": "Electrónica",
+        "trackball": "Trackball",
+        "compatibility": "Compatibilidad",
+        "box": "En la caja",
+        "support": "Soporte"
+      },
+      "labels": {
+        "material": "Material",
+        "tenting": "Inclinación",
+        "keys": "Teclas",
+        "mcu": "MCU",
+        "memory": "Memoria",
+        "connectivity": "Conexión",
+        "position": "Posición",
+        "dpi": "DPI",
+        "features": "Funciones",
+        "switches": "Switches",
+        "keycaps": "Keycaps",
+        "os": "SO",
+        "prebuilt": "Premontado",
+        "warranty": "Garantía",
+        "support": "Soporte",
+        "origin": "Origen"
+      },
+      "values": {
+        "tenting": "30 grados, incluida, ajustable",
+        "memory": "16 MB de flash",
+        "position": "Pulgar derecho (izquierdo opcional)",
+        "dpi": "400-3600, ajustable por firmware",
+        "features": "Clic izquierdo y derecho, desplazamiento, movimiento de precisión",
+        "switches": "Formato MX (Cherry, Gateron, Kailh…)",
+        "prebuilt": "Teclado montado, keycaps, soportes, cables, switches y piezas de repuesto",
+        "warranty": "3 años",
+        "support": "Correo electrónico",
+        "origin": "Dordrecht, Países Bajos"
       }
     }
   },

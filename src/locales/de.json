@@ -11,7 +11,8 @@
     "comingSoon": "Demnächst verfügbar"
   },
   "header": {
-    "tagline": "Ergonomische Tastaturen für Profis, die den ganzen Tag tippen"
+    "tagline": "Ergonomische Tastaturen für Profis, die den ganzen Tag tippen",
+    "features": "Funktionen"
   },
   "hero": {
     "title": "Ergonomische Tastaturen mit integriertem Trackball."
@@ -239,6 +240,141 @@
       "volume": {
         "q": "Bieten Sie Großbestellungen an?",
         "a": "Ja. Fordern Sie ein Angebot mit der Anzahl der Tastaturen und eventuellen individuellen Optionen an, und wir antworten innerhalb von 2 Tagen."
+      }
+    }
+  },
+  "features": {
+    "description": "Hardware- und Firmware-Funktionen der {brand}-Tastaturen.",
+    "privacy": {
+      "title": "Privatsphäre ab Werk.",
+      "intro": "Nichts zu installieren, nichts in der Cloud, nichts kabellos.",
+      "items": {
+        "noSoftware": {
+          "title": "Keine Software nötig",
+          "text": "Der Computer erkennt eine normale Tastatur und Maus. Keine Treiber, kein Konto, nichts zu installieren."
+        },
+        "onKeyboard": {
+          "title": "Alles liegt auf der Tastatur",
+          "text": "Ihre Tastenbelegung und Einstellungen werden auf der Tastatur selbst gespeichert, nicht in der Cloud oder auf dem Computer."
+        },
+        "openSource": {
+          "title": "Prüfbarer Open-Source-Code",
+          "text": "Der Quellcode der Firmware ist öffentlich, sodass Ihre IT-Abteilung genau prüfen kann, was auf der Tastatur läuft."
+        },
+        "localTool": {
+          "title": "Konfigurationstool, das lokal läuft",
+          "text": "Argos ist eine Web-App, die in Ihrem Browser läuft und sich auf Ihrem eigenen Rechner oder in Ihrem Netzwerk betreiben lässt."
+        },
+        "noBluetooth": {
+          "title": "Kein Bluetooth",
+          "text": "Nur kabelgebunden über USB-C. Nichts wird drahtlos gesendet, und sie funktioniert auch dort, wo Bluetooth deaktiviert ist."
+        }
+      }
+    },
+    "customization": {
+      "title": "Was Sie anpassen können.",
+      "intro": "Alles in Argos, direkt im Browser. Die Einstellungen werden auf der Tastatur gespeichert und funktionieren an jedem Computer.",
+      "items": {
+        "keymap": {
+          "title": "Tastenbelegung",
+          "text": "Legen Sie jede Taste dorthin, wo Sie sie wollen. Änderungen wirken sofort und werden auf Ihrer Tastatur gespeichert: Sie funktionieren überall, ganz ohne Kompilieren."
+        },
+        "layers": {
+          "title": "Ebenen",
+          "text": "Drücken Sie eine Ebenentaste, und die gesamte Tastenbelegung wechselt. Wie die Umschalttaste, nur mit Turbo. Bis zu 8 Ebenen, jede frei konfigurierbar."
+        },
+        "pointer": {
+          "title": "Zeigermodi und DPI",
+          "text": "Stellen Sie die Zeiger-DPI und eine Präzisions-DPI ein. Halten Sie eine Modustaste gedrückt, um zu ändern, was der Trackball tut: Präzision, Drag-Scroll, Pfeiltasten, Zoom, Lautstärke, Tab-Wechsel, Rückgängig/Wiederholen oder vier eigene Tasten. Jeder Modus hat seine eigene DPI."
+        },
+        "macros": {
+          "title": "Makros",
+          "text": "Erstellen Sie beliebige Kombinationen aus Text, Tasten und Pausen, für die Tastenkürzel, die Sie täglich nutzen."
+        },
+        "languages": {
+          "title": "Unterstützung für mehrere Sprachen",
+          "text": "Sie nutzen QWERTZ, AZERTY oder ein anderes Landeslayout? Stellen Sie es direkt in der Oberfläche um. Wählen Sie dieselbe Sprache in Ihrem Betriebssystem, und die Belegung funktioniert ohne weitere Änderungen."
+        }
+      }
+    },
+    "included": {
+      "title": "Das alles bekommen Sie.",
+      "intro": "Hardware und Firmware, gebaut für die Dauer.",
+      "items": {
+        "firmware": {
+          "title": "Firmware mit vollem Funktionsumfang",
+          "text": "Drag-Scroll, Makros, Ebenen, DPI: alles inklusive. Regelmäßige Updates."
+        },
+        "warranty": {
+          "title": "3 Jahre Garantie",
+          "text": "Handgefertigt in den Niederlanden, EU. Voll abgedeckt. Wir lassen Sie nicht im Stich."
+        },
+        "materials": {
+          "title": "Hochwertige Materialien",
+          "text": "Prusament PLA, eigene Platinen, ausgewählte Hardware. Gebaut, um lange zu halten."
+        },
+        "qa": {
+          "title": "Strenge Qualitätskontrolle",
+          "text": "Mehrere Prüfpunkte während der Montage. Ersatzteile in jeder Box."
+        },
+        "guides": {
+          "title": "Anleitungen ohne Vorwissen",
+          "text": "Bebildert, Schritt für Schritt: Tastenbelegung mühelos anpassen."
+        },
+        "futureProof": {
+          "title": "Zukunftssicher",
+          "text": "RP2040, 16 MB Speicher. Neue Funktionen kommen laufend hinzu, abwärtskompatibel."
+        },
+        "support": {
+          "title": "Support von echten Menschen",
+          "text": "Per E-Mail. Keine Bots, keine KI, nur Menschen, die die Tastatur kennen."
+        },
+        "openSource": {
+          "title": "Open Source",
+          "text": "3D-Modelle, Platinenschaltpläne, Stücklisten und Firmware sind öffentlich. Leicht zu reparieren, kein Lock-in."
+        }
+      }
+    },
+    "specs": {
+      "title": "Technische Daten.",
+      "questions": "Noch Fragen? Schreiben Sie uns an {email}.",
+      "groups": {
+        "physical": "Bauweise",
+        "electronics": "Elektronik",
+        "trackball": "Trackball",
+        "compatibility": "Kompatibilität",
+        "box": "Lieferumfang",
+        "support": "Support"
+      },
+      "labels": {
+        "material": "Material",
+        "tenting": "Neigung",
+        "keys": "Tasten",
+        "mcu": "MCU",
+        "memory": "Speicher",
+        "connectivity": "Anschlüsse",
+        "position": "Position",
+        "dpi": "DPI",
+        "features": "Funktionen",
+        "switches": "Switches",
+        "keycaps": "Keycaps",
+        "os": "OS",
+        "prebuilt": "Vormontiert",
+        "warranty": "Garantie",
+        "support": "Support",
+        "origin": "Herkunft"
+      },
+      "values": {
+        "tenting": "30 Grad, inklusive, verstellbar",
+        "memory": "16 MB Flash",
+        "position": "Rechter Daumen (links optional)",
+        "dpi": "400-3600, per Firmware einstellbar",
+        "features": "Links- und Rechtsklick, Scrollen, Präzisionsbewegung",
+        "switches": "MX-Format (Cherry, Gateron, Kailh…)",
+        "prebuilt": "Montierte Tastatur, Keycaps, Neigungsfüße, Kabel, Ersatz-Switches und -Hardware",
+        "warranty": "3 Jahre",
+        "support": "E-Mail",
+        "origin": "Dordrecht, Niederlande"
       }
     }
   },

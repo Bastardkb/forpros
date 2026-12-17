@@ -11,7 +11,8 @@
     "comingSoon": "Bientôt disponible"
   },
   "header": {
-    "tagline": "Claviers ergonomiques pour les professionnels qui tapent toute la journée"
+    "tagline": "Claviers ergonomiques pour les professionnels qui tapent toute la journée",
+    "features": "Fonctionnalités"
   },
   "hero": {
     "title": "Claviers ergonomiques avec trackball intégré."
@@ -239,6 +240,141 @@
       "volume": {
         "q": "Proposez-vous des commandes en volume ?",
         "a": "Oui. Demandez un devis avec le nombre de claviers et les éventuelles options sur mesure, et nous répondons sous 2 jours."
+      }
+    }
+  },
+  "features": {
+    "description": "Fonctionnalités matérielles et logicielles des claviers {brand}.",
+    "privacy": {
+      "title": "Confidentiel par conception.",
+      "intro": "Rien à installer, rien dans le cloud, rien sans fil.",
+      "items": {
+        "noSoftware": {
+          "title": "Aucun logiciel nécessaire",
+          "text": "L’ordinateur voit un clavier et une souris ordinaires. Pas de pilotes, pas de compte, rien à installer."
+        },
+        "onKeyboard": {
+          "title": "Tout est sur le clavier",
+          "text": "Votre disposition et vos réglages sont enregistrés sur le clavier lui-même, ni dans le cloud ni sur l’ordinateur."
+        },
+        "openSource": {
+          "title": "Code open source vérifiable",
+          "text": "Le code source du firmware est public : votre équipe informatique peut vérifier exactement ce qui tourne sur le clavier."
+        },
+        "localTool": {
+          "title": "Outil de configuration utilisable en local",
+          "text": "Argos est une application web qui tourne dans votre navigateur, et peut être déployée sur votre propre machine ou réseau."
+        },
+        "noBluetooth": {
+          "title": "Pas de Bluetooth",
+          "text": "Uniquement filaire, en USB-C. Rien n’est émis sans fil, et il fonctionne là où le Bluetooth est désactivé."
+        }
+      }
+    },
+    "customization": {
+      "title": "Ce que vous pouvez personnaliser.",
+      "intro": "Tout se fait dans Argos, depuis votre navigateur. Les réglages sont enregistrés sur le clavier et fonctionnent sur n’importe quel ordinateur.",
+      "items": {
+        "keymap": {
+          "title": "Disposition",
+          "text": "Placez chaque touche où vous le souhaitez. Les changements sont immédiats et enregistrés sur votre clavier : ils fonctionnent partout, sans compilation."
+        },
+        "layers": {
+          "title": "Couches",
+          "text": "Appuyez sur une touche de couche et toute la disposition change. Comme la touche Maj, mais en version turbo. Jusqu’à 8 couches, chacune configurable."
+        },
+        "pointer": {
+          "title": "Modes du pointeur et DPI",
+          "text": "Réglez le DPI du pointeur et un DPI de précision. Maintenez une touche de mode pour changer ce que fait le trackball : précision, défilement par glissement, flèches, zoom, volume, changement d’onglet, annuler/rétablir, ou quatre touches de votre choix. Chaque mode a son propre DPI."
+        },
+        "macros": {
+          "title": "Macros",
+          "text": "Créez n’importe quelle combinaison de texte, de touches et de délais, pour les raccourcis que vous utilisez tous les jours."
+        },
+        "languages": {
+          "title": "Prise en charge de plusieurs langues",
+          "text": "Vous utilisez AZERTY, QWERTZ ou une autre disposition nationale ? Changez-la directement dans l’interface. Choisissez la même langue dans votre système et la disposition fonctionne sans autre modification."
+        }
+      }
+    },
+    "included": {
+      "title": "Voici tout ce que vous obtenez.",
+      "intro": "Matériel et firmware, conçus pour durer.",
+      "items": {
+        "firmware": {
+          "title": "Un firmware complet",
+          "text": "Défilement par glissement, macros, couches, DPI : tout est inclus. Mises à jour régulières."
+        },
+        "warranty": {
+          "title": "Garantie de 3 ans",
+          "text": "Fabriqué à la main aux Pays-Bas, UE. Entièrement couvert. On s’occupe de vous."
+        },
+        "materials": {
+          "title": "Matériaux haut de gamme",
+          "text": "PLA Prusament, circuits imprimés sur mesure, quincaillerie sélectionnée. Conçu pour durer."
+        },
+        "qa": {
+          "title": "Contrôle qualité rigoureux",
+          "text": "Plusieurs points de contrôle pendant l’assemblage. Pièces de rechange dans chaque boîte."
+        },
+        "guides": {
+          "title": "Des guides qui ne présument rien",
+          "text": "Illustrés, étape par étape : modifiez votre disposition en toute simplicité."
+        },
+        "futureProof": {
+          "title": "Pérenne",
+          "text": "RP2040, 16 Mo de stockage. De nouvelles fonctionnalités arrivent régulièrement, rétrocompatibles."
+        },
+        "support": {
+          "title": "Un vrai support humain",
+          "text": "Par e-mail. Pas de bots, pas d’IA, juste des personnes qui connaissent le clavier."
+        },
+        "openSource": {
+          "title": "Open source",
+          "text": "Modèles 3D, schémas des circuits, nomenclatures et firmware sont publics. Facile à réparer, aucune dépendance."
+        }
+      }
+    },
+    "specs": {
+      "title": "Caractéristiques techniques.",
+      "questions": "Des questions ? Écrivez-nous à {email}.",
+      "groups": {
+        "physical": "Physique",
+        "electronics": "Électronique",
+        "trackball": "Trackball",
+        "compatibility": "Compatibilité",
+        "box": "Dans la boîte",
+        "support": "Assistance"
+      },
+      "labels": {
+        "material": "Matériau",
+        "tenting": "Inclinaison",
+        "keys": "Touches",
+        "mcu": "MCU",
+        "memory": "Mémoire",
+        "connectivity": "Connectique",
+        "position": "Position",
+        "dpi": "DPI",
+        "features": "Fonctions",
+        "switches": "Switches",
+        "keycaps": "Keycaps",
+        "os": "OS",
+        "prebuilt": "Prémonté",
+        "warranty": "Garantie",
+        "support": "Assistance",
+        "origin": "Origine"
+      },
+      "values": {
+        "tenting": "30 degrés, inclus, réglable",
+        "memory": "16 Mo de flash",
+        "position": "Pouce droit (gauche en option)",
+        "dpi": "400-3600, réglable par firmware",
+        "features": "Clic gauche et droit, défilement, déplacement de précision",
+        "switches": "Format MX (Cherry, Gateron, Kailh…)",
+        "prebuilt": "Clavier assemblé, keycaps, supports, câbles, switches et quincaillerie de rechange",
+        "warranty": "3 ans",
+        "support": "E-mail",
+        "origin": "Dordrecht, Pays-Bas"
       }
     }
   },
