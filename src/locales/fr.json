@@ -45,6 +45,42 @@
     "cost": "Les frais de livraison sont calculés lors du paiement.",
     "returns": "Les frais de retour sont à votre charge."
   },
+  "trackball": {
+    "title": "Un trackball qui fait plus que pointer.",
+    "intro": "Changez de mode et le trackball devient l'outil dont votre logiciel a besoin. Partout ailleurs, c'est un pointeur normal.",
+    "items": {
+      "orbit": {
+        "label": "Blender · Fusion 360 · CAD",
+        "title": "Faites pivoter et déplacez votre modèle.",
+        "text": "Roulez pour tourner la vue 3D, sans lever la main du clavier."
+      },
+      "scrub": {
+        "label": "Premiere · DaVinci Resolve",
+        "title": "Parcourez la timeline.",
+        "text": "Roulez sur le côté pour avancer ou reculer dans votre montage."
+      },
+      "brush": {
+        "label": "Photoshop",
+        "title": "Changez la taille du pinceau.",
+        "text": "Roulez pour agrandir ou réduire le pinceau, là où vous peignez."
+      },
+      "pan": {
+        "label": "Figma",
+        "title": "Déplacez le canevas.",
+        "text": "Roulez dans n'importe quelle direction pour vous déplacer dans votre fichier."
+      },
+      "shortcuts": {
+        "label": "Raccourcis",
+        "title": "Des raccourcis prêts à l'emploi.",
+        "text": "Des menus radiaux déjà remplis avec les raccourcis de votre logiciel : les touches dont vous avez besoin sont à un geste."
+      },
+      "custom": {
+        "label": "Tout logiciel",
+        "title": "À votre façon.",
+        "text": "Associez des touches aux mouvements du trackball : roulez d'un côté pour un raccourci, de l'autre pour le suivant. Tout se règle sur la même page web que vos touches."
+      }
+    }
+  },
   "benefits": {
     "imgWrists": "Poignets pliés sur le côté sur un clavier classique, à côté de poignets droits sur un clavier séparé",
     "imgMouse": "Bras tendu sur le côté vers une souris, à côté d'un trackball sous le pouce",

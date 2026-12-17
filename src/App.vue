@@ -10,6 +10,7 @@ import HeroSection from './components/HeroSection.vue'
 import ManagerSection from './components/ManagerSection.vue'
 import QuoteSection from './components/QuoteSection.vue'
 import ReviewsSection from './components/ReviewsSection.vue'
+import TrackballSection from './components/TrackballSection.vue'
 </script>
 
 <template>
@@ -18,6 +19,7 @@ import ReviewsSection from './components/ReviewsSection.vue'
     <main class="flex-1">
       <HeroSection />
       <BoardsSection />
+      <TrackballSection />
       <BenefitsSection />
       <ManagerSection />
       <ReviewsSection />

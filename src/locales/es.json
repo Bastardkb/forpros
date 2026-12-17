@@ -45,6 +45,42 @@
     "cost": "El envío se calcula al pagar.",
     "returns": "Tú pagas el envío de la devolución."
   },
+  "trackball": {
+    "title": "Un trackball que hace más que apuntar.",
+    "intro": "Cambia de modo y el trackball se convierte en la herramienta que necesita tu programa. En todo lo demás, es un puntero normal.",
+    "items": {
+      "orbit": {
+        "label": "Blender · Fusion 360 · CAD",
+        "title": "Gira y desplaza tu modelo.",
+        "text": "Rueda para girar la vista 3D sin quitar la mano del teclado."
+      },
+      "scrub": {
+        "label": "Premiere · DaVinci Resolve",
+        "title": "Recorre la línea de tiempo.",
+        "text": "Rueda hacia los lados para moverte por tu montaje."
+      },
+      "brush": {
+        "label": "Photoshop",
+        "title": "Cambia el tamaño del pincel.",
+        "text": "Rueda para hacer el pincel más grande o más pequeño, justo donde pintas."
+      },
+      "pan": {
+        "label": "Figma",
+        "title": "Desplaza el lienzo.",
+        "text": "Rueda en cualquier dirección para moverte por tu archivo."
+      },
+      "shortcuts": {
+        "label": "Atajos",
+        "title": "Atajos listos para usar.",
+        "text": "Los menús radiales ya vienen con los atajos de tu software, así que las teclas que necesitas están a un movimiento."
+      },
+      "custom": {
+        "label": "Cualquier software",
+        "title": "Hazlo tuyo.",
+        "text": "Asigna teclas a los movimientos del trackball: rueda hacia un lado para un atajo y hacia otro para el siguiente. Se configura en la misma página web que tus teclas."
+      }
+    }
+  },
   "benefits": {
     "imgWrists": "Muñecas dobladas hacia los lados en un teclado normal, junto a muñecas rectas en un teclado dividido",
     "imgMouse": "Estirar el brazo hacia un ratón, junto a un trackball bajo el pulgar",

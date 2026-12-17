@@ -45,6 +45,42 @@
     "cost": "Die Versandkosten werden an der Kasse berechnet.",
     "returns": "Die Kosten für den Rückversand tragen Sie."
   },
+  "trackball": {
+    "title": "Ein Trackball, der mehr kann als zeigen.",
+    "intro": "Wechseln Sie den Modus, und der Trackball wird zum Werkzeug für Ihr Programm. Überall sonst ist er ein normaler Zeiger.",
+    "items": {
+      "orbit": {
+        "label": "Blender · Fusion 360 · CAD",
+        "title": "Modell drehen und verschieben.",
+        "text": "Rollen Sie, um die 3D-Ansicht zu drehen, ohne die Hand von der Tastatur zu nehmen."
+      },
+      "scrub": {
+        "label": "Premiere · DaVinci Resolve",
+        "title": "Durch die Timeline scrubben.",
+        "text": "Rollen Sie seitwärts, um sich durch Ihren Schnitt zu bewegen."
+      },
+      "brush": {
+        "label": "Photoshop",
+        "title": "Pinselgröße ändern.",
+        "text": "Rollen Sie, um den Pinsel größer oder kleiner zu machen, direkt beim Malen."
+      },
+      "pan": {
+        "label": "Figma",
+        "title": "Arbeitsfläche verschieben.",
+        "text": "Rollen Sie in jede Richtung, um sich durch Ihre Datei zu bewegen."
+      },
+      "shortcuts": {
+        "label": "App-Shortcuts",
+        "title": "Shortcuts, sofort einsatzbereit.",
+        "text": "Radialmenüs sind schon mit den Shortcuts für Ihre Software belegt. Die Tasten, die Sie brauchen, sind nur eine Bewegung entfernt."
+      },
+      "custom": {
+        "label": "Jede Software",
+        "title": "Ganz nach Ihren Wünschen.",
+        "text": "Legen Sie Tasten auf Trackball-Bewegungen: in eine Richtung rollen für einen Shortcut, in eine andere für den nächsten. Eingerichtet wird das auf derselben Webseite wie Ihre Tasten."
+      }
+    }
+  },
   "benefits": {
     "imgWrists": "Seitlich abgeknickte Handgelenke auf einer normalen Tastatur, daneben gerade Handgelenke auf einer geteilten Tastatur",
     "imgMouse": "Seitliches Greifen nach der Maus, daneben ein Trackball unter dem Daumen",
@@ -201,7 +237,7 @@
       },
       "warranty": {
         "q": "Was deckt die Garantie ab?",
-        "a": "Drei Jahre auf Teile und Reparaturen. Schreiben Sie uns, und wir reparieren oder ersetzen sie."
+        "a": "Drei Jahre auf Teile und Reparaturen. Kontaktieren Sie uns, und wir reparieren oder ersetzen sie."
       },
       "adaptation": {
         "q": "Wie lange dauert die Eingewöhnung?",

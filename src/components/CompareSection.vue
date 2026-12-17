@@ -8,7 +8,7 @@ const formatPrice = useFormatPrice()
 </script>
 
 <template>
-  <section id="compare" class="border-t-2 border-base-content py-14">
+  <section id="compare" class="border-t border-base-content/20 bg-base-200 py-14">
     <div class="wrap">
       <h2 class="h-section mb-8">{{ t('compare.title') }}</h2>
       <div class="overflow-x-auto">
@@ -36,12 +36,13 @@ const formatPrice = useFormatPrice()
               <th scope="row" class="py-3 pr-4 font-semibold">{{ t('compare.price') }}</th>
               <td v-for="board in boards" :key="board.id" class="py-3 pr-4">
                 <span class="font-semibold">{{ formatPrice(board.priceExVat) }}</span>
-                <span class="muted"> {{ t('boards.exclVat') }}</span>
+                <span class="muted ml-1">{{ t('boards.exclVat') }}</span>
               </td>
             </tr>
           </tbody>
         </table>
       </div>
+      <a class="link mt-6 inline-block font-semibold" href="/features/">See all features →</a>
     </div>
   </section>
 </template>

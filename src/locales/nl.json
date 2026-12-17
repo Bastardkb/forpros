@@ -45,6 +45,42 @@
     "cost": "Verzendkosten worden berekend bij het afrekenen.",
     "returns": "Je betaalt zelf de retourzending."
   },
+  "trackball": {
+    "title": "Een trackball die meer doet dan aanwijzen.",
+    "intro": "Wissel van modus en de trackball wordt het gereedschap dat je programma nodig heeft. Overal elders is het een gewone aanwijzer.",
+    "items": {
+      "orbit": {
+        "label": "Blender · Fusion 360 · CAD",
+        "title": "Draai en verschuif je model.",
+        "text": "Rol om de 3D-weergave te draaien, zonder je hand van het toetsenbord te halen."
+      },
+      "scrub": {
+        "label": "Premiere · DaVinci Resolve",
+        "title": "Scrub door de tijdlijn.",
+        "text": "Rol opzij om door je montage te bewegen."
+      },
+      "brush": {
+        "label": "Photoshop",
+        "title": "Verander de penseelgrootte.",
+        "text": "Rol om het penseel groter of kleiner te maken, precies waar je schildert."
+      },
+      "pan": {
+        "label": "Figma",
+        "title": "Verschuif het canvas.",
+        "text": "Rol in elke richting om door je bestand te bewegen."
+      },
+      "shortcuts": {
+        "label": "Sneltoetsen",
+        "title": "Sneltoetsen, klaar voor gebruik.",
+        "text": "Radiale menu's staan al vol met de sneltoetsen voor je software, dus de toetsen die je nodig hebt zijn één beweging verwijderd."
+      },
+      "custom": {
+        "label": "Elke software",
+        "title": "Maak het van jou.",
+        "text": "Koppel toetsen aan bewegingen van de trackball: rol de ene kant op voor een sneltoets, de andere kant op voor de volgende. Je stelt het in op dezelfde webpagina als je toetsen."
+      }
+    }
+  },
   "benefits": {
     "imgWrists": "Zijwaarts geknikte polsen op een gewoon toetsenbord, naast rechte polsen op een gesplitst toetsenbord",
     "imgMouse": "Opzij reiken naar een muis, naast een trackball onder de duim",

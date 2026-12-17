@@ -50,7 +50,7 @@ function buyHref(board: Board) {
               <div>
                 <div class="font-display text-3xl leading-none font-black tracking-[-0.03em]">
                   {{ formatPrice(board.priceExVat) }}
-                  <span class="font-sans text-sm font-semibold tracking-normal">{{
+                  <span class="ml-1.5 font-sans text-sm font-semibold tracking-normal">{{
                     t('boards.exclVat')
                   }}</span>
                 </div>

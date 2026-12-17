@@ -8,7 +8,7 @@ const { t } = useI18n()
 </script>
 
 <template>
-  <section id="benefits" class="border-t-2 border-base-content py-14">
+  <section id="benefits" class="border-t border-base-content/20 py-14">
     <div class="wrap">
       <div class="mb-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
         <img
@@ -25,11 +25,11 @@ const { t } = useI18n()
         />
       </div>
       <h2 class="h-section mb-2 max-w-[20ch]">{{ t('benefits.title') }}</h2>
-      <p class="muted mb-8 max-w-[58ch]">
+      <p class="muted mb-5 max-w-[58ch]">
         {{ t('benefits.intro') }}
       </p>
 
-      <div class="grid grid-cols-1 border-t-2 border-base-content sm:grid-cols-2">
+      <div class="grid grid-cols-1 sm:grid-cols-2">
         <div
           v-for="b in benefits"
           :key="b"

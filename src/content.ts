@@ -69,6 +69,9 @@ export const comparisonRows = [
 
 export const trust = ['madeInEu', 'warranty', 'returns', 'payment', 'noSoftware'] as const
 
+// Trackball modes section (trackball.items.<key>), shown above the benefits.
+export const trackballModes = ['orbit', 'scrub', 'brush', 'pan', 'shortcuts', 'custom'] as const
+
 export const benefits = ['mouse', 'split', 'tented', 'custom', 'noInstall'] as const
 
 export const details = ['invoice', 'returns', 'layouts', 'os', 'adaptation', 'local'] as const

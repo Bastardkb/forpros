@@ -11,13 +11,14 @@ export default defineConfig({
   // Pages are separate HTML entries (see build.rollupOptions.input), not client-side routes.
   base: './',
   build: {
-    // The landing page plus the English-only legal pages, each served at /<name>/.
+    // The landing page, the features page and the legal pages, each served at /<name>/.
     rollupOptions: {
       input: {
         main: fileURLToPath(new URL('./index.html', import.meta.url)),
         terms: fileURLToPath(new URL('./terms/index.html', import.meta.url)),
         privacy: fileURLToPath(new URL('./privacy/index.html', import.meta.url)),
         returns: fileURLToPath(new URL('./returns/index.html', import.meta.url)),
+        features: fileURLToPath(new URL('./features/index.html', import.meta.url)),
       },
     },
   },
