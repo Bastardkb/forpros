@@ -255,5 +255,11 @@
     "US": "Vereinigte Staaten",
     "CA": "Kanada",
     "other": "Anderes"
+  },
+  "cookies": {
+    "label": "Cookie-Hinweis",
+    "text": "Wir verwenden Cookies und lokalen Speicher, um Ihre Sprachwahl zu speichern und Kundenbewertungen anzuzeigen.",
+    "more": "Datenschutzerklärung",
+    "ok": "OK"
   }
 }

@@ -255,5 +255,11 @@
     "US": "Verenigde Staten",
     "CA": "Canada",
     "other": "Anders"
+  },
+  "cookies": {
+    "label": "Cookiemelding",
+    "text": "We gebruiken cookies en lokale opslag om je taalkeuze te onthouden en klantreviews te tonen.",
+    "more": "Privacybeleid",
+    "ok": "OK"
   }
 }

@@ -85,8 +85,8 @@ export const company = {
 
 export const legalLinks = [
   { key: 'terms', href: '/terms/' },
-  { key: 'privacy', href: '/privacy' },
-  { key: 'returns', href: '/returns' },
+  { key: 'privacy', href: '/privacy/' },
+  { key: 'returns', href: '/returns/' },
 ] as const
 
 export const faq = [

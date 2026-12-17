@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { useI18n } from 'vue-i18n'
 import { BRAND, company, legalLinks, SALES_EMAIL } from '../content'
+import CookieBanner from './CookieBanner.vue'
 
 const { t } = useI18n()
 </script>
@@ -29,5 +30,6 @@ const { t } = useI18n()
         }}</a>
       </nav>
     </div>
+    <CookieBanner />
   </footer>
 </template>
