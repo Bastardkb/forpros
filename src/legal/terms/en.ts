@@ -119,7 +119,7 @@ export default {
       ],
     },
     {
-      p: '10.3. Any warranty (period) granted by the manufacturer applies to the goods sold and delivered by Seller. Unless stated otherwise, Seller gives a one-year warranty on the goods or products it delivers.',
+      p: '10.3. Any warranty (period) granted by the manufacturer applies to the goods sold and delivered by Seller. Unless stated otherwise, Seller gives a three-year warranty on the goods or products it delivers.',
     },
 
     { h: 'Article 11: Reporting defects within 5 working days' },
@@ -130,7 +130,7 @@ export default {
       p: '11.2. Visible defects or shortages must be reported to Seller in writing within five (5) working days of delivery.',
     },
     {
-      p: '11.3. Hidden defects must be reported to Seller in writing within five (5) working days of discovery, and no later than one month after delivery.',
+      p: '11.3. Hidden defects can be reported to Seller in writing at any time during the warranty period referred to in Article 10.3.',
     },
     {
       p: '11.4. If Buyer’s complaint is justified, Seller may choose either to replace the rejected product at Seller’s expense or to credit Buyer with an amount equal to the price Buyer owes for the rejected product. In that case Seller is not obliged to compensate any damage suffered by Buyer.',
@@ -185,7 +185,7 @@ export default {
 
     { h: 'Article 16: Consumer right of withdrawal' },
     {
-      p: '16.1. When buying goods, a Buyer who is a consumer may dissolve the Agreement without giving reasons (right of withdrawal) for 14 days. This cooling-off period starts on the day after the consumer receives the product.',
+      p: '16.1. When buying goods, a Buyer who is a consumer may dissolve the Agreement without giving reasons (right of withdrawal) for 30 days. This cooling-off period starts on the day after the consumer receives the product.',
     },
     {
       p: '16.2. During the cooling-off period the consumer will handle the goods and packaging with care. The consumer will unpack or use the product only to the extent needed to decide whether to keep it. If the consumer exercises the right of withdrawal, they will return the product to Seller with all accessories supplied and, where reasonably possible, in its original condition and packaging, following the reasonable and clear instructions provided by Seller. The cost of returning the product is borne by the consumer.',

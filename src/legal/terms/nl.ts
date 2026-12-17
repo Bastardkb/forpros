@@ -121,7 +121,7 @@ export default {
       ],
     },
     {
-      p: '10.3. Op de door Verkoper verkochte en geleverde goederen is een eventuele door de fabrikant verstrekte garantie(termijn) van toepassing. Tenzij anders vermeld, geeft Verkoper één jaar garantie op de door hem geleverde goederen of producten.',
+      p: '10.3. Op de door Verkoper verkochte en geleverde goederen is een eventuele door de fabrikant verstrekte garantie(termijn) van toepassing. Tenzij anders vermeld, geeft Verkoper drie jaar garantie op de door hem geleverde goederen of producten.',
     },
 
     { h: 'Artikel 11: Melden van gebreken binnen 5 werkdagen' },
@@ -132,7 +132,7 @@ export default {
       p: '11.2. Zichtbare gebreken of tekorten moeten binnen vijf (5) werkdagen na aflevering schriftelijk aan Verkoper worden gemeld.',
     },
     {
-      p: '11.3. Verborgen gebreken moeten binnen vijf (5) werkdagen na ontdekking, en uiterlijk één maand na aflevering, schriftelijk aan Verkoper worden gemeld.',
+      p: '11.3. Verborgen gebreken kunnen op elk moment tijdens de in artikel 10.3 bedoelde garantieperiode schriftelijk aan Verkoper worden gemeld.',
     },
     {
       p: '11.4. Is de klacht van Koper gegrond, dan kan Verkoper ervoor kiezen het afgekeurde product voor zijn rekening te vervangen, of Koper te crediteren voor een bedrag gelijk aan de prijs die Koper voor het afgekeurde product verschuldigd is. Verkoper is in dat geval niet gehouden tot vergoeding van door Koper geleden schade.',
@@ -187,7 +187,7 @@ export default {
 
     { h: 'Artikel 16: Herroepingsrecht van de consument' },
     {
-      p: '16.1. Bij de aankoop van goederen kan een Koper die consument is de Overeenkomst gedurende 14 dagen zonder opgave van redenen ontbinden (herroepingsrecht). Deze bedenktijd gaat in op de dag na ontvangst van het product door de consument.',
+      p: '16.1. Bij de aankoop van goederen kan een Koper die consument is de Overeenkomst gedurende 30 dagen zonder opgave van redenen ontbinden (herroepingsrecht). Deze bedenktijd gaat in op de dag na ontvangst van het product door de consument.',
     },
     {
       p: '16.2. Tijdens de bedenktijd gaat de consument zorgvuldig om met het product en de verpakking. De consument pakt het product slechts uit of gebruikt het slechts in de mate die nodig is om te beoordelen of hij het wil behouden. Maakt de consument gebruik van zijn herroepingsrecht, dan stuurt hij het product met alle geleverde toebehoren en, indien redelijkerwijs mogelijk, in de originele staat en verpakking terug naar Verkoper, volgens de redelijke en duidelijke instructies van Verkoper. De kosten van terugzending komen voor rekening van de consument.',

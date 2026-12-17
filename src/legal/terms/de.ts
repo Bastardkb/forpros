@@ -121,7 +121,7 @@ export default {
       ],
     },
     {
-      p: '10.3. Für die vom Verkäufer verkauften und gelieferten Waren gilt eine etwaige vom Hersteller gewährte Garantie(frist). Sofern nicht anders angegeben, gewährt der Verkäufer auf die von ihm gelieferten Waren oder Produkte eine Garantie von einem Jahr.',
+      p: '10.3. Für die vom Verkäufer verkauften und gelieferten Waren gilt eine etwaige vom Hersteller gewährte Garantie(frist). Sofern nicht anders angegeben, gewährt der Verkäufer auf die von ihm gelieferten Waren oder Produkte eine Garantie von drei Jahren.',
     },
 
     { h: 'Artikel 11: Meldung von Mängeln innerhalb von 5 Werktagen' },
@@ -132,7 +132,7 @@ export default {
       p: '11.2. Sichtbare Mängel oder Fehlmengen sind dem Verkäufer innerhalb von fünf (5) Werktagen nach Lieferung schriftlich zu melden.',
     },
     {
-      p: '11.3. Versteckte Mängel sind dem Verkäufer innerhalb von fünf (5) Werktagen nach ihrer Entdeckung, spätestens jedoch einen Monat nach Lieferung, schriftlich zu melden.',
+      p: '11.3. Versteckte Mängel können dem Verkäufer jederzeit während der in Artikel 10.3 genannten Garantiezeit schriftlich gemeldet werden.',
     },
     {
       p: '11.4. Ist die Reklamation des Käufers berechtigt, kann der Verkäufer wählen, ob er das beanstandete Produkt auf seine Kosten ersetzt oder dem Käufer einen Betrag gutschreibt, der dem Preis entspricht, den der Käufer für das beanstandete Produkt schuldet. Der Verkäufer ist in diesem Fall nicht verpflichtet, einen dem Käufer entstandenen Schaden zu ersetzen.',
@@ -187,7 +187,7 @@ export default {
 
     { h: 'Artikel 16: Widerrufsrecht des Verbrauchers' },
     {
-      p: '16.1. Beim Kauf von Waren kann ein Käufer, der Verbraucher ist, den Vertrag innerhalb von 14 Tagen ohne Angabe von Gründen auflösen (Widerrufsrecht). Diese Widerrufsfrist beginnt an dem Tag, der auf den Erhalt des Produkts durch den Verbraucher folgt.',
+      p: '16.1. Beim Kauf von Waren kann ein Käufer, der Verbraucher ist, den Vertrag innerhalb von 30 Tagen ohne Angabe von Gründen auflösen (Widerrufsrecht). Diese Widerrufsfrist beginnt an dem Tag, der auf den Erhalt des Produkts durch den Verbraucher folgt.',
     },
     {
       p: '16.2. Während der Widerrufsfrist geht der Verbraucher sorgsam mit der Ware und der Verpackung um. Er packt das Produkt nur aus oder benutzt es nur in dem Umfang, der nötig ist, um zu entscheiden, ob er es behalten möchte. Übt der Verbraucher sein Widerrufsrecht aus, sendet er das Produkt mit allem gelieferten Zubehör und, soweit vernünftigerweise möglich, im Originalzustand und in der Originalverpackung an den Verkäufer zurück, entsprechend den vernünftigen und klaren Anweisungen des Verkäufers. Die Kosten der Rücksendung trägt der Verbraucher.',

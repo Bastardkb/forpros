@@ -121,7 +121,7 @@ export default {
       ],
     },
     {
-      p: '10.3. A los bienes vendidos y entregados por el Vendedor se aplica la garantía (y su plazo) que conceda el fabricante. Salvo que se indique otra cosa, el Vendedor ofrece una garantía de un año sobre los bienes o productos que entrega.',
+      p: '10.3. A los bienes vendidos y entregados por el Vendedor se aplica la garantía (y su plazo) que conceda el fabricante. Salvo que se indique otra cosa, el Vendedor ofrece una garantía de tres años sobre los bienes o productos que entrega.',
     },
 
     { h: 'Artículo 11: Comunicación de defectos en 5 días hábiles' },
@@ -132,7 +132,7 @@ export default {
       p: '11.2. Los defectos visibles o faltas deben comunicarse por escrito al Vendedor en un plazo de cinco (5) días hábiles desde la entrega.',
     },
     {
-      p: '11.3. Los defectos ocultos deben comunicarse por escrito al Vendedor en un plazo de cinco (5) días hábiles desde su descubrimiento, y como máximo un mes después de la entrega.',
+      p: '11.3. Los defectos ocultos pueden comunicarse por escrito al Vendedor en cualquier momento durante el periodo de garantía indicado en el artículo 10.3.',
     },
     {
       p: '11.4. Si la reclamación del Comprador está justificada, el Vendedor puede optar por sustituir a su cargo el producto rechazado o abonar al Comprador un importe igual al precio que este adeuda por el producto rechazado. En ese caso, el Vendedor no está obligado a indemnizar ningún daño sufrido por el Comprador.',
@@ -187,7 +187,7 @@ export default {
 
     { h: 'Artículo 16: Derecho de desistimiento del consumidor' },
     {
-      p: '16.1. En la compra de bienes, el Comprador que sea consumidor puede resolver el Contrato sin indicar el motivo (derecho de desistimiento) durante 14 días. Este plazo de desistimiento comienza el día siguiente a la recepción del producto por el consumidor.',
+      p: '16.1. En la compra de bienes, el Comprador que sea consumidor puede resolver el Contrato sin indicar el motivo (derecho de desistimiento) durante 30 días. Este plazo de desistimiento comienza el día siguiente a la recepción del producto por el consumidor.',
     },
     {
       p: '16.2. Durante el plazo de desistimiento, el consumidor tratará los bienes y el embalaje con cuidado. Solo desembalará o usará el producto en la medida necesaria para decidir si desea conservarlo. Si ejerce el derecho de desistimiento, devolverá el producto al Vendedor con todos los accesorios suministrados y, en la medida de lo razonablemente posible, en su estado y embalaje originales, siguiendo las instrucciones razonables y claras del Vendedor. Los gastos de devolución corren a cargo del consumidor.',

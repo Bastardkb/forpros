@@ -121,7 +121,7 @@ export default {
       ],
     },
     {
-      p: '10.3. Toute garantie (et durée de garantie) accordée par le fabricant s’applique aux marchandises vendues et livrées par le Vendeur. Sauf indication contraire, le Vendeur accorde une garantie d’un an sur les marchandises ou produits qu’il livre.',
+      p: '10.3. Toute garantie (et durée de garantie) accordée par le fabricant s’applique aux marchandises vendues et livrées par le Vendeur. Sauf indication contraire, le Vendeur accorde une garantie de trois ans sur les marchandises ou produits qu’il livre.',
     },
 
     { h: 'Article 11 : Signalement des défauts sous 5 jours ouvrables' },
@@ -132,7 +132,7 @@ export default {
       p: '11.2. Les défauts apparents ou manquants doivent être signalés par écrit au Vendeur dans les cinq (5) jours ouvrables suivant la livraison.',
     },
     {
-      p: '11.3. Les défauts cachés doivent être signalés par écrit au Vendeur dans les cinq (5) jours ouvrables suivant leur découverte, et au plus tard un mois après la livraison.',
+      p: '11.3. Les défauts cachés peuvent être signalés par écrit au Vendeur à tout moment pendant la période de garantie visée à l’article 10.3.',
     },
     {
       p: '11.4. Si la réclamation de l’Acheteur est fondée, le Vendeur peut choisir soit de remplacer à ses frais le produit refusé, soit de créditer l’Acheteur d’un montant égal au prix dû pour le produit refusé. Le Vendeur n’est alors tenu d’indemniser aucun dommage subi par l’Acheteur.',
@@ -187,7 +187,7 @@ export default {
 
     { h: 'Article 16 : Droit de rétractation du consommateur' },
     {
-      p: '16.1. Lors de l’achat de marchandises, l’Acheteur qui est un consommateur peut résoudre le Contrat sans donner de motif (droit de rétractation) pendant 14 jours. Ce délai de rétractation commence le jour suivant la réception du produit par le consommateur.',
+      p: '16.1. Lors de l’achat de marchandises, l’Acheteur qui est un consommateur peut résoudre le Contrat sans donner de motif (droit de rétractation) pendant 30 jours. Ce délai de rétractation commence le jour suivant la réception du produit par le consommateur.',
     },
     {
       p: '16.2. Pendant le délai de rétractation, le consommateur manipule les marchandises et l’emballage avec soin. Il ne déballe ou n’utilise le produit que dans la mesure nécessaire pour décider s’il souhaite le conserver. S’il exerce son droit de rétractation, il renvoie le produit au Vendeur avec tous les accessoires fournis et, dans la mesure raisonnablement possible, dans son état et son emballage d’origine, conformément aux instructions raisonnables et claires du Vendeur. Les frais de retour sont à la charge du consommateur.',
