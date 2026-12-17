@@ -22,13 +22,11 @@
     "several": "¿Varios teclados u opciones a medida?",
     "requestQuote": "Pedir presupuesto",
     "dilemmaMax": {
-      "forWho": "Tu primer teclado dividido.",
       "description": "Teclas bajas y planas que se sienten como un portátil, para que el cambio sea fácil. Un trackball queda justo al lado de tus dedos índice y corazón.",
-      "spec": "Con cable USB-C · 56 teclas · soportes de inclinación incluidos · RGB por tecla",
-      "alt": "Teclado dividido Dilemma Max con un trackball rojo en la mitad derecha"
+      "spec": "Con cable USB-C · 36 teclas · soportes de inclinación incluidos · RGB por tecla",
+      "alt": "Teclado dividido Dilemma con un trackball rojo en la mitad derecha"
     },
     "charybdis": {
-      "forWho": "La configuración ergonómica completa.",
       "description": "Teclas dispuestas en un cuenco curvo que sigue la longitud de tus dedos, con un trackball bajo el pulgar derecho. El teclado más cómodo que fabricamos.",
       "spec": "Con cable USB-C · 56 teclas · soportes de inclinación incluidos · sin RGB",
       "alt": "Teclado dividido Charybdis con un trackball rojo en la mitad derecha"
@@ -130,7 +128,7 @@
       },
       "adaptation": {
         "title": "Periodo de adaptación",
-        "text": "Unas 2 semanas para el Dilemma Max, y alrededor de un mes para el Charybdis."
+        "text": "Unas 2 semanas para el Dilemma, y alrededor de un mes para el Charybdis."
       },
       "local": {
         "title": "Personalización solo en local",
@@ -168,7 +166,7 @@
       },
       "keys": {
         "label": "Teclas",
-        "dilemmaMax": "56",
+        "dilemmaMax": "36",
         "charybdis": "56"
       },
       "lighting": {
@@ -195,26 +193,13 @@
   "quote": {
     "title": "Pide un presupuesto.",
     "intro": "Para varios teclados u opciones a medida. Respondemos en 2 días con un presupuesto y un enlace de pago. Paga con tarjeta o transferencia, y la factura se genera por ti.",
-    "orEmail": "O escribe a {email}.",
-    "sentTitle": "Gracias, hemos recibido tu solicitud.",
-    "sentText": "Te enviaremos el presupuesto a {email} en 2 días. ¿Tienes preguntas mientras tanto? Escribe a {sales}.",
-    "name": "Nombre completo",
-    "email": "Correo electrónico",
-    "company": "Empresa",
-    "optional": "(opcional)",
-    "country": "País",
-    "choose": "Elige…",
-    "keyboard": "Teclado",
-    "both": "Ambos",
-    "quantity": "Cantidad",
-    "fiveOrMore": "5 o más",
-    "phone": "Teléfono",
-    "notes": "Notas",
-    "notesPlaceholder": "Opciones a medida, distribuciones, dirección de entrega o plazo",
-    "website": "Sitio web",
-    "send": "Enviar solicitud",
-    "sending": "Enviando…",
-    "error": "No se pudo enviar tu solicitud. Envíala por correo a {email}."
+    "orEmail": "Copia la plantilla de abajo, rellénala y envíala a {email}.",
+    "subject": "Solicitud de presupuesto",
+    "templateTitle": "Plantilla de correo",
+    "copy": "Copiar plantilla",
+    "copied": "Copiado",
+    "emailSales": "Abrir correo",
+    "template": "Hola:\n\nMe gustaría recibir un presupuesto para:\n\nTeclado (Charybdis / Dilemma):\nCantidad:\nOpciones a medida o distribuciones:\n\nNombre:\nEmpresa:\nNIF-IVA:\nPaís:\nDirección de entrega:\nPlazo:\n\nGracias,"
   },
   "faq": {
     "title": "Preguntas.",
@@ -241,7 +226,7 @@
       },
       "adaptation": {
         "q": "¿Cuánto se tarda en acostumbrarse?",
-        "a": "Unas 2 semanas para el Dilemma Max, y alrededor de un mes para el Charybdis. Si no te funciona, tienes 30 días para devolverlo."
+        "a": "Unas 2 semanas para el Dilemma, y alrededor de un mes para el Charybdis. Si no te funciona, tienes 30 días para devolverlo."
       },
       "lockedDown": {
         "q": "¿Funciona en un portátil de empresa bloqueado?",
@@ -267,30 +252,6 @@
       "privacy": "Política de privacidad",
       "returns": "Política de devoluciones"
     }
-  },
-  "countries": {
-    "NL": "Países Bajos",
-    "BE": "Bélgica",
-    "DE": "Alemania",
-    "FR": "Francia",
-    "LU": "Luxemburgo",
-    "AT": "Austria",
-    "IE": "Irlanda",
-    "IT": "Italia",
-    "ES": "España",
-    "PT": "Portugal",
-    "DK": "Dinamarca",
-    "SE": "Suecia",
-    "FI": "Finlandia",
-    "PL": "Polonia",
-    "CZ": "Chequia",
-    "otherEu": "Otro país de la UE",
-    "GB": "Reino Unido",
-    "CH": "Suiza",
-    "NO": "Noruega",
-    "US": "Estados Unidos",
-    "CA": "Canadá",
-    "other": "Otro"
   },
   "cookies": {
     "label": "Aviso de cookies",

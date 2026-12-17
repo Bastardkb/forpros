@@ -22,13 +22,11 @@
     "several": "Plusieurs claviers ou des options sur mesure ?",
     "requestQuote": "Demander un devis",
     "dilemmaMax": {
-      "forWho": "Votre premier clavier séparé.",
       "description": "Des touches basses et plates, proches d'un ordinateur portable, pour une transition facile. Un trackball se trouve juste à côté de l'index et du majeur.",
-      "spec": "Filaire USB-C · 56 touches · supports d'inclinaison inclus · RGB par touche",
-      "alt": "Clavier séparé Dilemma Max avec un trackball rouge sur la moitié droite"
+      "spec": "Filaire USB-C · 36 touches · supports d'inclinaison inclus · RGB par touche",
+      "alt": "Clavier séparé Dilemma avec un trackball rouge sur la moitié droite"
     },
     "charybdis": {
-      "forWho": "L'installation ergonomique complète.",
       "description": "Des touches disposées dans un creux incurvé qui suit la longueur de vos doigts, avec un trackball sous le pouce droit. Le clavier le plus confortable que nous fabriquons.",
       "spec": "Filaire USB-C · 56 touches · supports d'inclinaison inclus · sans RGB",
       "alt": "Clavier séparé Charybdis avec un trackball rouge sur la moitié droite"
@@ -130,7 +128,7 @@
       },
       "adaptation": {
         "title": "Période d'adaptation",
-        "text": "Environ 2 semaines pour le Dilemma Max, et environ un mois pour le Charybdis."
+        "text": "Environ 2 semaines pour le Dilemma, et environ un mois pour le Charybdis."
       },
       "local": {
         "title": "Personnalisation 100 % locale",
@@ -168,7 +166,7 @@
       },
       "keys": {
         "label": "Touches",
-        "dilemmaMax": "56",
+        "dilemmaMax": "36",
         "charybdis": "56"
       },
       "lighting": {
@@ -195,26 +193,13 @@
   "quote": {
     "title": "Demander un devis.",
     "intro": "Pour plusieurs claviers ou des options sur mesure. Nous répondons sous 2 jours avec un devis et un lien de paiement. Payez par carte ou virement, la facture est établie pour vous.",
-    "orEmail": "Ou écrivez à {email}.",
-    "sentTitle": "Merci, nous avons bien reçu votre demande.",
-    "sentText": "Nous enverrons votre devis à {email} sous 2 jours. Des questions d'ici là ? Écrivez à {sales}.",
-    "name": "Nom complet",
-    "email": "E-mail",
-    "company": "Entreprise",
-    "optional": "(facultatif)",
-    "country": "Pays",
-    "choose": "Choisir…",
-    "keyboard": "Clavier",
-    "both": "Les deux",
-    "quantity": "Quantité",
-    "fiveOrMore": "5 ou plus",
-    "phone": "Téléphone",
-    "notes": "Remarques",
-    "notesPlaceholder": "Options sur mesure, dispositions, adresse de livraison ou délai",
-    "website": "Site web",
-    "send": "Envoyer la demande",
-    "sending": "Envoi…",
-    "error": "Votre demande n'a pas pu être envoyée. Merci de l'envoyer par e-mail à {email}."
+    "orEmail": "Copiez le modèle ci-dessous, complétez-le et envoyez-le à {email}.",
+    "subject": "Demande de devis",
+    "templateTitle": "Modèle d’e-mail",
+    "copy": "Copier le modèle",
+    "copied": "Copié",
+    "emailSales": "Ouvrir l’e-mail",
+    "template": "Bonjour,\n\nJe souhaite recevoir un devis pour :\n\nClavier (Charybdis / Dilemma) :\nQuantité :\nOptions sur mesure ou dispositions :\n\nNom :\nEntreprise :\nNuméro de TVA :\nPays :\nAdresse de livraison :\nDélai :\n\nMerci,"
   },
   "faq": {
     "title": "Questions.",
@@ -241,7 +226,7 @@
       },
       "adaptation": {
         "q": "Combien de temps faut-il pour s'y habituer ?",
-        "a": "Environ 2 semaines pour le Dilemma Max, et environ un mois pour le Charybdis. Si cela ne vous convient pas, vous avez 30 jours pour le retourner."
+        "a": "Environ 2 semaines pour le Dilemma, et environ un mois pour le Charybdis. Si cela ne vous convient pas, vous avez 30 jours pour le retourner."
       },
       "lockedDown": {
         "q": "Fonctionne-t-il sur un ordinateur d'entreprise verrouillé ?",
@@ -267,30 +252,6 @@
       "privacy": "Politique de confidentialité",
       "returns": "Politique de retour"
     }
-  },
-  "countries": {
-    "NL": "Pays-Bas",
-    "BE": "Belgique",
-    "DE": "Allemagne",
-    "FR": "France",
-    "LU": "Luxembourg",
-    "AT": "Autriche",
-    "IE": "Irlande",
-    "IT": "Italie",
-    "ES": "Espagne",
-    "PT": "Portugal",
-    "DK": "Danemark",
-    "SE": "Suède",
-    "FI": "Finlande",
-    "PL": "Pologne",
-    "CZ": "Tchéquie",
-    "otherEu": "Autre pays de l'UE",
-    "GB": "Royaume-Uni",
-    "CH": "Suisse",
-    "NO": "Norvège",
-    "US": "États-Unis",
-    "CA": "Canada",
-    "other": "Autre"
   },
   "cookies": {
     "label": "Avis sur les cookies",

@@ -22,13 +22,11 @@
     "several": "Meerdere toetsenborden of opties op maat?",
     "requestQuote": "Vraag een offerte aan",
     "dilemmaMax": {
-      "forWho": "Je eerste gesplitste toetsenbord.",
       "description": "Lage, platte toetsen die aanvoelen als een laptop, dus overstappen is makkelijk. Een trackball zit vlak naast je wijs- en middelvinger.",
-      "spec": "Bedraad USB-C · 56 toetsen · tenting-steunen inbegrepen · RGB per toets",
-      "alt": "Dilemma Max gesplitst toetsenbord met een rode trackball op de rechterhelft"
+      "spec": "Bedraad USB-C · 36 toetsen · tenting-steunen inbegrepen · RGB per toets",
+      "alt": "Dilemma gesplitst toetsenbord met een rode trackball op de rechterhelft"
     },
     "charybdis": {
-      "forWho": "De complete ergonomische opstelling.",
       "description": "Toetsen in een gebogen kom die de lengte van je vingers volgt, met een trackball onder je rechterduim. Het comfortabelste toetsenbord dat we maken.",
       "spec": "Bedraad USB-C · 56 toetsen · tenting-steunen inbegrepen · geen RGB",
       "alt": "Charybdis gesplitst toetsenbord met een rode trackball op de rechterhelft"
@@ -130,7 +128,7 @@
       },
       "adaptation": {
         "title": "Gewenningsperiode",
-        "text": "Ongeveer 2 weken voor de Dilemma Max, en ongeveer een maand voor de Charybdis."
+        "text": "Ongeveer 2 weken voor de Dilemma, en ongeveer een maand voor de Charybdis."
       },
       "local": {
         "title": "Alleen lokaal aanpassen",
@@ -168,7 +166,7 @@
       },
       "keys": {
         "label": "Toetsen",
-        "dilemmaMax": "56",
+        "dilemmaMax": "36",
         "charybdis": "56"
       },
       "lighting": {
@@ -195,26 +193,13 @@
   "quote": {
     "title": "Vraag een offerte aan.",
     "intro": "Voor meerdere toetsenborden of opties op maat. We reageren binnen 2 dagen met een offerte en een betaallink. Betaal met kaart of bankoverschrijving, en de factuur wordt voor je gemaakt.",
-    "orEmail": "Of mail naar {email}.",
-    "sentTitle": "Bedankt, we hebben je aanvraag ontvangen.",
-    "sentText": "We sturen je offerte binnen 2 dagen naar {email}. Vragen in de tussentijd? Schrijf naar {sales}.",
-    "name": "Volledige naam",
-    "email": "E-mail",
-    "company": "Bedrijf",
-    "optional": "(optioneel)",
-    "country": "Land",
-    "choose": "Kies…",
-    "keyboard": "Toetsenbord",
-    "both": "Beide",
-    "quantity": "Aantal",
-    "fiveOrMore": "5 of meer",
-    "phone": "Telefoon",
-    "notes": "Opmerkingen",
-    "notesPlaceholder": "Opties op maat, indelingen, afleveradres of deadline",
-    "website": "Website",
-    "send": "Aanvraag versturen",
-    "sending": "Versturen…",
-    "error": "Je aanvraag kon niet worden verstuurd. Mail hem naar {email}."
+    "orEmail": "Kopieer de template hieronder, vul hem in en stuur hem naar {email}.",
+    "subject": "Offerteaanvraag",
+    "templateTitle": "E-mailtemplate",
+    "copy": "Template kopiëren",
+    "copied": "Gekopieerd",
+    "emailSales": "E-mail openen",
+    "template": "Hallo,\n\nIk ontvang graag een offerte voor:\n\nToetsenbord (Charybdis / Dilemma):\nAantal:\nOpties op maat of indelingen:\n\nNaam:\nBedrijf:\nBtw-nummer:\nLand:\nAfleveradres:\nDeadline:\n\nBedankt,"
   },
   "faq": {
     "title": "Vragen.",
@@ -241,7 +226,7 @@
       },
       "adaptation": {
         "q": "Hoe lang duurt het om eraan te wennen?",
-        "a": "Ongeveer 2 weken voor de Dilemma Max, en ongeveer een maand voor de Charybdis. Werkt het niet voor je, dan heb je 30 dagen om het terug te sturen."
+        "a": "Ongeveer 2 weken voor de Dilemma, en ongeveer een maand voor de Charybdis. Werkt het niet voor je, dan heb je 30 dagen om het terug te sturen."
       },
       "lockedDown": {
         "q": "Werkt het op een dichtgetimmerde bedrijfslaptop?",
@@ -267,30 +252,6 @@
       "privacy": "Privacybeleid",
       "returns": "Retourbeleid"
     }
-  },
-  "countries": {
-    "NL": "Nederland",
-    "BE": "België",
-    "DE": "Duitsland",
-    "FR": "Frankrijk",
-    "LU": "Luxemburg",
-    "AT": "Oostenrijk",
-    "IE": "Ierland",
-    "IT": "Italië",
-    "ES": "Spanje",
-    "PT": "Portugal",
-    "DK": "Denemarken",
-    "SE": "Zweden",
-    "FI": "Finland",
-    "PL": "Polen",
-    "CZ": "Tsjechië",
-    "otherEu": "Ander EU-land",
-    "GB": "Verenigd Koninkrijk",
-    "CH": "Zwitserland",
-    "NO": "Noorwegen",
-    "US": "Verenigde Staten",
-    "CA": "Canada",
-    "other": "Anders"
   },
   "cookies": {
     "label": "Cookiemelding",

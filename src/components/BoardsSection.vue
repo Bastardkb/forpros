@@ -11,7 +11,7 @@ function keycapFor(board: Board) {
   return board.keycaps[0]!
 }
 
-// Without a Stripe link yet, Buy sends the visitor to the quote form instead of a dead end.
+// Without a Stripe link yet, Buy sends the visitor to the quote section instead of a dead end.
 function buyHref(board: Board) {
   return keycapFor(board).stripeLink || '#quote'
 }
@@ -27,16 +27,15 @@ function buyHref(board: Board) {
           class="flex min-w-0 flex-col border-2 border-base-content"
         >
           <img
-            class="block aspect-[2/1] w-full bg-white object-cover object-right"
+            class="block aspect-[2/1] w-full bg-white object-contain"
             :src="board.img"
             :alt="t(`boards.${board.key}.alt`)"
             loading="lazy"
           />
           <div class="flex flex-1 flex-col border-t-2 border-base-content p-5">
-            <h3 class="font-display text-2xl leading-tight font-black tracking-[-0.03em]">
+            <h3 class="mb-2 font-display text-2xl leading-tight font-black tracking-[-0.03em]">
               {{ board.name }}
             </h3>
-            <p class="mb-2 font-semibold text-primary">{{ t(`boards.${board.key}.forWho`) }}</p>
             <p class="mb-4 text-base text-base-content/85">
               {{ t(`boards.${board.key}.description`) }}
             </p>
@@ -76,10 +75,7 @@ function buyHref(board: Board) {
       >
         <p class="font-semibold">{{ t('boards.several') }}</p>
         <div class="flex flex-wrap gap-3">
-          <button v-if="!SALES_OPEN" class="btn btn-neutral" type="button" disabled>
-            {{ t('common.comingSoon') }}
-          </button>
-          <a v-else href="#quote" class="btn btn-neutral">{{ t('boards.requestQuote') }}</a>
+          <a href="#quote" class="btn btn-neutral">{{ t('boards.requestQuote') }}</a>
         </div>
       </div>
 

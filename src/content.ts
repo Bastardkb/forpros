@@ -8,17 +8,13 @@ export const BRAND = 'DigitErgo'
 export const SITE_URL = 'https://digitergo.com'
 export const SALES_EMAIL = 'sales@digitergo.com'
 
-// false = the Buy, Request a quote and Send request buttons show "Coming soon" and do nothing.
-export const SALES_OPEN = false
-
-// Form service endpoint that receives JSON and forwards it to SALES_EMAIL
-// (for example Formspree or a small serverless function). Set in .env as VITE_QUOTE_ENDPOINT.
-export const QUOTE_ENDPOINT: string = import.meta.env.VITE_QUOTE_ENDPOINT ?? ''
+// false = the Buy and Request a quote buttons show "Coming soon" and do nothing.
+export const SALES_OPEN = true
 
 export interface Keycap {
   id: string
   swatch: string // CSS colour for the swatch
-  stripeLink: string // Stripe Payment Link; empty = Buy falls back to the quote form
+  stripeLink: string // Stripe Payment Link; empty = Buy links to the quote section
 }
 
 export interface Board {
@@ -32,25 +28,25 @@ export interface Board {
 
 export const boards: Board[] = [
   {
-    id: 'dilemma-max',
-    key: 'dilemmaMax',
-    name: 'Dilemma Max',
-    priceExVat: 299,
-    img: dilemmaImg,
-    keycaps: [
-      { id: 'a', swatch: '#1a1a1a', stripeLink: '' },
-      { id: 'b', swatch: '#e8e6e1', stripeLink: '' },
-    ],
-  },
-  {
     id: 'charybdis',
     key: 'charybdis',
     name: 'Charybdis',
     priceExVat: 449,
     img: charybdisImg,
     keycaps: [
-      { id: 'a', swatch: '#1a1a1a', stripeLink: '' },
-      { id: 'b', swatch: '#e8e6e1', stripeLink: '' },
+      { id: 'a', swatch: '#1a1a1a', stripeLink: 'https://buy.stripe.com/7sY8wI4qJ8srert2blg3601' },
+      { id: 'b', swatch: '#e8e6e1', stripeLink: 'https://buy.stripe.com/7sY8wI4qJ8srert2blg3601' },
+    ],
+  },
+  {
+    id: 'dilemma-max',
+    key: 'dilemmaMax',
+    name: 'Dilemma',
+    priceExVat: 299,
+    img: dilemmaImg,
+    keycaps: [
+      { id: 'a', swatch: '#1a1a1a', stripeLink: 'https://buy.stripe.com/6oUeV67CVcIH6Z1aHRg3602' },
+      { id: 'b', swatch: '#e8e6e1', stripeLink: 'https://buy.stripe.com/6oUeV67CVcIH6Z1aHRg3602' },
     ],
   },
 ]
@@ -102,30 +98,4 @@ export const faq = [
   'lockedDown',
   'wireless',
   'volume',
-] as const
-
-// Country codes for the quote form (countries.<code>). The request sends the English name.
-export const countries = [
-  'NL',
-  'BE',
-  'DE',
-  'FR',
-  'LU',
-  'AT',
-  'IE',
-  'IT',
-  'ES',
-  'PT',
-  'DK',
-  'SE',
-  'FI',
-  'PL',
-  'CZ',
-  'otherEu',
-  'GB',
-  'CH',
-  'NO',
-  'US',
-  'CA',
-  'other',
 ] as const

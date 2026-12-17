@@ -22,13 +22,11 @@
     "several": "Several keyboards or custom options?",
     "requestQuote": "Request a quote",
     "dilemmaMax": {
-      "forWho": "Your first split keyboard.",
       "description": "Low, flat keys that feel close to a laptop, so the switch is easy. A trackball sits right next to your index and middle fingers.",
-      "spec": "Wired USB-C · 56 keys · tents included · transport case · per-key RGB",
-      "alt": "Dilemma Max split keyboard with a red trackball on the right half"
+      "spec": "Wired USB-C · 36 keys · tents included · transport case · per-key RGB",
+      "alt": "Dilemma split keyboard with a red trackball on the right half"
     },
     "charybdis": {
-      "forWho": "The full ergonomic setup.",
       "description": "Keys set in a curved bowl that follows the length of your fingers, with a trackball under your right thumb. The most comfortable board we make.",
       "spec": "Wired USB-C · 56 keys · tents included · no RGB",
       "alt": "Charybdis split keyboard with a red trackball on the right half"
@@ -130,7 +128,7 @@
       },
       "adaptation": {
         "title": "Adaptation period",
-        "text": "About 2 weeks for the Dilemma Max, and about a month for the Charybdis."
+        "text": "About 2 weeks for the Dilemma, and about a month for the Charybdis."
       },
       "local": {
         "title": "Local-only customization",
@@ -148,7 +146,7 @@
     "rows": {
       "bestFor": {
         "label": "Best for",
-        "dilemmaMax": "Your first split keyboard",
+        "dilemmaMax": "For advanced users",
         "charybdis": "The full ergonomic setup"
       },
       "keyShape": {
@@ -168,7 +166,7 @@
       },
       "keys": {
         "label": "Keys",
-        "dilemmaMax": "56",
+        "dilemmaMax": "36",
         "charybdis": "56"
       },
       "lighting": {
@@ -195,26 +193,13 @@
   "quote": {
     "title": "Request a quote.",
     "intro": "For several keyboards or custom options. We reply within 2 days with a quote and a payment link. Pay by card or bank transfer, and the invoice is made for you.",
-    "orEmail": "Or email {email}.",
-    "sentTitle": "Thanks, we have your request.",
-    "sentText": "We will send your quote to {email} within 2 days. Questions in the meantime? Write to {sales}.",
-    "name": "Full name",
-    "email": "Email",
-    "company": "Company",
-    "optional": "(optional)",
-    "country": "Country",
-    "choose": "Choose…",
-    "keyboard": "Keyboard",
-    "both": "Both",
-    "quantity": "Quantity",
-    "fiveOrMore": "5 or more",
-    "phone": "Phone",
-    "notes": "Notes",
-    "notesPlaceholder": "Custom options, layouts, delivery address or deadline",
-    "website": "Website",
-    "send": "Send request",
-    "sending": "Sending…",
-    "error": "Your request could not be sent. Please email it to {email}."
+    "orEmail": "Copy the template below, fill it in and send it to {email}.",
+    "subject": "Quote request",
+    "templateTitle": "Email template",
+    "copy": "Copy template",
+    "copied": "Copied",
+    "emailSales": "Open email",
+    "template": "Hello,\n\nI would like a quote for:\n\nKeyboard (Charybdis / Dilemma):\nQuantity:\nCustom options or layouts:\n\nName:\nCompany:\nVAT number:\nCountry:\nDelivery address:\nDeadline:\n\nThank you,"
   },
   "faq": {
     "title": "Questions.",
@@ -241,7 +226,7 @@
       },
       "adaptation": {
         "q": "How long does it take to get used to?",
-        "a": "About 2 weeks for the Dilemma Max, and about a month for the Charybdis. If it does not work for you, you have 30 days to return it."
+        "a": "About 2 weeks for the Dilemma, and about a month for the Charybdis. If it does not work for you, you have 30 days to return it."
       },
       "lockedDown": {
         "q": "Does it work on a locked-down company laptop?",
@@ -267,30 +252,6 @@
       "privacy": "Privacy policy",
       "returns": "Returns policy"
     }
-  },
-  "countries": {
-    "NL": "Netherlands",
-    "BE": "Belgium",
-    "DE": "Germany",
-    "FR": "France",
-    "LU": "Luxembourg",
-    "AT": "Austria",
-    "IE": "Ireland",
-    "IT": "Italy",
-    "ES": "Spain",
-    "PT": "Portugal",
-    "DK": "Denmark",
-    "SE": "Sweden",
-    "FI": "Finland",
-    "PL": "Poland",
-    "CZ": "Czechia",
-    "otherEu": "Other EU country",
-    "GB": "United Kingdom",
-    "CH": "Switzerland",
-    "NO": "Norway",
-    "US": "United States",
-    "CA": "Canada",
-    "other": "Other"
   },
   "cookies": {
     "label": "Cookie notice",

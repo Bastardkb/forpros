@@ -22,13 +22,11 @@
     "several": "Mehrere Tastaturen oder individuelle Optionen?",
     "requestQuote": "Angebot anfordern",
     "dilemmaMax": {
-      "forWho": "Ihre erste geteilte Tastatur.",
       "description": "Flache, niedrige Tasten, die sich fast wie ein Laptop anfühlen, damit der Umstieg leichtfällt. Ein Trackball sitzt direkt neben Zeige- und Mittelfinger.",
-      "spec": "Kabelgebunden USB-C · 56 Tasten · Tenting-Füße inklusive · RGB pro Taste",
-      "alt": "Geteilte Tastatur Dilemma Max mit rotem Trackball auf der rechten Hälfte"
+      "spec": "Kabelgebunden USB-C · 36 Tasten · Tenting-Füße inklusive · RGB pro Taste",
+      "alt": "Geteilte Tastatur Dilemma mit rotem Trackball auf der rechten Hälfte"
     },
     "charybdis": {
-      "forWho": "Das komplette ergonomische Setup.",
       "description": "Tasten in einer gewölbten Mulde, die der Länge Ihrer Finger folgt, mit einem Trackball unter dem rechten Daumen. Die bequemste Tastatur, die wir bauen.",
       "spec": "Kabelgebunden USB-C · 56 Tasten · Tenting-Füße inklusive · kein RGB",
       "alt": "Geteilte Tastatur Charybdis mit rotem Trackball auf der rechten Hälfte"
@@ -130,7 +128,7 @@
       },
       "adaptation": {
         "title": "Eingewöhnungszeit",
-        "text": "Etwa 2 Wochen für die Dilemma Max und etwa einen Monat für die Charybdis."
+        "text": "Etwa 2 Wochen für die Dilemma und etwa einen Monat für die Charybdis."
       },
       "local": {
         "title": "Anpassung nur lokal",
@@ -168,7 +166,7 @@
       },
       "keys": {
         "label": "Tasten",
-        "dilemmaMax": "56",
+        "dilemmaMax": "36",
         "charybdis": "56"
       },
       "lighting": {
@@ -195,26 +193,13 @@
   "quote": {
     "title": "Angebot anfordern.",
     "intro": "Für mehrere Tastaturen oder individuelle Optionen. Wir antworten innerhalb von 2 Tagen mit einem Angebot und einem Zahlungslink. Zahlen Sie per Karte oder Überweisung, die Rechnung wird für Sie erstellt.",
-    "orEmail": "Oder schreiben Sie an {email}.",
-    "sentTitle": "Danke, Ihre Anfrage ist eingegangen.",
-    "sentText": "Wir senden Ihr Angebot innerhalb von 2 Tagen an {email}. Fragen in der Zwischenzeit? Schreiben Sie an {sales}.",
-    "name": "Vollständiger Name",
-    "email": "E-Mail",
-    "company": "Firma",
-    "optional": "(optional)",
-    "country": "Land",
-    "choose": "Auswählen…",
-    "keyboard": "Tastatur",
-    "both": "Beide",
-    "quantity": "Anzahl",
-    "fiveOrMore": "5 oder mehr",
-    "phone": "Telefon",
-    "notes": "Anmerkungen",
-    "notesPlaceholder": "Individuelle Optionen, Layouts, Lieferadresse oder Termin",
-    "website": "Website",
-    "send": "Anfrage senden",
-    "sending": "Wird gesendet…",
-    "error": "Ihre Anfrage konnte nicht gesendet werden. Bitte schicken Sie sie per E-Mail an {email}."
+    "orEmail": "Kopieren Sie die Vorlage unten, füllen Sie sie aus und senden Sie sie an {email}.",
+    "subject": "Angebotsanfrage",
+    "templateTitle": "E-Mail-Vorlage",
+    "copy": "Vorlage kopieren",
+    "copied": "Kopiert",
+    "emailSales": "E-Mail öffnen",
+    "template": "Guten Tag,\n\nich bitte um ein Angebot für:\n\nTastatur (Charybdis / Dilemma):\nAnzahl:\nIndividuelle Optionen oder Layouts:\n\nName:\nFirma:\nUSt-IdNr.:\nLand:\nLieferadresse:\nTermin:\n\nVielen Dank,"
   },
   "faq": {
     "title": "Fragen.",
@@ -241,7 +226,7 @@
       },
       "adaptation": {
         "q": "Wie lange dauert die Eingewöhnung?",
-        "a": "Etwa 2 Wochen für die Dilemma Max und etwa einen Monat für die Charybdis. Wenn es für Sie nicht passt, haben Sie 30 Tage Zeit für die Rückgabe."
+        "a": "Etwa 2 Wochen für die Dilemma und etwa einen Monat für die Charybdis. Wenn es für Sie nicht passt, haben Sie 30 Tage Zeit für die Rückgabe."
       },
       "lockedDown": {
         "q": "Funktioniert sie auf einem abgesicherten Firmenlaptop?",
@@ -267,30 +252,6 @@
       "privacy": "Datenschutzerklärung",
       "returns": "Rückgaberichtlinie"
     }
-  },
-  "countries": {
-    "NL": "Niederlande",
-    "BE": "Belgien",
-    "DE": "Deutschland",
-    "FR": "Frankreich",
-    "LU": "Luxemburg",
-    "AT": "Österreich",
-    "IE": "Irland",
-    "IT": "Italien",
-    "ES": "Spanien",
-    "PT": "Portugal",
-    "DK": "Dänemark",
-    "SE": "Schweden",
-    "FI": "Finnland",
-    "PL": "Polen",
-    "CZ": "Tschechien",
-    "otherEu": "Anderes EU-Land",
-    "GB": "Vereinigtes Königreich",
-    "CH": "Schweiz",
-    "NO": "Norwegen",
-    "US": "Vereinigte Staaten",
-    "CA": "Kanada",
-    "other": "Anderes"
   },
   "cookies": {
     "label": "Cookie-Hinweis",

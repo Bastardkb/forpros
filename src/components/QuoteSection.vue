@@ -1,76 +1,29 @@
 <script setup lang="ts">
-import { reactive, ref } from 'vue'
+import { computed, ref } from 'vue'
 import { useI18n } from 'vue-i18n'
-import {
-  boards,
-  countries,
-  QUOTE_ENDPOINT,
-  SALES_EMAIL,
-  SALES_OPEN,
-  type Board,
-} from '../content'
+import { SALES_EMAIL } from '../content'
 
-const { t, locale } = useI18n()
+const { t } = useI18n()
 
-const form = reactive({
-  name: '',
-  email: '',
-  company: '',
-  phone: '',
-  country: '', // country code, see countries in content.ts
-  keyboard: 'Charybdis',
-  quantity: '1',
-  notes: '',
-  website: '', // honeypot: bots fill it, people never see it
-})
+// Plain-text email the visitor copies into their own mail client.
+const template = computed(() => t('quote.template'))
+const mailto = computed(
+  () => `mailto:${SALES_EMAIL}?subject=${encodeURIComponent(t('quote.subject'))}`,
+)
 
-// Option values are what sales receives, so they stay the same in every language.
-const boardName = (id: Board['id']) => boards.find((b) => b.id === id)!.name
-const keyboardOptions = [
-  { value: boardName('charybdis'), label: () => boardName('charybdis') },
-  { value: boardName('dilemma-max'), label: () => boardName('dilemma-max') },
-  { value: 'Both', label: () => t('quote.both') },
-]
+const copied = ref(false)
+let timer: ReturnType<typeof setTimeout> | undefined
 
-const quantityOptions = [
-  ...['1', '2', '3', '4'].map((q) => ({ value: q, label: () => q })),
-  { value: '5 or more', label: () => t('quote.fiveOrMore') },
-]
-
-const status = ref<'idle' | 'sending' | 'sent' | 'error'>('idle')
-
-async function submit() {
-  if (!SALES_OPEN) return
-  if (form.website) {
-    status.value = 'sent'
-    return
-  }
-  if (!QUOTE_ENDPOINT) {
-    status.value = 'error'
-    return
-  }
-  status.value = 'sending'
+async function copy() {
   try {
-    const { website: _honeypot, ...data } = form
-    const res = await fetch(QUOTE_ENDPOINT, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({
-        ...data,
-        // English country name for the sales inbox, whatever language the visitor uses.
-        country: data.country ? t(`countries.${data.country}`, {}, { locale: 'en' }) : '',
-        language: locale.value, // so the reply can be in the visitor's language
-        _subject: `Quote request: ${data.quantity} × ${data.keyboard}`,
-      }),
-    })
-    status.value = res.ok ? 'sent' : 'error'
+    await navigator.clipboard.writeText(template.value)
+    copied.value = true
+    clearTimeout(timer)
+    timer = setTimeout(() => (copied.value = false), 2000)
   } catch {
-    status.value = 'error'
+    copied.value = false
   }
 }
-
-const label = 'mb-1 block text-sm font-semibold'
-const field = 'input w-full'
 </script>
 
 <template>
@@ -83,107 +36,31 @@ const field = 'input w-full'
         </p>
         <i18n-t keypath="quote.orEmail" tag="p" class="muted text-[15px]" scope="global">
           <template #email>
-            <a class="link font-semibold text-base-content" :href="`mailto:${SALES_EMAIL}`">{{
-              SALES_EMAIL
-            }}</a>
+            <a class="link font-semibold text-base-content" :href="mailto">{{ SALES_EMAIL }}</a>
           </template>
         </i18n-t>
       </div>
 
-      <div
-        v-if="status === 'sent'"
-        class="border-2 border-primary bg-base-100 p-6"
-        role="status"
-        aria-live="polite"
-      >
-        <h3 class="h-item mb-2 text-primary">{{ t('quote.sentTitle') }}</h3>
-        <p class="muted">
-          {{ t('quote.sentText', { email: form.email, sales: SALES_EMAIL }) }}
-        </p>
-      </div>
-
-      <form v-else class="grid grid-cols-1 gap-4 sm:grid-cols-2" @submit.prevent="submit">
-        <div>
-          <label :class="label" for="q-name">{{ t('quote.name') }}</label>
-          <input id="q-name" v-model="form.name" :class="field" required autocomplete="name" />
-        </div>
-        <div>
-          <label :class="label" for="q-email">{{ t('quote.email') }}</label>
-          <input
-            id="q-email"
-            v-model="form.email"
-            :class="field"
-            type="email"
-            required
-            autocomplete="email"
-          />
-        </div>
-        <div>
-          <label :class="label" for="q-company">
-            {{ t('quote.company') }} <span class="muted font-normal">{{ t('quote.optional') }}</span>
-          </label>
-          <input
-            id="q-company"
-            v-model="form.company"
-            :class="field"
-            autocomplete="organization"
-          />
-        </div>
-        <div>
-          <label :class="label" for="q-country">{{ t('quote.country') }}</label>
-          <select id="q-country" v-model="form.country" class="select w-full" required>
-            <option value="" disabled>{{ t('quote.choose') }}</option>
-            <option v-for="c in countries" :key="c" :value="c">{{ t(`countries.${c}`) }}</option>
-          </select>
-        </div>
-        <div>
-          <label :class="label" for="q-keyboard">{{ t('quote.keyboard') }}</label>
-          <select id="q-keyboard" v-model="form.keyboard" class="select w-full">
-            <option v-for="o in keyboardOptions" :key="o.value" :value="o.value">
-              {{ o.label() }}
-            </option>
-          </select>
-        </div>
-        <div>
-          <label :class="label" for="q-qty">{{ t('quote.quantity') }}</label>
-          <select id="q-qty" v-model="form.quantity" class="select w-full">
-            <option v-for="o in quantityOptions" :key="o.value" :value="o.value">
-              {{ o.label() }}
-            </option>
-          </select>
-        </div>
-        <div class="sm:col-span-2">
-          <label :class="label" for="q-phone">
-            {{ t('quote.phone') }} <span class="muted font-normal">{{ t('quote.optional') }}</span>
-          </label>
-          <input id="q-phone" v-model="form.phone" :class="field" type="tel" autocomplete="tel" />
-        </div>
-        <div class="sm:col-span-2">
-          <label :class="label" for="q-notes">{{ t('quote.notes') }}</label>
-          <textarea
-            id="q-notes"
-            v-model="form.notes"
-            class="textarea w-full"
-            rows="4"
-            :placeholder="t('quote.notesPlaceholder')"
-          ></textarea>
-        </div>
-        <div class="hidden" aria-hidden="true">
-          <label for="q-website">{{ t('quote.website') }}</label>
-          <input id="q-website" v-model="form.website" tabindex="-1" autocomplete="off" />
-        </div>
-        <div class="sm:col-span-2">
-          <button v-if="!SALES_OPEN" class="btn btn-primary" type="submit" disabled>
-            {{ t('common.comingSoon') }}
-          </button>
-          <button v-else class="btn btn-primary" type="submit" :disabled="status === 'sending'">
-            {{ status === 'sending' ? t('quote.sending') : t('quote.send') }}
-          </button>
-          <p v-if="status === 'error'" class="mt-3 text-sm text-error" role="alert">
-            {{ t('quote.error', { email: SALES_EMAIL }) }}
+      <details class="group self-start border-2 border-base-content/20 bg-base-100">
+        <summary
+          class="flex cursor-pointer list-none items-center justify-between gap-4 p-4 font-semibold [&::-webkit-details-marker]:hidden"
+        >
+          {{ t('quote.templateTitle') }}
+          <span aria-hidden="true" class="transition-transform group-open:rotate-45">+</span>
+        </summary>
+        <div class="border-t border-base-content/20 p-4">
+          <pre class="mb-4 whitespace-pre-wrap font-mono text-sm">{{ template }}</pre>
+          <div class="flex flex-wrap items-center gap-3">
+            <button type="button" class="btn btn-primary" @click="copy">
+              {{ copied ? t('quote.copied') : t('quote.copy') }}
+            </button>
+            <a class="btn btn-neutral" :href="mailto">{{ t('quote.emailSales') }}</a>
+          </div>
+          <p class="sr-only" role="status" aria-live="polite">
+            {{ copied ? t('quote.copied') : '' }}
           </p>
         </div>
-      </form>
+      </details>
     </div>
   </section>
 </template>
