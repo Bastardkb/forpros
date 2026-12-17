@@ -46,7 +46,7 @@ export const boards: Board[] = [
     id: 'charybdis',
     key: 'charybdis',
     name: 'Charybdis',
-    priceExVat: 399,
+    priceExVat: 449,
     img: charybdisImg,
     keycaps: [
       { id: 'a', swatch: '#1a1a1a', stripeLink: '' },
