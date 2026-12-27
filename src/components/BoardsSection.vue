@@ -79,10 +79,13 @@ function buyHref(board: Board) {
       </div>
 
       <ul
-        class="mt-5 flex flex-wrap gap-x-6 gap-y-2 py-4 text-[15px] font-semibold"
+        class="mt-10 grid grid-cols-1 border-t border-base-300 text-[15px] leading-6 font-medium lg:grid-cols-5 lg:gap-x-8 lg:pt-4"
       >
-        <li v-for="item in trust" :key="item" class="flex items-center gap-2">
-          <span class="h-2 w-2 shrink-0 bg-primary" aria-hidden="true"></span>
+        <li
+          v-for="item in trust"
+          :key="item"
+          class="border-b border-base-300 py-3 text-balance lg:border-0 lg:py-0"
+        >
           {{ t(`trust.${item}`) }}
         </li>
       </ul>
