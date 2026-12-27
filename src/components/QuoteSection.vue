@@ -30,7 +30,7 @@ async function copy() {
   <section id="quote" class="border-t border-base-content/20 bg-base-200 py-14">
     <div class="wrap grid grid-cols-1 gap-8 md:grid-cols-[1fr_1.6fr] md:gap-10">
       <div>
-        <h2 class="h-section mb-3">{{ t('quote.title') }}</h2>
+        <h2 class="h-section mb-4">{{ t('quote.title') }}</h2>
         <p class="muted mb-3">
           {{ t('quote.intro') }}
         </p>

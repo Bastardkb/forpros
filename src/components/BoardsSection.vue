@@ -18,7 +18,7 @@ function buyHref(board: Board) {
 </script>
 
 <template>
-  <section id="keyboards" class="py-14">
+  <section id="keyboards" class="pt-6 pb-14">
     <div class="wrap">
       <div class="grid grid-cols-1 gap-8 md:grid-cols-2">
         <article
@@ -40,12 +40,11 @@ function buyHref(board: Board) {
               {{ t(`boards.${board.key}.description`) }}
             </p>
 
-
-            <p class="muted mb-4 text-sm">
+            <p class="muted mt-auto mb-4 text-sm">
               {{ t(`boards.${board.key}.spec`) }}
             </p>
 
-            <div class="mt-auto flex flex-wrap items-end justify-between gap-3">
+            <div class="flex flex-wrap items-end justify-between gap-3">
               <div>
                 <div class="font-display text-3xl leading-none font-black tracking-[-0.03em]">
                   {{ formatPrice(board.priceExVat) }}

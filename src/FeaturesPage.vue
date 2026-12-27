@@ -77,10 +77,10 @@ const specs: { group: string; rows: [string, string?][] }[] = [
         :id="section.id"
         :key="section.id"
         class="py-14"
-        :class="{ 'border-t-2 border-base-content': i > 0 }"
+        :class="{ 'border-t border-base-content/20': i > 0 }"
       >
         <div class="wrap">
-          <component :is="i === 0 ? 'h1' : 'h2'" class="h-section mb-2 max-w-[20ch]">
+          <component :is="i === 0 ? 'h1' : 'h2'" class="h-section mb-4 max-w-[20ch]">
             {{ t(`features.${section.id}.title`) }}
           </component>
           <p class="muted mb-8 max-w-[58ch]">
@@ -90,10 +90,10 @@ const specs: { group: string; rows: [string, string?][] }[] = [
             <div
               v-for="item in section.items"
               :key="item"
-              class="border-b border-base-300 py-5 sm:odd:pr-6 sm:even:pl-6"
+              class="border-b border-base-300 py-5 sm:odd:pr-6 sm:even:pl-6 sm:last:odd:col-span-2"
             >
               <h3 class="h-item mb-1">{{ t(`features.${section.id}.items.${item}.title`) }}.</h3>
-              <p class="muted text-[15px]">
+              <p class="muted max-w-[58ch] text-[15px]">
                 {{ t(`features.${section.id}.items.${item}.text`) }}
               </p>
             </div>
@@ -101,7 +101,7 @@ const specs: { group: string; rows: [string, string?][] }[] = [
         </div>
       </section>
 
-      <section id="specs" class="border-t-2 border-base-content py-14">
+      <section id="specs" class="border-t border-base-content/20 py-14">
         <div class="wrap">
           <h2 class="h-section mb-8">{{ t('features.specs.title') }}</h2>
           <p class="kicker mb-4">Charybdis</p>

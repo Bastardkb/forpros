@@ -111,7 +111,7 @@
     }
   },
   "details": {
-    "title": "Details",
+    "title": "Details.",
     "items": {
       "invoice": {
         "title": "Factuur en betaling",
@@ -146,10 +146,11 @@
     "title": "Vergelijk de toetsenborden.",
     "feature": "Kenmerk",
     "price": "Prijs",
+    "allFeatures": "Bekijk alle functies",
     "rows": {
       "bestFor": {
         "label": "Het best voor",
-        "dilemmaMax": "Je eerste gesplitste toetsenbord",
+        "dilemmaMax": "Een makkelijke overstap vanaf een laptop",
         "charybdis": "De complete ergonomische opstelling"
       },
       "keyShape": {
@@ -191,12 +192,12 @@
   },
   "about": {
     "title": "Wie zit hierachter.",
-    "text": "Elk toetsenbord wordt in Nederland gebouwd door het team achter BKB. We ontwerpen en verkopen al jaren gesplitste toetsenborden, en meer dan 5.000 mensen gebruiken ze en helpen elkaar in onze community."
+    "text": "Elk toetsenbord wordt in Nederland gebouwd door het team achter BKB. We ontwerpen en verkopen al jaren gesplitste toetsenborden, en meer dan 7.000 mensen gebruiken ze en helpen elkaar in onze community."
   },
   "quote": {
     "title": "Vraag een offerte aan.",
     "intro": "Voor meerdere toetsenborden of opties op maat. We reageren binnen 2 dagen met een offerte en een betaallink. Betaal met kaart of bankoverschrijving, en de factuur wordt voor je gemaakt.",
-    "orEmail": "Kopieer de template hieronder, vul hem in en stuur hem naar {email}.",
+    "orEmail": "Kopieer de e-mailtemplate, vul hem in en stuur hem naar {email}.",
     "subject": "Offerteaanvraag",
     "templateTitle": "E-mailtemplate",
     "copy": "Template kopiëren",
@@ -283,7 +284,7 @@
         },
         "layers": {
           "title": "Lagen",
-          "text": "Druk op een laagtoets en de hele keymap verandert. Net als de Shift-toets, maar dan turbo. Tot 8 lagen, elk volledig in te stellen."
+          "text": "Druk op een laagtoets en de hele keymap verandert, zoals Shift dat doet voor hoofdletters. Tot 8 lagen, elk volledig in te stellen."
         },
         "pointer": {
           "title": "Pointermodi en DPI",
@@ -304,7 +305,7 @@
       "intro": "Hardware en firmware, gebouwd om lang mee te gaan.",
       "items": {
         "firmware": {
-          "title": "Firmware boordevol functies",
+          "title": "Complete firmware",
           "text": "Drag-scroll, macro’s, lagen, DPI: alles inbegrepen. Regelmatige updates."
         },
         "warranty": {
@@ -312,8 +313,8 @@
           "text": "Met de hand gebouwd in Nederland, EU. Volledig gedekt. Wij staan achter je."
         },
         "materials": {
-          "title": "Hoogwaardige materialen",
-          "text": "Prusament PLA, eigen printplaten, zorgvuldig gekozen hardware. Gebouwd om lang mee te gaan."
+          "title": "Materialen die lang meegaan",
+          "text": "Prusament PLA, eigen printplaten, zorgvuldig gekozen hardware."
         },
         "qa": {
           "title": "Grondige kwaliteitscontrole",
@@ -324,7 +325,7 @@
           "text": "Geïllustreerd, stap voor stap: pas je keymap eenvoudig aan."
         },
         "futureProof": {
-          "title": "Toekomstbestendig",
+          "title": "Ruimte voor updates",
           "text": "RP2040, 16 MB opslag. Er komen steeds nieuwe functies bij, achterwaarts compatibel."
         },
         "support": {

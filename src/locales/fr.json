@@ -111,7 +111,7 @@
     }
   },
   "details": {
-    "title": "Détails",
+    "title": "Détails.",
     "items": {
       "invoice": {
         "title": "Facture et paiement",
@@ -146,10 +146,11 @@
     "title": "Comparez les claviers.",
     "feature": "Caractéristique",
     "price": "Prix",
+    "allFeatures": "Voir toutes les fonctionnalités",
     "rows": {
       "bestFor": {
         "label": "Idéal pour",
-        "dilemmaMax": "Votre premier clavier séparé",
+        "dilemmaMax": "Une transition facile depuis un ordinateur portable",
         "charybdis": "L'installation ergonomique complète"
       },
       "keyShape": {
@@ -191,12 +192,12 @@
   },
   "about": {
     "title": "Qui sommes-nous.",
-    "text": "Chaque clavier est fabriqué aux Pays-Bas par l'équipe derrière BKB. Nous concevons et vendons des claviers séparés depuis des années, et plus de 5 000 personnes les utilisent et s'entraident dans notre communauté."
+    "text": "Chaque clavier est fabriqué aux Pays-Bas par l'équipe derrière BKB. Nous concevons et vendons des claviers séparés depuis des années, et plus de 7 000 personnes les utilisent et s'entraident dans notre communauté."
   },
   "quote": {
     "title": "Demander un devis.",
     "intro": "Pour plusieurs claviers ou des options sur mesure. Nous répondons sous 2 jours avec un devis et un lien de paiement. Payez par carte ou virement, la facture est établie pour vous.",
-    "orEmail": "Copiez le modèle ci-dessous, complétez-le et envoyez-le à {email}.",
+    "orEmail": "Copiez le modèle d'e-mail, complétez-le et envoyez-le à {email}.",
     "subject": "Demande de devis",
     "templateTitle": "Modèle d’e-mail",
     "copy": "Copier le modèle",
@@ -283,7 +284,7 @@
         },
         "layers": {
           "title": "Couches",
-          "text": "Appuyez sur une touche de couche et toute la disposition change. Comme la touche Maj, mais en version turbo. Jusqu’à 8 couches, chacune configurable."
+          "text": "Appuyez sur une touche de couche et toute la disposition change, comme la touche Maj pour les majuscules. Jusqu’à 8 couches, chacune configurable."
         },
         "pointer": {
           "title": "Modes du pointeur et DPI",
@@ -312,8 +313,8 @@
           "text": "Fabriqué à la main aux Pays-Bas, UE. Entièrement couvert. On s’occupe de vous."
         },
         "materials": {
-          "title": "Matériaux haut de gamme",
-          "text": "PLA Prusament, circuits imprimés sur mesure, quincaillerie sélectionnée. Conçu pour durer."
+          "title": "Des matériaux qui durent",
+          "text": "PLA Prusament, circuits imprimés sur mesure, quincaillerie sélectionnée."
         },
         "qa": {
           "title": "Contrôle qualité rigoureux",
@@ -324,7 +325,7 @@
           "text": "Illustrés, étape par étape : modifiez votre disposition en toute simplicité."
         },
         "futureProof": {
-          "title": "Pérenne",
+          "title": "De la place pour les mises à jour",
           "text": "RP2040, 16 Mo de stockage. De nouvelles fonctionnalités arrivent régulièrement, rétrocompatibles."
         },
         "support": {

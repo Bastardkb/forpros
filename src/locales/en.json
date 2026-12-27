@@ -86,7 +86,7 @@
     "imgWrists": "Wrists bent sideways on a normal keyboard, next to straight wrists on a split keyboard",
     "imgMouse": "Reaching sideways for a mouse, next to a trackball under the thumb",
     "title": "Built around your hands, not a typewriter.",
-    "intro": "We designed these keyboards to fit the ergonomy of humans, and provide you a relaxed posture.",
+    "intro": "We designed these keyboards around the human body, so you can type in a relaxed posture.",
     "items": {
       "mouse": {
         "title": "Integrated mouse.",
@@ -111,7 +111,7 @@
     }
   },
   "details": {
-    "title": "Details",
+    "title": "Details.",
     "items": {
       "invoice": {
         "title": "Invoice and payment",
@@ -146,10 +146,11 @@
     "title": "Compare the keyboards.",
     "feature": "Feature",
     "price": "Price",
+    "allFeatures": "See all features",
     "rows": {
       "bestFor": {
         "label": "Best for",
-        "dilemmaMax": "For advanced users",
+        "dilemmaMax": "An easy switch from a laptop",
         "charybdis": "The full ergonomic setup"
       },
       "keyShape": {
@@ -191,12 +192,12 @@
   },
   "about": {
     "title": "Who is behind this.",
-    "text": "Every keyboard is built in the Netherlands by the team behind BKB. We have designed and sold split keyboards for years, and more than 5,000 people use them and help each other in our community."
+    "text": "Every keyboard is built in the Netherlands by the team behind BKB. We have designed and sold split keyboards for years, and more than 7,000 people use them and help each other in our community."
   },
   "quote": {
     "title": "Request a quote.",
     "intro": "For several keyboards or custom options. We reply within 2 days with a quote and a payment link. Pay by card or bank transfer, and the invoice is made for you.",
-    "orEmail": "Copy the template below, fill it in and send it to {email}.",
+    "orEmail": "Copy the email template, fill it in and send it to {email}.",
     "subject": "Quote request",
     "templateTitle": "Email template",
     "copy": "Copy template",
@@ -283,7 +284,7 @@
         },
         "layers": {
           "title": "Layers",
-          "text": "Press a layer key and it changes the full keymap. It’s like the Shift key, but turbo-charged. Up to 8 layers, each one configurable."
+          "text": "Press a layer key and the whole keymap changes, like Shift does for capitals. Up to 8 layers, each one configurable."
         },
         "pointer": {
           "title": "Pointer modes and DPI",
@@ -304,7 +305,7 @@
       "intro": "Hardware and firmware, built to last.",
       "items": {
         "firmware": {
-          "title": "Feature-full firmware",
+          "title": "Complete firmware",
           "text": "Drag-scroll, macros, layers, DPI: all included. Regular updates."
         },
         "warranty": {
@@ -312,8 +313,8 @@
           "text": "Handcrafted in The Netherlands, EU. Fully covered. We’ve got your back."
         },
         "materials": {
-          "title": "Premium materials",
-          "text": "Prusament PLA, custom PCBs, selected hardware. Built to outlast."
+          "title": "Materials that last",
+          "text": "Prusament PLA, custom PCBs, selected hardware."
         },
         "qa": {
           "title": "Rigorous QA",
@@ -324,7 +325,7 @@
           "text": "Illustrated, step-by-step: tweak keymaps with ease."
         },
         "futureProof": {
-          "title": "Future-proof",
+          "title": "Room for updates",
           "text": "RP2040, 16MB storage. New features keep coming, backwards compatible."
         },
         "support": {

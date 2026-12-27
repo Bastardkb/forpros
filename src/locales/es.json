@@ -111,7 +111,7 @@
     }
   },
   "details": {
-    "title": "Detalles",
+    "title": "Detalles.",
     "items": {
       "invoice": {
         "title": "Factura y pago",
@@ -146,10 +146,11 @@
     "title": "Compara los teclados.",
     "feature": "Característica",
     "price": "Precio",
+    "allFeatures": "Ver todas las características",
     "rows": {
       "bestFor": {
         "label": "Ideal para",
-        "dilemmaMax": "Tu primer teclado dividido",
+        "dilemmaMax": "Un cambio fácil desde el portátil",
         "charybdis": "La configuración ergonómica completa"
       },
       "keyShape": {
@@ -191,12 +192,12 @@
   },
   "about": {
     "title": "Quién está detrás.",
-    "text": "Cada teclado se fabrica en los Países Bajos por el equipo de BKB. Llevamos años diseñando y vendiendo teclados divididos, y más de 5000 personas los usan y se ayudan en nuestra comunidad."
+    "text": "Cada teclado se fabrica en los Países Bajos por el equipo de BKB. Llevamos años diseñando y vendiendo teclados divididos, y más de 7000 personas los usan y se ayudan en nuestra comunidad."
   },
   "quote": {
     "title": "Pide un presupuesto.",
     "intro": "Para varios teclados u opciones a medida. Respondemos en 2 días con un presupuesto y un enlace de pago. Paga con tarjeta o transferencia, y la factura se genera por ti.",
-    "orEmail": "Copia la plantilla de abajo, rellénala y envíala a {email}.",
+    "orEmail": "Copia la plantilla de correo, rellénala y envíala a {email}.",
     "subject": "Solicitud de presupuesto",
     "templateTitle": "Plantilla de correo",
     "copy": "Copiar plantilla",
@@ -283,7 +284,7 @@
         },
         "layers": {
           "title": "Capas",
-          "text": "Pulsa una tecla de capa y cambia toda la distribución. Como la tecla Mayús, pero con turbo. Hasta 8 capas, cada una configurable."
+          "text": "Pulsa una tecla de capa y cambia toda la distribución, igual que Mayús cambia a mayúsculas. Hasta 8 capas, cada una configurable."
         },
         "pointer": {
           "title": "Modos del puntero y DPI",
@@ -312,8 +313,8 @@
           "text": "Hecho a mano en los Países Bajos, UE. Cobertura total. Te respaldamos."
         },
         "materials": {
-          "title": "Materiales de primera",
-          "text": "PLA Prusament, PCB propias, piezas seleccionadas. Hecho para durar."
+          "title": "Materiales que duran",
+          "text": "PLA Prusament, PCB propias, piezas seleccionadas."
         },
         "qa": {
           "title": "Control de calidad riguroso",
@@ -324,7 +325,7 @@
           "text": "Ilustradas, paso a paso: ajusta tu distribución con facilidad."
         },
         "futureProof": {
-          "title": "Preparado para el futuro",
+          "title": "Espacio para actualizaciones",
           "text": "RP2040, 16 MB de almacenamiento. Siguen llegando funciones nuevas, compatibles con versiones anteriores."
         },
         "support": {

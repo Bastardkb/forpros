@@ -42,7 +42,9 @@ const formatPrice = useFormatPrice()
           </tbody>
         </table>
       </div>
-      <a class="link mt-6 inline-block font-semibold" href="/features/">See all features →</a>
+      <a class="link mt-6 inline-block font-semibold" href="/features/"
+        >{{ t('compare.allFeatures') }} →</a
+      >
     </div>
   </section>
 </template>

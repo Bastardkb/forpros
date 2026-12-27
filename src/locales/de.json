@@ -111,7 +111,7 @@
     }
   },
   "details": {
-    "title": "Details",
+    "title": "Details.",
     "items": {
       "invoice": {
         "title": "Rechnung und Zahlung",
@@ -146,10 +146,11 @@
     "title": "Die Tastaturen im Vergleich.",
     "feature": "Merkmal",
     "price": "Preis",
+    "allFeatures": "Alle Funktionen ansehen",
     "rows": {
       "bestFor": {
         "label": "Ideal für",
-        "dilemmaMax": "Ihre erste geteilte Tastatur",
+        "dilemmaMax": "Ein leichter Umstieg vom Laptop",
         "charybdis": "Das komplette ergonomische Setup"
       },
       "keyShape": {
@@ -191,12 +192,12 @@
   },
   "about": {
     "title": "Wer dahintersteht.",
-    "text": "Jede Tastatur wird in den Niederlanden vom Team hinter BKB gebaut. Wir entwickeln und verkaufen seit Jahren geteilte Tastaturen, und mehr als 5.000 Menschen nutzen sie und helfen sich gegenseitig in unserer Community."
+    "text": "Jede Tastatur wird in den Niederlanden vom Team hinter BKB gebaut. Wir entwickeln und verkaufen seit Jahren geteilte Tastaturen, und mehr als 7.000 Menschen nutzen sie und helfen sich gegenseitig in unserer Community."
   },
   "quote": {
     "title": "Angebot anfordern.",
     "intro": "Für mehrere Tastaturen oder individuelle Optionen. Wir antworten innerhalb von 2 Tagen mit einem Angebot und einem Zahlungslink. Zahlen Sie per Karte oder Überweisung, die Rechnung wird für Sie erstellt.",
-    "orEmail": "Kopieren Sie die Vorlage unten, füllen Sie sie aus und senden Sie sie an {email}.",
+    "orEmail": "Kopieren Sie die E-Mail-Vorlage, füllen Sie sie aus und senden Sie sie an {email}.",
     "subject": "Angebotsanfrage",
     "templateTitle": "E-Mail-Vorlage",
     "copy": "Vorlage kopieren",
@@ -283,7 +284,7 @@
         },
         "layers": {
           "title": "Ebenen",
-          "text": "Drücken Sie eine Ebenentaste, und die gesamte Tastenbelegung wechselt. Wie die Umschalttaste, nur mit Turbo. Bis zu 8 Ebenen, jede frei konfigurierbar."
+          "text": "Drücken Sie eine Ebenentaste, und die gesamte Tastenbelegung wechselt, so wie die Umschalttaste zu Großbuchstaben wechselt. Bis zu 8 Ebenen, jede frei konfigurierbar."
         },
         "pointer": {
           "title": "Zeigermodi und DPI",
@@ -304,7 +305,7 @@
       "intro": "Hardware und Firmware, gebaut für die Dauer.",
       "items": {
         "firmware": {
-          "title": "Firmware mit vollem Funktionsumfang",
+          "title": "Vollständige Firmware",
           "text": "Drag-Scroll, Makros, Ebenen, DPI: alles inklusive. Regelmäßige Updates."
         },
         "warranty": {
@@ -312,8 +313,8 @@
           "text": "Handgefertigt in den Niederlanden, EU. Voll abgedeckt. Wir lassen Sie nicht im Stich."
         },
         "materials": {
-          "title": "Hochwertige Materialien",
-          "text": "Prusament PLA, eigene Platinen, ausgewählte Hardware. Gebaut, um lange zu halten."
+          "title": "Materialien, die halten",
+          "text": "Prusament PLA, eigene Platinen, ausgewählte Hardware."
         },
         "qa": {
           "title": "Strenge Qualitätskontrolle",
@@ -324,7 +325,7 @@
           "text": "Bebildert, Schritt für Schritt: Tastenbelegung mühelos anpassen."
         },
         "futureProof": {
-          "title": "Zukunftssicher",
+          "title": "Platz für Updates",
           "text": "RP2040, 16 MB Speicher. Neue Funktionen kommen laufend hinzu, abwärtskompatibel."
         },
         "support": {

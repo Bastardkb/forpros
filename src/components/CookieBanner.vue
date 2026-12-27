@@ -2,7 +2,7 @@
 import { ref } from 'vue'
 import { useI18n } from 'vue-i18n'
 
-// Informational cookie notice, bottom left. Dismissal is remembered in localStorage.
+// Informational cookie notice, a slim bar along the bottom. Dismissal is remembered in localStorage.
 const STORAGE_KEY = 'cookie-notice'
 
 const { t } = useI18n()
@@ -28,18 +28,22 @@ function dismiss() {
 </script>
 
 <template>
+  <!-- Keeps the end of the footer reachable above the fixed bar. -->
+  <div v-if="visible" class="h-28 md:h-12" aria-hidden="true"></div>
   <div
     v-if="visible"
     role="region"
     :aria-label="t('cookies.label')"
-    class="fixed bottom-4 left-4 z-50 max-w-[calc(100vw-2rem)] border-2 border-base-content bg-base-100 p-4 text-sm sm:max-w-sm"
+    class="fixed inset-x-0 bottom-0 z-50 border-t border-base-content/20 bg-base-100 py-2 text-sm"
   >
-    <p>
-      {{ t('cookies.text') }}
-      <a class="link" href="/privacy/">{{ t('cookies.more') }}</a>
-    </p>
-    <button type="button" class="btn btn-primary btn-sm mt-3" @click="dismiss">
-      {{ t('cookies.ok') }}
-    </button>
+    <div class="wrap flex items-center justify-between gap-4">
+      <p>
+        {{ t('cookies.text') }}
+        <a class="link" href="/privacy/">{{ t('cookies.more') }}</a>
+      </p>
+      <button type="button" class="btn btn-outline btn-sm shrink-0" @click="dismiss">
+        {{ t('cookies.ok') }}
+      </button>
+    </div>
   </div>
 </template>
