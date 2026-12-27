@@ -12,13 +12,13 @@ const { t } = useI18n()
     <div class="wrap">
       <div class="mb-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
         <img
-          class="block w-full border-2 border-base-content bg-white"
+          class="block w-full bg-white"
           :src="snipWrists"
           :alt="t('benefits.imgWrists')"
           loading="lazy"
         />
         <img
-          class="block w-full border-2 border-base-content bg-white"
+          class="block w-full bg-white"
           :src="snipMouse"
           :alt="t('benefits.imgMouse')"
           loading="lazy"

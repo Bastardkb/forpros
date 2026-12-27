@@ -20,11 +20,11 @@ function buyHref(board: Board) {
 <template>
   <section id="keyboards" class="py-14">
     <div class="wrap">
-      <div class="grid grid-cols-1 gap-5 md:grid-cols-2">
+      <div class="grid grid-cols-1 gap-8 md:grid-cols-2">
         <article
           v-for="board in boards"
           :key="board.id"
-          class="flex min-w-0 flex-col border-2 border-base-content"
+          class="flex min-w-0 flex-col"
         >
           <img
             class="block aspect-[2/1] w-full bg-white object-contain"
@@ -32,7 +32,7 @@ function buyHref(board: Board) {
             :alt="t(`boards.${board.key}.alt`)"
             loading="lazy"
           />
-          <div class="flex flex-1 flex-col border-t-2 border-base-content p-5">
+          <div class="flex flex-1 flex-col border-t border-base-300 py-5">
             <h3 class="mb-2 font-display text-2xl leading-tight font-black tracking-[-0.03em]">
               {{ board.name }}
             </h3>
@@ -71,7 +71,7 @@ function buyHref(board: Board) {
       </div>
 
       <div
-        class="mt-6 flex flex-col gap-4 border-2 border-base-content bg-base-200 p-5 sm:flex-row sm:items-center sm:justify-between"
+        class="mt-6 flex flex-col gap-4 bg-base-200 p-5 sm:flex-row sm:items-center sm:justify-between"
       >
         <p class="font-semibold">{{ t('boards.several') }}</p>
         <div class="flex flex-wrap gap-3">
