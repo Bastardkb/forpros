@@ -53,12 +53,12 @@ function buyHref(board: Board) {
                   }}</span>
                 </div>
               </div>
-              <button v-if="!SALES_OPEN" class="btn btn-primary" type="button" disabled>
+              <button v-if="!SALES_OPEN" class="btn btn-primary font-semibold!" type="button" disabled>
                 {{ t('common.comingSoon') }}
               </button>
               <a
                 v-else
-                class="btn btn-primary"
+                class="btn btn-primary font-semibold!"
                 :href="buyHref(board)"
                 :rel="keycapFor(board).stripeLink ? 'noopener' : undefined"
               >
@@ -74,7 +74,7 @@ function buyHref(board: Board) {
       >
         <p class="font-semibold">{{ t('boards.several') }}</p>
         <div class="flex flex-wrap gap-3">
-          <a href="#quote" class="btn btn-neutral">{{ t('boards.requestQuote') }}</a>
+          <a href="#quote" class="btn btn-neutral font-semibold!">{{ t('boards.requestQuote') }}</a>
         </div>
       </div>
 

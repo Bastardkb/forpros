@@ -41,7 +41,7 @@ function dismiss() {
         {{ t('cookies.text') }}
         <a class="link" href="/privacy/">{{ t('cookies.more') }}</a>
       </p>
-      <button type="button" class="btn btn-outline btn-sm shrink-0" @click="dismiss">
+      <button type="button" class="btn btn-outline btn-sm shrink-0 border" @click="dismiss">
         {{ t('cookies.ok') }}
       </button>
     </div>

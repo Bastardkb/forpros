@@ -18,7 +18,7 @@ onMounted(() => {
 </script>
 
 <template>
-  <section id="reviews" class="py-14">
+  <section id="reviews" class="py-16 md:py-20">
     <div class="wrap">
       <h2 class="h-section mb-8">{{ t('reviews.title') }}</h2>
       <div data-type="carousel" class="wiser_review_carousel" :data-id="WISER_REVIEW_ID"></div>

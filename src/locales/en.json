@@ -47,37 +47,37 @@
     "returns": "You pay the return shipping."
   },
   "trackball": {
-    "title": "A trackball that does more than point.",
-    "intro": "The ball can transform to fully control your software. Here are some examples.",
+    "title": "A trackball that does more than point",
+    "intro": "Switch modes and the trackball becomes the tool your software needs. Everywhere else, it is a normal pointer.",
     "items": {
       "orbit": {
         "label": "Blender · Fusion 360 · CAD",
-        "title": "Orbit and pan your model.",
+        "title": "Orbit and pan your model",
         "text": "Roll to turn the 3D view, without your hand leaving the keyboard."
       },
       "scrub": {
         "label": "Premiere · DaVinci Resolve",
-        "title": "Scrub the timeline.",
+        "title": "Scrub the timeline",
         "text": "Roll sideways to move through your edit."
       },
       "brush": {
         "label": "Photoshop",
-        "title": "Change brush size.",
+        "title": "Change brush size",
         "text": "Roll to make the brush bigger or smaller, right where you're painting."
       },
       "pan": {
         "label": "Figma",
-        "title": "Pan the canvas.",
+        "title": "Pan the canvas",
         "text": "Roll in any direction to move around your file."
       },
       "shortcuts": {
         "label": "App shortcuts",
-        "title": "Shortcuts, ready to use.",
+        "title": "Shortcuts, ready to use",
         "text": "Radial menus come filled in with the shortcuts for your software, so the keys you need are one move away."
       },
       "custom": {
         "label": "Any software",
-        "title": "Make it yours.",
+        "title": "Make it yours",
         "text": "Assign keys to trackball movements: roll one way for one shortcut, another way for the next. Set it up in the same web page as your keys."
       }
     }
@@ -85,33 +85,34 @@
   "benefits": {
     "imgWrists": "Wrists bent sideways on a normal keyboard, next to straight wrists on a split keyboard",
     "imgMouse": "Reaching sideways for a mouse, next to a trackball under the thumb",
-    "title": "Built around your hands, not a typewriter.",
-    "intro": "We designed these keyboards around the human body, so you can type in a relaxed posture.",
+    "title": "Built around your hands, not a typewriter",
+    "intro": "A flat keyboard and a mouse pull your hands together and your arm to the side, all day. Over the years, that strain can lead to RSI. These keyboards put your hands back where they want to be.",
     "items": {
       "mouse": {
-        "title": "Integrated mouse.",
+        "title": "Integrated mouse",
         "text": "A trackball sits directly in the keyboard. No more reaching to the side dozens of times an hour."
       },
       "split": {
-        "title": "Split, so your shoulders stay open.",
+        "title": "Split, so your shoulders stay open",
         "text": "Put each half at shoulder width. Your hands stop crowding together in front of your chest."
       },
       "tented": {
-        "title": "Tented, so your wrists stay straight.",
+        "title": "Tented, so your wrists stay straight",
         "text": "Raise the inner edges and your forearms stop twisting flat. Tents are included and come off when you want."
       },
       "custom": {
-        "title": "Deep customization.",
+        "title": "Deep customization",
         "text": "Change the keymap to put any key where you want it, and add macros for the shortcuts you use every day."
       },
       "noInstall": {
-        "title": "Set up with clicks. Nothing to install.",
+        "title": "Set up with clicks. Nothing to install",
         "text": "Change keys in a web page and the settings are saved on the keyboard. It also works on locked-down company laptops."
       }
-    }
+    },
+    "imgArgos": "Argos, the web page where you set up your keys, showing the layout of a split keyboard"
   },
   "details": {
-    "title": "Details.",
+    "title": "For IT and purchasing",
     "items": {
       "invoice": {
         "title": "Invoice and payment",
@@ -140,10 +141,10 @@
     }
   },
   "reviews": {
-    "title": "What people say."
+    "title": "What people say"
   },
   "compare": {
-    "title": "Compare the keyboards.",
+    "title": "Compare the keyboards",
     "feature": "Feature",
     "price": "Price",
     "allFeatures": "See all features",
@@ -168,6 +169,11 @@
         "dilemmaMax": "Next to your index and middle fingers",
         "charybdis": "Under your right thumb"
       },
+      "adaptation": {
+        "label": "Adaptation period",
+        "dilemmaMax": "About 2 weeks",
+        "charybdis": "About a month"
+      },
       "keys": {
         "label": "Keys",
         "dilemmaMax": "36",
@@ -191,11 +197,11 @@
     }
   },
   "about": {
-    "title": "Who is behind this.",
+    "title": "Who is behind this",
     "text": "Every keyboard is built in the Netherlands by the team behind BKB. We have designed and sold split keyboards for years, and more than 7,000 people use them and help each other in our community."
   },
   "quote": {
-    "title": "Request a quote.",
+    "title": "Request a quote",
     "intro": "For several keyboards or custom options. We reply within 2 days with a quote and a payment link. Pay by card or bank transfer, and the invoice is made for you.",
     "orEmail": "Copy the email template, fill it in and send it to {email}.",
     "subject": "Quote request",
@@ -206,7 +212,7 @@
     "template": "Hello,\n\nI would like a quote for:\n\nKeyboard (Charybdis / Dilemma):\nQuantity:\nCustom options or layouts:\n\nName:\nCompany:\nVAT number:\nCountry:\nDelivery address:\nDeadline:\n\nThank you,"
   },
   "faq": {
-    "title": "Questions.",
+    "title": "Questions",
     "items": {
       "payment": {
         "q": "How does my company pay?",
@@ -249,7 +255,7 @@
   "features": {
     "description": "Hardware and firmware features of {brand} keyboards.",
     "privacy": {
-      "title": "Private by design.",
+      "title": "Private by design",
       "intro": "Nothing to install, nothing in the cloud, nothing wireless.",
       "items": {
         "noSoftware": {
@@ -275,7 +281,7 @@
       }
     },
     "customization": {
-      "title": "What you can customize.",
+      "title": "What you can customize",
       "intro": "All in Argos, from your browser. Settings are saved on the keyboard and work on any computer.",
       "items": {
         "keymap": {
@@ -301,16 +307,20 @@
       }
     },
     "included": {
-      "title": "Here’s everything that you get.",
+      "title": "Here’s everything that you get",
       "intro": "Hardware and firmware, built to last.",
       "items": {
+        "madeInEu": {
+          "title": "Made in the European Union",
+          "text": "Designed and built in the Netherlands."
+        },
         "firmware": {
           "title": "Complete firmware",
           "text": "Drag-scroll, macros, layers, DPI: all included. Regular updates."
         },
         "warranty": {
           "title": "3-year warranty",
-          "text": "Handcrafted in The Netherlands, EU. Fully covered. We’ve got your back."
+          "text": "Fully covered. We’ve got your back."
         },
         "materials": {
           "title": "Materials that last",
@@ -320,13 +330,9 @@
           "title": "Rigorous QA",
           "text": "Multiple checkpoints during assembly. Spare parts in every box."
         },
-        "guides": {
-          "title": "Guides that don’t assume",
-          "text": "Illustrated, step-by-step: tweak keymaps with ease."
-        },
-        "futureProof": {
-          "title": "Room for updates",
-          "text": "RP2040, 16MB storage. New features keep coming, backwards compatible."
+        "longTermSupport": {
+          "title": "Long-term support",
+          "text": "Multiple years of firmware updates included."
         },
         "support": {
           "title": "Real human support",
@@ -339,7 +345,7 @@
       }
     },
     "specs": {
-      "title": "Technical specifications.",
+      "title": "Technical specifications",
       "questions": "Any questions? Email us at {email}.",
       "groups": {
         "physical": "Physical",

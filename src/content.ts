@@ -57,6 +57,7 @@ export const comparisonRows = [
   'keyShape',
   'keycaps',
   'trackball',
+  'adaptation',
   'keys',
   'lighting',
   'connection',
@@ -68,7 +69,12 @@ export const trust = ['madeInEu', 'warranty', 'returns', 'payment', 'noSoftware'
 // Trackball modes section (trackball.items.<key>), shown above the benefits.
 export const trackballModes = ['orbit', 'scrub', 'brush', 'pan', 'shortcuts', 'custom'] as const
 
-export const benefits = ['mouse', 'split', 'tented', 'custom', 'noInstall'] as const
+// Benefits section: each photo sits next to the points it shows (benefits.items.<key>).
+export const benefitRows = [
+  { img: 'mouse', items: ['mouse'] },
+  { img: 'wrists', items: ['split', 'tented'] },
+  { img: 'argos', items: ['custom', 'noInstall'] },
+] as const
 
 export const details = ['invoice', 'returns', 'layouts', 'os', 'adaptation', 'local'] as const
 

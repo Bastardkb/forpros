@@ -27,7 +27,7 @@ async function copy() {
 </script>
 
 <template>
-  <section id="quote" class="border-t border-base-content/20 bg-base-200 py-14">
+  <section id="quote" class="bg-base-200 py-16 md:py-20">
     <div class="wrap grid grid-cols-1 gap-8 md:grid-cols-[1fr_1.6fr] md:gap-10">
       <div>
         <h2 class="h-section mb-4">{{ t('quote.title') }}</h2>
@@ -36,25 +36,25 @@ async function copy() {
         </p>
         <i18n-t keypath="quote.orEmail" tag="p" class="muted text-[15px]" scope="global">
           <template #email>
-            <a class="link font-semibold text-base-content" :href="mailto">{{ SALES_EMAIL }}</a>
+            <a class="link font-medium text-base-content" :href="mailto">{{ SALES_EMAIL }}</a>
           </template>
         </i18n-t>
       </div>
 
-      <details class="group self-start border-2 border-base-content/20 bg-base-100">
+      <details open class="group self-start border border-base-content/20 bg-base-100">
         <summary
-          class="flex cursor-pointer list-none items-center justify-between gap-4 p-4 font-semibold [&::-webkit-details-marker]:hidden"
+          class="flex cursor-pointer list-none items-center justify-between gap-4 p-4 font-medium [&::-webkit-details-marker]:hidden"
         >
           {{ t('quote.templateTitle') }}
-          <span aria-hidden="true" class="transition-transform group-open:rotate-45">+</span>
+          <span aria-hidden="true" class="transition-transform duration-150 group-open:rotate-45">+</span>
         </summary>
         <div class="border-t border-base-content/20 p-4">
-          <pre class="mb-4 whitespace-pre-wrap font-mono text-sm">{{ template }}</pre>
+          <pre class="mb-4 font-sans text-[15px] whitespace-pre-wrap">{{ template }}</pre>
           <div class="flex flex-wrap items-center gap-3">
             <button type="button" class="btn btn-primary" @click="copy">
               {{ copied ? t('quote.copied') : t('quote.copy') }}
             </button>
-            <a class="btn btn-neutral" :href="mailto">{{ t('quote.emailSales') }}</a>
+            <a class="btn btn-outline border" :href="mailto">{{ t('quote.emailSales') }}</a>
           </div>
           <p class="sr-only" role="status" aria-live="polite">
             {{ copied ? t('quote.copied') : '' }}

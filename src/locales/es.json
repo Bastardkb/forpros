@@ -47,37 +47,37 @@
     "returns": "Tú pagas el envío de la devolución."
   },
   "trackball": {
-    "title": "Un trackball que hace más que apuntar.",
+    "title": "Un trackball que hace más que apuntar",
     "intro": "Cambia de modo y el trackball se convierte en la herramienta que necesita tu programa. En todo lo demás, es un puntero normal.",
     "items": {
       "orbit": {
         "label": "Blender · Fusion 360 · CAD",
-        "title": "Gira y desplaza tu modelo.",
+        "title": "Gira y desplaza tu modelo",
         "text": "Rueda para girar la vista 3D sin quitar la mano del teclado."
       },
       "scrub": {
         "label": "Premiere · DaVinci Resolve",
-        "title": "Recorre la línea de tiempo.",
+        "title": "Recorre la línea de tiempo",
         "text": "Rueda hacia los lados para moverte por tu montaje."
       },
       "brush": {
         "label": "Photoshop",
-        "title": "Cambia el tamaño del pincel.",
+        "title": "Cambia el tamaño del pincel",
         "text": "Rueda para hacer el pincel más grande o más pequeño, justo donde pintas."
       },
       "pan": {
         "label": "Figma",
-        "title": "Desplaza el lienzo.",
+        "title": "Desplaza el lienzo",
         "text": "Rueda en cualquier dirección para moverte por tu archivo."
       },
       "shortcuts": {
         "label": "Atajos",
-        "title": "Atajos listos para usar.",
+        "title": "Atajos listos para usar",
         "text": "Los menús radiales ya vienen con los atajos de tu software, así que las teclas que necesitas están a un movimiento."
       },
       "custom": {
         "label": "Cualquier software",
-        "title": "Hazlo tuyo.",
+        "title": "Hazlo tuyo",
         "text": "Asigna teclas a los movimientos del trackball: rueda hacia un lado para un atajo y hacia otro para el siguiente. Se configura en la misma página web que tus teclas."
       }
     }
@@ -85,33 +85,34 @@
   "benefits": {
     "imgWrists": "Muñecas dobladas hacia los lados en un teclado normal, junto a muñecas rectas en un teclado dividido",
     "imgMouse": "Estirar el brazo hacia un ratón, junto a un trackball bajo el pulgar",
-    "title": "Diseñado para tus manos, no para una máquina de escribir.",
-    "intro": "Un teclado plano y un ratón juntan tus manos y llevan tu brazo hacia un lado, todo el día. Esto las devuelve a donde quieren estar.",
+    "title": "Diseñado para tus manos, no para una máquina de escribir",
+    "intro": "Un teclado plano y un ratón juntan tus manos y llevan tu brazo hacia un lado, todo el día. Con los años, esa tensión puede acabar en una lesión por esfuerzo repetitivo (RSI). Estos teclados devuelven tus manos a donde quieren estar.",
     "items": {
       "mouse": {
-        "title": "Ratón integrado.",
+        "title": "Ratón integrado",
         "text": "Un trackball va directamente en el teclado. Se acabó estirar el brazo hacia un lado decenas de veces por hora."
       },
       "split": {
-        "title": "Dividido, para que tus hombros queden abiertos.",
+        "title": "Dividido, para que tus hombros queden abiertos",
         "text": "Coloca cada mitad a la anchura de los hombros. Tus manos dejan de apretarse delante del pecho."
       },
       "tented": {
-        "title": "Inclinado, para que tus muñecas queden rectas.",
+        "title": "Inclinado, para que tus muñecas queden rectas",
         "text": "Eleva los bordes interiores y tus antebrazos dejan de girar en plano. Los soportes están incluidos y se quitan cuando quieras."
       },
       "custom": {
-        "title": "Personalización a fondo.",
+        "title": "Personalización a fondo",
         "text": "Cambia la distribución para poner cada tecla donde quieras, y añade macros para los atajos que usas cada día."
       },
       "noInstall": {
-        "title": "Se configura con clics. Nada que instalar.",
+        "title": "Se configura con clics. Nada que instalar",
         "text": "Cambia las teclas en una página web y los ajustes se guardan en el teclado. También funciona en portátiles de empresa bloqueados."
       }
-    }
+    },
+    "imgArgos": "Argos, la página web donde configuras tus teclas, con la distribución de un teclado dividido"
   },
   "details": {
-    "title": "Detalles.",
+    "title": "Para TI y compras",
     "items": {
       "invoice": {
         "title": "Factura y pago",
@@ -140,10 +141,10 @@
     }
   },
   "reviews": {
-    "title": "Lo que dice la gente."
+    "title": "Lo que dice la gente"
   },
   "compare": {
-    "title": "Compara los teclados.",
+    "title": "Compara los teclados",
     "feature": "Característica",
     "price": "Precio",
     "allFeatures": "Ver todas las características",
@@ -168,6 +169,11 @@
         "dilemmaMax": "Junto a tus dedos índice y corazón",
         "charybdis": "Bajo tu pulgar derecho"
       },
+      "adaptation": {
+        "label": "Periodo de adaptación",
+        "dilemmaMax": "Unas 2 semanas",
+        "charybdis": "Alrededor de un mes"
+      },
       "keys": {
         "label": "Teclas",
         "dilemmaMax": "36",
@@ -191,11 +197,11 @@
     }
   },
   "about": {
-    "title": "Quién está detrás.",
+    "title": "Quién está detrás",
     "text": "Cada teclado se fabrica en los Países Bajos por el equipo de BKB. Llevamos años diseñando y vendiendo teclados divididos, y más de 7000 personas los usan y se ayudan en nuestra comunidad."
   },
   "quote": {
-    "title": "Pide un presupuesto.",
+    "title": "Pide un presupuesto",
     "intro": "Para varios teclados u opciones a medida. Respondemos en 2 días con un presupuesto y un enlace de pago. Paga con tarjeta o transferencia, y la factura se genera por ti.",
     "orEmail": "Copia la plantilla de correo, rellénala y envíala a {email}.",
     "subject": "Solicitud de presupuesto",
@@ -206,7 +212,7 @@
     "template": "Hola:\n\nMe gustaría recibir un presupuesto para:\n\nTeclado (Charybdis / Dilemma):\nCantidad:\nOpciones a medida o distribuciones:\n\nNombre:\nEmpresa:\nNIF-IVA:\nPaís:\nDirección de entrega:\nPlazo:\n\nGracias,"
   },
   "faq": {
-    "title": "Preguntas.",
+    "title": "Preguntas",
     "items": {
       "payment": {
         "q": "¿Cómo paga mi empresa?",
@@ -249,7 +255,7 @@
   "features": {
     "description": "Características de hardware y firmware de los teclados {brand}.",
     "privacy": {
-      "title": "Privado desde el diseño.",
+      "title": "Privado desde el diseño",
       "intro": "Nada que instalar, nada en la nube, nada inalámbrico.",
       "items": {
         "noSoftware": {
@@ -275,7 +281,7 @@
       }
     },
     "customization": {
-      "title": "Lo que puedes personalizar.",
+      "title": "Lo que puedes personalizar",
       "intro": "Todo en Argos, desde tu navegador. Los ajustes se guardan en el teclado y funcionan en cualquier ordenador.",
       "items": {
         "keymap": {
@@ -301,16 +307,20 @@
       }
     },
     "included": {
-      "title": "Esto es todo lo que recibes.",
+      "title": "Esto es todo lo que recibes",
       "intro": "Hardware y firmware, hechos para durar.",
       "items": {
+        "madeInEu": {
+          "title": "Fabricado en la Unión Europea",
+          "text": "Diseñado y fabricado en los Países Bajos."
+        },
         "firmware": {
           "title": "Firmware completo",
           "text": "Desplazamiento por arrastre, macros, capas, DPI: todo incluido. Actualizaciones periódicas."
         },
         "warranty": {
           "title": "3 años de garantía",
-          "text": "Hecho a mano en los Países Bajos, UE. Cobertura total. Te respaldamos."
+          "text": "Cobertura total. Te respaldamos."
         },
         "materials": {
           "title": "Materiales que duran",
@@ -320,13 +330,9 @@
           "title": "Control de calidad riguroso",
           "text": "Varios puntos de control durante el montaje. Piezas de repuesto en cada caja."
         },
-        "guides": {
-          "title": "Guías que no dan nada por sabido",
-          "text": "Ilustradas, paso a paso: ajusta tu distribución con facilidad."
-        },
-        "futureProof": {
-          "title": "Espacio para actualizaciones",
-          "text": "RP2040, 16 MB de almacenamiento. Siguen llegando funciones nuevas, compatibles con versiones anteriores."
+        "longTermSupport": {
+          "title": "Soporte a largo plazo",
+          "text": "Varios años de actualizaciones de firmware incluidos."
         },
         "support": {
           "title": "Soporte de personas reales",
@@ -339,7 +345,7 @@
       }
     },
     "specs": {
-      "title": "Especificaciones técnicas.",
+      "title": "Especificaciones técnicas",
       "questions": "¿Alguna pregunta? Escríbenos a {email}.",
       "groups": {
         "physical": "Físico",

@@ -6,16 +6,16 @@ const { t } = useI18n()
 </script>
 
 <template>
-  <section id="faq" class="py-14">
-    <div class="wrap">
-      <h2 class="h-section mb-6">{{ t('faq.title') }}</h2>
-      <div class="border-t-2 border-base-content">
+  <section id="faq" class="py-16 md:py-20">
+    <div class="wrap grid grid-cols-1 gap-6 md:grid-cols-[1fr_2fr] md:gap-10">
+      <h2 class="h-section">{{ t('faq.title') }}</h2>
+      <div class="border-t border-base-content">
         <details v-for="item in faq" :key="item" class="group border-b border-base-300">
           <summary
-            class="flex cursor-pointer list-none items-center justify-between gap-4 py-4 font-semibold"
+            class="flex cursor-pointer list-none items-center justify-between gap-4 py-4 font-medium"
           >
             {{ t(`faq.items.${item}.q`) }}
-            <span class="text-xl leading-none text-primary group-open:rotate-45" aria-hidden="true"
+            <span class="text-xl leading-none transition-transform duration-150 group-open:rotate-45" aria-hidden="true"
               >+</span
             >
           </summary>

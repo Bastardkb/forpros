@@ -47,37 +47,37 @@
     "returns": "Les frais de retour sont à votre charge."
   },
   "trackball": {
-    "title": "Un trackball qui fait plus que pointer.",
+    "title": "Un trackball qui fait plus que pointer",
     "intro": "Changez de mode et le trackball devient l'outil dont votre logiciel a besoin. Partout ailleurs, c'est un pointeur normal.",
     "items": {
       "orbit": {
         "label": "Blender · Fusion 360 · CAD",
-        "title": "Faites pivoter et déplacez votre modèle.",
+        "title": "Faites pivoter et déplacez votre modèle",
         "text": "Roulez pour tourner la vue 3D, sans lever la main du clavier."
       },
       "scrub": {
         "label": "Premiere · DaVinci Resolve",
-        "title": "Parcourez la timeline.",
+        "title": "Parcourez la timeline",
         "text": "Roulez sur le côté pour avancer ou reculer dans votre montage."
       },
       "brush": {
         "label": "Photoshop",
-        "title": "Changez la taille du pinceau.",
+        "title": "Changez la taille du pinceau",
         "text": "Roulez pour agrandir ou réduire le pinceau, là où vous peignez."
       },
       "pan": {
         "label": "Figma",
-        "title": "Déplacez le canevas.",
+        "title": "Déplacez le canevas",
         "text": "Roulez dans n'importe quelle direction pour vous déplacer dans votre fichier."
       },
       "shortcuts": {
         "label": "Raccourcis",
-        "title": "Des raccourcis prêts à l'emploi.",
+        "title": "Des raccourcis prêts à l'emploi",
         "text": "Des menus radiaux déjà remplis avec les raccourcis de votre logiciel : les touches dont vous avez besoin sont à un geste."
       },
       "custom": {
         "label": "Tout logiciel",
-        "title": "À votre façon.",
+        "title": "À votre façon",
         "text": "Associez des touches aux mouvements du trackball : roulez d'un côté pour un raccourci, de l'autre pour le suivant. Tout se règle sur la même page web que vos touches."
       }
     }
@@ -85,33 +85,34 @@
   "benefits": {
     "imgWrists": "Poignets pliés sur le côté sur un clavier classique, à côté de poignets droits sur un clavier séparé",
     "imgMouse": "Bras tendu sur le côté vers une souris, à côté d'un trackball sous le pouce",
-    "title": "Conçu autour de vos mains, pas d'une machine à écrire.",
-    "intro": "Un clavier plat et une souris rapprochent vos mains et écartent votre bras sur le côté, toute la journée. Ce clavier les remet là où elles veulent être.",
+    "title": "Conçu autour de vos mains, pas d'une machine à écrire",
+    "intro": "Un clavier plat et une souris rapprochent vos mains et écartent votre bras sur le côté, toute la journée. Avec les années, cette tension peut mener à des troubles musculo-squelettiques (TMS). Ces claviers remettent vos mains là où elles veulent être.",
     "items": {
       "mouse": {
-        "title": "Souris intégrée.",
+        "title": "Souris intégrée",
         "text": "Un trackball est intégré directement au clavier. Fini de tendre le bras sur le côté des dizaines de fois par heure."
       },
       "split": {
-        "title": "Séparé, pour garder les épaules ouvertes.",
+        "title": "Séparé, pour garder les épaules ouvertes",
         "text": "Placez chaque moitié à la largeur des épaules. Vos mains ne se serrent plus devant votre poitrine."
       },
       "tented": {
-        "title": "Incliné, pour garder les poignets droits.",
+        "title": "Incliné, pour garder les poignets droits",
         "text": "Relevez les bords intérieurs et vos avant-bras n'ont plus à pivoter à plat. Les supports sont inclus et s'enlèvent quand vous voulez."
       },
       "custom": {
-        "title": "Entièrement personnalisable.",
+        "title": "Entièrement personnalisable",
         "text": "Modifiez la disposition pour placer chaque touche où vous le souhaitez, et ajoutez des macros pour les raccourcis que vous utilisez tous les jours."
       },
       "noInstall": {
-        "title": "Configuré en quelques clics. Rien à installer.",
+        "title": "Configuré en quelques clics. Rien à installer",
         "text": "Modifiez les touches dans une page web et les réglages sont enregistrés sur le clavier. Fonctionne aussi sur les ordinateurs d'entreprise verrouillés."
       }
-    }
+    },
+    "imgArgos": "Argos, la page web où vous réglez vos touches, avec la disposition d'un clavier séparé"
   },
   "details": {
-    "title": "Détails.",
+    "title": "Pour l'informatique et les achats",
     "items": {
       "invoice": {
         "title": "Facture et paiement",
@@ -140,10 +141,10 @@
     }
   },
   "reviews": {
-    "title": "Ce qu'en disent nos clients."
+    "title": "Ce qu'en disent nos clients"
   },
   "compare": {
-    "title": "Comparez les claviers.",
+    "title": "Comparez les claviers",
     "feature": "Caractéristique",
     "price": "Prix",
     "allFeatures": "Voir toutes les fonctionnalités",
@@ -168,6 +169,11 @@
         "dilemmaMax": "À côté de l'index et du majeur",
         "charybdis": "Sous le pouce droit"
       },
+      "adaptation": {
+        "label": "Période d'adaptation",
+        "dilemmaMax": "Environ 2 semaines",
+        "charybdis": "Environ un mois"
+      },
       "keys": {
         "label": "Touches",
         "dilemmaMax": "36",
@@ -191,11 +197,11 @@
     }
   },
   "about": {
-    "title": "Qui sommes-nous.",
+    "title": "Qui sommes-nous",
     "text": "Chaque clavier est fabriqué aux Pays-Bas par l'équipe derrière BKB. Nous concevons et vendons des claviers séparés depuis des années, et plus de 7 000 personnes les utilisent et s'entraident dans notre communauté."
   },
   "quote": {
-    "title": "Demander un devis.",
+    "title": "Demander un devis",
     "intro": "Pour plusieurs claviers ou des options sur mesure. Nous répondons sous 2 jours avec un devis et un lien de paiement. Payez par carte ou virement, la facture est établie pour vous.",
     "orEmail": "Copiez le modèle d'e-mail, complétez-le et envoyez-le à {email}.",
     "subject": "Demande de devis",
@@ -206,7 +212,7 @@
     "template": "Bonjour,\n\nJe souhaite recevoir un devis pour :\n\nClavier (Charybdis / Dilemma) :\nQuantité :\nOptions sur mesure ou dispositions :\n\nNom :\nEntreprise :\nNuméro de TVA :\nPays :\nAdresse de livraison :\nDélai :\n\nMerci,"
   },
   "faq": {
-    "title": "Questions.",
+    "title": "Questions",
     "items": {
       "payment": {
         "q": "Comment mon entreprise paie-t-elle ?",
@@ -249,7 +255,7 @@
   "features": {
     "description": "Fonctionnalités matérielles et logicielles des claviers {brand}.",
     "privacy": {
-      "title": "Confidentiel par conception.",
+      "title": "Confidentiel par conception",
       "intro": "Rien à installer, rien dans le cloud, rien sans fil.",
       "items": {
         "noSoftware": {
@@ -275,7 +281,7 @@
       }
     },
     "customization": {
-      "title": "Ce que vous pouvez personnaliser.",
+      "title": "Ce que vous pouvez personnaliser",
       "intro": "Tout se fait dans Argos, depuis votre navigateur. Les réglages sont enregistrés sur le clavier et fonctionnent sur n’importe quel ordinateur.",
       "items": {
         "keymap": {
@@ -301,16 +307,20 @@
       }
     },
     "included": {
-      "title": "Voici tout ce que vous obtenez.",
+      "title": "Voici tout ce que vous obtenez",
       "intro": "Matériel et firmware, conçus pour durer.",
       "items": {
+        "madeInEu": {
+          "title": "Fabriqué dans l’Union européenne",
+          "text": "Conçu et fabriqué aux Pays-Bas."
+        },
         "firmware": {
           "title": "Un firmware complet",
           "text": "Défilement par glissement, macros, couches, DPI : tout est inclus. Mises à jour régulières."
         },
         "warranty": {
           "title": "Garantie de 3 ans",
-          "text": "Fabriqué à la main aux Pays-Bas, UE. Entièrement couvert. On s’occupe de vous."
+          "text": "Entièrement couvert. On s’occupe de vous."
         },
         "materials": {
           "title": "Des matériaux qui durent",
@@ -320,13 +330,9 @@
           "title": "Contrôle qualité rigoureux",
           "text": "Plusieurs points de contrôle pendant l’assemblage. Pièces de rechange dans chaque boîte."
         },
-        "guides": {
-          "title": "Des guides qui ne présument rien",
-          "text": "Illustrés, étape par étape : modifiez votre disposition en toute simplicité."
-        },
-        "futureProof": {
-          "title": "De la place pour les mises à jour",
-          "text": "RP2040, 16 Mo de stockage. De nouvelles fonctionnalités arrivent régulièrement, rétrocompatibles."
+        "longTermSupport": {
+          "title": "Support à long terme",
+          "text": "Plusieurs années de mises à jour du firmware incluses."
         },
         "support": {
           "title": "Un vrai support humain",
@@ -339,7 +345,7 @@
       }
     },
     "specs": {
-      "title": "Caractéristiques techniques.",
+      "title": "Caractéristiques techniques",
       "questions": "Des questions ? Écrivez-nous à {email}.",
       "groups": {
         "physical": "Physique",

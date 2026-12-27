@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { watchEffect } from 'vue'
 import { useI18n } from 'vue-i18n'
+import argosImg from './assets/argos-keymap.webp'
 import AppFooter from './components/AppFooter.vue'
 import AppHeader from './components/AppHeader.vue'
 import { BRAND, SALES_EMAIL } from './content'
@@ -30,12 +31,12 @@ const sections = [
   {
     id: 'included',
     items: [
+      'madeInEu',
       'firmware',
       'warranty',
       'materials',
       'qa',
-      'guides',
-      'futureProof',
+      'longTermSupport',
       'support',
       'openSource',
     ],
@@ -76,46 +77,64 @@ const specs: { group: string; rows: [string, string?][] }[] = [
         v-for="(section, i) in sections"
         :id="section.id"
         :key="section.id"
-        class="py-14"
-        :class="{ 'border-t border-base-content/20': i > 0 }"
+        class="py-16 md:py-20"
+        :class="{ 'border-t border-base-content/20': i > 0, 'bg-base-200': i % 2 === 1 }"
       >
-        <div class="wrap">
-          <component :is="i === 0 ? 'h1' : 'h2'" class="h-section mb-4 max-w-[20ch]">
-            {{ t(`features.${section.id}.title`) }}
-          </component>
-          <p class="muted mb-8 max-w-[58ch]">
-            {{ t(`features.${section.id}.intro`) }}
-          </p>
-          <div class="grid grid-cols-1 border-t-2 border-base-content sm:grid-cols-2">
-            <div
-              v-for="item in section.items"
-              :key="item"
-              class="border-b border-base-300 py-5 sm:odd:pr-6 sm:even:pl-6 sm:last:odd:col-span-2"
-            >
-              <h3 class="h-item mb-1">{{ t(`features.${section.id}.items.${item}.title`) }}.</h3>
-              <p class="muted max-w-[58ch] text-[15px]">
-                {{ t(`features.${section.id}.items.${item}.text`) }}
-              </p>
+        <div class="wrap grid grid-cols-1 gap-8 md:grid-cols-[1fr_2fr] md:gap-10">
+          <div>
+            <component :is="i === 0 ? 'h1' : 'h2'" class="h-section mb-4">
+              {{ t(`features.${section.id}.title`) }}
+            </component>
+            <p class="muted max-w-[52ch]">
+              {{ t(`features.${section.id}.intro`) }}
+            </p>
+          </div>
+          <div class="self-start">
+            <img
+              v-if="section.id === 'customization'"
+              class="block h-auto w-full"
+              :src="argosImg"
+              width="1950"
+              height="765"
+              :alt="t('benefits.imgArgos')"
+              loading="lazy"
+            />
+            <!-- The last row has no line under it: one item on small screens, up to two from sm. -->
+            <div class="grid grid-cols-1 border-t border-base-content sm:grid-cols-2">
+              <div
+                v-for="item in section.items"
+                :key="item"
+                class="border-b border-base-content/15 py-5 last:border-b-0 last:pb-0 sm:nth-last-2:odd:border-b-0 sm:nth-last-2:odd:pb-0 sm:odd:pr-6 sm:even:pl-6 sm:last:odd:col-span-2"
+              >
+                <h3 class="h-item mb-1">{{ t(`features.${section.id}.items.${item}.title`) }}</h3>
+                <p class="muted max-w-[58ch] text-[15px]">
+                  {{ t(`features.${section.id}.items.${item}.text`) }}
+                </p>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="specs" class="border-t border-base-content/20 py-14">
+      <section id="specs" class="border-t border-base-content/20 bg-base-200 py-16 md:py-20">
         <div class="wrap">
-          <h2 class="h-section mb-8">{{ t('features.specs.title') }}</h2>
-          <p class="kicker mb-4">Charybdis</p>
-          <div class="grid grid-cols-1 gap-x-8 border-t-2 border-base-content sm:grid-cols-2">
-            <div v-for="spec in specs" :key="spec.group" class="border-b border-base-300 py-5">
+          <h2 class="h-section mb-4">{{ t('features.specs.title') }}</h2>
+          <p class="muted mb-8">Charybdis</p>
+          <div class="grid grid-cols-1 gap-x-8 border-t border-base-content sm:grid-cols-2">
+            <div
+              v-for="spec in specs"
+              :key="spec.group"
+              class="border-b border-base-content/15 py-5 last:border-b-0 last:pb-0 sm:nth-last-2:odd:border-b-0 sm:nth-last-2:odd:pb-0"
+            >
               <h3 class="h-item mb-2">
                 {{ t(`features.specs.groups.${spec.group}`) }}
               </h3>
               <dl class="text-[15px]">
                 <div v-for="[label, value] in spec.rows" :key="label" class="flex gap-3">
-                  <dt class="w-28 shrink-0 font-semibold">
+                  <dt class="w-28 muted shrink-0">
                     {{ t(`features.specs.labels.${label}`) }}
                   </dt>
-                  <dd class="muted">
+                  <dd>
                     {{ value ?? t(`features.specs.values.${label}`) }}
                   </dd>
                 </div>

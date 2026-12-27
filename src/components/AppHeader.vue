@@ -53,10 +53,10 @@ onBeforeUnmount(() => document.removeEventListener('keydown', onKeydown))
           href="https://bastardkb.com/"
           target="_blank"
           rel="noopener"
-          class="link-hover hidden text-[15px] font-semibold md:inline"
+          class="link-hover hidden text-[15px] font-medium md:inline"
           >{{ t('header.personal') }}</a
         >
-        <a href="/features/" class="link-hover hidden text-[15px] font-semibold md:inline">{{
+        <a href="/features/" class="link-hover hidden text-[15px] font-medium md:inline">{{
           t('header.features')
         }}</a>
         <LanguageSwitcher class="self-center" />
@@ -89,12 +89,12 @@ onBeforeUnmount(() => document.removeEventListener('keydown', onKeydown))
       class="absolute inset-x-0 top-full border-y border-base-300 bg-base-100 md:hidden"
     >
       <div class="wrap flex flex-col divide-y divide-base-300" @click="menuOpen = false">
-        <a href="/features/" class="link-hover py-4 font-semibold">{{ t('header.features') }}</a>
+        <a href="/features/" class="link-hover py-4 font-medium">{{ t('header.features') }}</a>
         <a
           href="https://bastardkb.com/"
           target="_blank"
           rel="noopener"
-          class="link-hover py-4 font-semibold"
+          class="link-hover py-4 font-medium"
           >{{ t('header.personal') }}</a
         >
       </div>

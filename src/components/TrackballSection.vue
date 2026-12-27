@@ -6,24 +6,25 @@ const { t } = useI18n()
 </script>
 
 <template>
-  <section id="trackball" class="border-t border-base-content/20 bg-base-200 py-14">
+  <section id="trackball" class="bg-base-200 py-16 md:py-20">
     <div class="wrap">
-      <h2 class="h-section mb-4 max-w-[20ch]">{{ t('trackball.title') }}</h2>
-      <p class="muted mb-8 max-w-[58ch]">
-        {{ t('trackball.intro') }}
-      </p>
+      <div class="mb-10 grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-10">
+        <h2 class="h-section max-w-[20ch]">{{ t('trackball.title') }}</h2>
+        <p class="muted max-w-[52ch] self-end">{{ t('trackball.intro') }}</p>
+      </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2">
-        <div
+      <!-- One line per program: where, what, how. -->
+      <ul class="border-t border-base-content">
+        <li
           v-for="m in trackballModes"
           :key="m"
-          class="border-b border-base-300 py-5 sm:odd:pr-6 sm:even:pl-6"
+          class="grid grid-cols-1 gap-x-8 gap-y-1 border-b border-base-content/15 py-4 md:grid-cols-[15rem_1fr_1.5fr] md:items-baseline"
         >
-          <p class="kicker mb-2">{{ t(`trackball.items.${m}.label`) }}</p>
-          <h3 class="h-item mb-1">{{ t(`trackball.items.${m}.title`) }}</h3>
+          <p class="muted text-[15px]">{{ t(`trackball.items.${m}.label`) }}</p>
+          <h3 class="h-item text-[15px] leading-6">{{ t(`trackball.items.${m}.title`) }}</h3>
           <p class="muted text-[15px]">{{ t(`trackball.items.${m}.text`) }}</p>
-        </div>
-      </div>
+        </li>
+      </ul>
     </div>
   </section>
 </template>

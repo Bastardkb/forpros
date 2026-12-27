@@ -47,37 +47,37 @@
     "returns": "Je betaalt zelf de retourzending."
   },
   "trackball": {
-    "title": "Een trackball die meer doet dan aanwijzen.",
+    "title": "Een trackball die meer doet dan aanwijzen",
     "intro": "Wissel van modus en de trackball wordt het gereedschap dat je programma nodig heeft. Overal elders is het een gewone aanwijzer.",
     "items": {
       "orbit": {
         "label": "Blender · Fusion 360 · CAD",
-        "title": "Draai en verschuif je model.",
+        "title": "Draai en verschuif je model",
         "text": "Rol om de 3D-weergave te draaien, zonder je hand van het toetsenbord te halen."
       },
       "scrub": {
         "label": "Premiere · DaVinci Resolve",
-        "title": "Scrub door de tijdlijn.",
+        "title": "Scrub door de tijdlijn",
         "text": "Rol opzij om door je montage te bewegen."
       },
       "brush": {
         "label": "Photoshop",
-        "title": "Verander de penseelgrootte.",
+        "title": "Verander de penseelgrootte",
         "text": "Rol om het penseel groter of kleiner te maken, precies waar je schildert."
       },
       "pan": {
         "label": "Figma",
-        "title": "Verschuif het canvas.",
+        "title": "Verschuif het canvas",
         "text": "Rol in elke richting om door je bestand te bewegen."
       },
       "shortcuts": {
         "label": "Sneltoetsen",
-        "title": "Sneltoetsen, klaar voor gebruik.",
+        "title": "Sneltoetsen, klaar voor gebruik",
         "text": "Radiale menu's staan al vol met de sneltoetsen voor je software, dus de toetsen die je nodig hebt zijn één beweging verwijderd."
       },
       "custom": {
         "label": "Elke software",
-        "title": "Maak het van jou.",
+        "title": "Maak het van jou",
         "text": "Koppel toetsen aan bewegingen van de trackball: rol de ene kant op voor een sneltoets, de andere kant op voor de volgende. Je stelt het in op dezelfde webpagina als je toetsen."
       }
     }
@@ -85,33 +85,34 @@
   "benefits": {
     "imgWrists": "Zijwaarts geknikte polsen op een gewoon toetsenbord, naast rechte polsen op een gesplitst toetsenbord",
     "imgMouse": "Opzij reiken naar een muis, naast een trackball onder de duim",
-    "title": "Gebouwd rond je handen, niet rond een typemachine.",
-    "intro": "Een plat toetsenbord en een muis trekken je handen naar elkaar toe en je arm opzij, de hele dag. Dit zet ze terug waar ze willen zijn.",
+    "title": "Gebouwd rond je handen, niet rond een typemachine",
+    "intro": "Een plat toetsenbord en een muis trekken je handen naar elkaar toe en je arm opzij, de hele dag. Na jaren kan die belasting tot RSI leiden. Deze toetsenborden zetten je handen terug waar ze willen zijn.",
     "items": {
       "mouse": {
-        "title": "Geïntegreerde muis.",
+        "title": "Geïntegreerde muis",
         "text": "Een trackball zit direct in het toetsenbord. Niet meer tientallen keren per uur opzij reiken."
       },
       "split": {
-        "title": "Gesplitst, zodat je schouders open blijven.",
+        "title": "Gesplitst, zodat je schouders open blijven",
         "text": "Zet elke helft op schouderbreedte. Je handen kruipen niet meer samen voor je borst."
       },
       "tented": {
-        "title": "Gekanteld, zodat je polsen recht blijven.",
+        "title": "Gekanteld, zodat je polsen recht blijven",
         "text": "Til de binnenranden op en je onderarmen hoeven niet meer plat te draaien. De steunen zijn inbegrepen en gaan eraf wanneer je wilt."
       },
       "custom": {
-        "title": "Volledig aan te passen.",
+        "title": "Volledig aan te passen",
         "text": "Pas de keymap aan om elke toets te zetten waar je wilt, en voeg macro's toe voor de sneltoetsen die je elke dag gebruikt."
       },
       "noInstall": {
-        "title": "Instellen met een paar klikken. Niets te installeren.",
+        "title": "Instellen met een paar klikken. Niets te installeren",
         "text": "Wijzig toetsen in een webpagina en de instellingen worden op het toetsenbord opgeslagen. Werkt ook op dichtgetimmerde bedrijfslaptops."
       }
-    }
+    },
+    "imgArgos": "Argos, de webpagina waar je je toetsen instelt, met de indeling van een gesplitst toetsenbord"
   },
   "details": {
-    "title": "Details.",
+    "title": "Voor IT en inkoop",
     "items": {
       "invoice": {
         "title": "Factuur en betaling",
@@ -140,10 +141,10 @@
     }
   },
   "reviews": {
-    "title": "Wat mensen zeggen."
+    "title": "Wat mensen zeggen"
   },
   "compare": {
-    "title": "Vergelijk de toetsenborden.",
+    "title": "Vergelijk de toetsenborden",
     "feature": "Kenmerk",
     "price": "Prijs",
     "allFeatures": "Bekijk alle functies",
@@ -168,6 +169,11 @@
         "dilemmaMax": "Naast je wijs- en middelvinger",
         "charybdis": "Onder je rechterduim"
       },
+      "adaptation": {
+        "label": "Gewenningsperiode",
+        "dilemmaMax": "Ongeveer 2 weken",
+        "charybdis": "Ongeveer een maand"
+      },
       "keys": {
         "label": "Toetsen",
         "dilemmaMax": "36",
@@ -191,11 +197,11 @@
     }
   },
   "about": {
-    "title": "Wie zit hierachter.",
+    "title": "Wie zit hierachter",
     "text": "Elk toetsenbord wordt in Nederland gebouwd door het team achter BKB. We ontwerpen en verkopen al jaren gesplitste toetsenborden, en meer dan 7.000 mensen gebruiken ze en helpen elkaar in onze community."
   },
   "quote": {
-    "title": "Vraag een offerte aan.",
+    "title": "Vraag een offerte aan",
     "intro": "Voor meerdere toetsenborden of opties op maat. We reageren binnen 2 dagen met een offerte en een betaallink. Betaal met kaart of bankoverschrijving, en de factuur wordt voor je gemaakt.",
     "orEmail": "Kopieer de e-mailtemplate, vul hem in en stuur hem naar {email}.",
     "subject": "Offerteaanvraag",
@@ -206,7 +212,7 @@
     "template": "Hallo,\n\nIk ontvang graag een offerte voor:\n\nToetsenbord (Charybdis / Dilemma):\nAantal:\nOpties op maat of indelingen:\n\nNaam:\nBedrijf:\nBtw-nummer:\nLand:\nAfleveradres:\nDeadline:\n\nBedankt,"
   },
   "faq": {
-    "title": "Vragen.",
+    "title": "Vragen",
     "items": {
       "payment": {
         "q": "Hoe betaalt mijn bedrijf?",
@@ -249,7 +255,7 @@
   "features": {
     "description": "Hardware- en firmwarefuncties van {brand}-toetsenborden.",
     "privacy": {
-      "title": "Privacy by design.",
+      "title": "Privacy by design",
       "intro": "Niets te installeren, niets in de cloud, niets draadloos.",
       "items": {
         "noSoftware": {
@@ -275,7 +281,7 @@
       }
     },
     "customization": {
-      "title": "Wat je kunt aanpassen.",
+      "title": "Wat je kunt aanpassen",
       "intro": "Alles in Argos, vanuit je browser. Instellingen worden op het toetsenbord opgeslagen en werken op elke computer.",
       "items": {
         "keymap": {
@@ -301,16 +307,20 @@
       }
     },
     "included": {
-      "title": "Dit krijg je allemaal.",
+      "title": "Dit krijg je allemaal",
       "intro": "Hardware en firmware, gebouwd om lang mee te gaan.",
       "items": {
+        "madeInEu": {
+          "title": "Gemaakt in de Europese Unie",
+          "text": "Ontworpen en gebouwd in Nederland."
+        },
         "firmware": {
           "title": "Complete firmware",
           "text": "Drag-scroll, macro’s, lagen, DPI: alles inbegrepen. Regelmatige updates."
         },
         "warranty": {
           "title": "3 jaar garantie",
-          "text": "Met de hand gebouwd in Nederland, EU. Volledig gedekt. Wij staan achter je."
+          "text": "Volledig gedekt. Wij staan achter je."
         },
         "materials": {
           "title": "Materialen die lang meegaan",
@@ -320,13 +330,9 @@
           "title": "Grondige kwaliteitscontrole",
           "text": "Meerdere controlepunten tijdens de assemblage. Reserveonderdelen in elke doos."
         },
-        "guides": {
-          "title": "Handleidingen die niets veronderstellen",
-          "text": "Geïllustreerd, stap voor stap: pas je keymap eenvoudig aan."
-        },
-        "futureProof": {
-          "title": "Ruimte voor updates",
-          "text": "RP2040, 16 MB opslag. Er komen steeds nieuwe functies bij, achterwaarts compatibel."
+        "longTermSupport": {
+          "title": "Langdurige ondersteuning",
+          "text": "Meerdere jaren firmware-updates inbegrepen."
         },
         "support": {
           "title": "Ondersteuning door echte mensen",
@@ -339,7 +345,7 @@
       }
     },
     "specs": {
-      "title": "Technische specificaties.",
+      "title": "Technische specificaties",
       "questions": "Vragen? Mail ons op {email}.",
       "groups": {
         "physical": "Fysiek",

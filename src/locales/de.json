@@ -47,37 +47,37 @@
     "returns": "Die Kosten für den Rückversand tragen Sie."
   },
   "trackball": {
-    "title": "Ein Trackball, der mehr kann als zeigen.",
+    "title": "Ein Trackball, der mehr kann als zeigen",
     "intro": "Wechseln Sie den Modus, und der Trackball wird zum Werkzeug für Ihr Programm. Überall sonst ist er ein normaler Zeiger.",
     "items": {
       "orbit": {
         "label": "Blender · Fusion 360 · CAD",
-        "title": "Modell drehen und verschieben.",
+        "title": "Modell drehen und verschieben",
         "text": "Rollen Sie, um die 3D-Ansicht zu drehen, ohne die Hand von der Tastatur zu nehmen."
       },
       "scrub": {
         "label": "Premiere · DaVinci Resolve",
-        "title": "Durch die Timeline scrubben.",
+        "title": "Durch die Timeline scrubben",
         "text": "Rollen Sie seitwärts, um sich durch Ihren Schnitt zu bewegen."
       },
       "brush": {
         "label": "Photoshop",
-        "title": "Pinselgröße ändern.",
+        "title": "Pinselgröße ändern",
         "text": "Rollen Sie, um den Pinsel größer oder kleiner zu machen, direkt beim Malen."
       },
       "pan": {
         "label": "Figma",
-        "title": "Arbeitsfläche verschieben.",
+        "title": "Arbeitsfläche verschieben",
         "text": "Rollen Sie in jede Richtung, um sich durch Ihre Datei zu bewegen."
       },
       "shortcuts": {
         "label": "App-Shortcuts",
-        "title": "Shortcuts, sofort einsatzbereit.",
+        "title": "Shortcuts, sofort einsatzbereit",
         "text": "Radialmenüs sind schon mit den Shortcuts für Ihre Software belegt. Die Tasten, die Sie brauchen, sind nur eine Bewegung entfernt."
       },
       "custom": {
         "label": "Jede Software",
-        "title": "Ganz nach Ihren Wünschen.",
+        "title": "Ganz nach Ihren Wünschen",
         "text": "Legen Sie Tasten auf Trackball-Bewegungen: in eine Richtung rollen für einen Shortcut, in eine andere für den nächsten. Eingerichtet wird das auf derselben Webseite wie Ihre Tasten."
       }
     }
@@ -85,33 +85,34 @@
   "benefits": {
     "imgWrists": "Seitlich abgeknickte Handgelenke auf einer normalen Tastatur, daneben gerade Handgelenke auf einer geteilten Tastatur",
     "imgMouse": "Seitliches Greifen nach der Maus, daneben ein Trackball unter dem Daumen",
-    "title": "Für Ihre Hände gebaut, nicht für eine Schreibmaschine.",
-    "intro": "Eine flache Tastatur und eine Maus ziehen Ihre Hände zusammen und Ihren Arm zur Seite, den ganzen Tag. Das bringt sie dorthin zurück, wo sie hingehören.",
+    "title": "Für Ihre Hände gebaut, nicht für eine Schreibmaschine",
+    "intro": "Eine flache Tastatur und eine Maus ziehen Ihre Hände zusammen und Ihren Arm zur Seite, den ganzen Tag. Über die Jahre kann diese Belastung zu RSI führen. Diese Tastaturen bringen Ihre Hände dorthin zurück, wo sie hingehören.",
     "items": {
       "mouse": {
-        "title": "Integrierte Maus.",
+        "title": "Integrierte Maus",
         "text": "Ein Trackball sitzt direkt in der Tastatur. Kein seitliches Greifen mehr, dutzende Male pro Stunde."
       },
       "split": {
-        "title": "Geteilt, damit Ihre Schultern offen bleiben.",
+        "title": "Geteilt, damit Ihre Schultern offen bleiben",
         "text": "Stellen Sie jede Hälfte auf Schulterbreite. Ihre Hände drängen sich nicht mehr vor der Brust zusammen."
       },
       "tented": {
-        "title": "Angewinkelt, damit Ihre Handgelenke gerade bleiben.",
+        "title": "Angewinkelt, damit Ihre Handgelenke gerade bleiben",
         "text": "Heben Sie die Innenkanten an, und Ihre Unterarme müssen sich nicht mehr flach verdrehen. Die Füße sind inklusive und lassen sich jederzeit abnehmen."
       },
       "custom": {
-        "title": "Umfassend anpassbar.",
+        "title": "Umfassend anpassbar",
         "text": "Ändern Sie die Tastenbelegung, um jede Taste dorthin zu legen, wo Sie sie wollen, und fügen Sie Makros für Ihre täglichen Tastenkürzel hinzu."
       },
       "noInstall": {
-        "title": "Mit ein paar Klicks eingerichtet. Nichts zu installieren.",
+        "title": "Mit ein paar Klicks eingerichtet. Nichts zu installieren",
         "text": "Ändern Sie Tasten auf einer Webseite, die Einstellungen werden auf der Tastatur gespeichert. Funktioniert auch auf abgesicherten Firmenlaptops."
       }
-    }
+    },
+    "imgArgos": "Argos, die Webseite zum Einrichten Ihrer Tasten, mit dem Layout einer geteilten Tastatur"
   },
   "details": {
-    "title": "Details.",
+    "title": "Für IT und Einkauf",
     "items": {
       "invoice": {
         "title": "Rechnung und Zahlung",
@@ -140,10 +141,10 @@
     }
   },
   "reviews": {
-    "title": "Was andere sagen."
+    "title": "Was andere sagen"
   },
   "compare": {
-    "title": "Die Tastaturen im Vergleich.",
+    "title": "Die Tastaturen im Vergleich",
     "feature": "Merkmal",
     "price": "Preis",
     "allFeatures": "Alle Funktionen ansehen",
@@ -168,6 +169,11 @@
         "dilemmaMax": "Neben Zeige- und Mittelfinger",
         "charybdis": "Unter dem rechten Daumen"
       },
+      "adaptation": {
+        "label": "Eingewöhnungszeit",
+        "dilemmaMax": "Etwa 2 Wochen",
+        "charybdis": "Etwa einen Monat"
+      },
       "keys": {
         "label": "Tasten",
         "dilemmaMax": "36",
@@ -191,11 +197,11 @@
     }
   },
   "about": {
-    "title": "Wer dahintersteht.",
+    "title": "Wer dahintersteht",
     "text": "Jede Tastatur wird in den Niederlanden vom Team hinter BKB gebaut. Wir entwickeln und verkaufen seit Jahren geteilte Tastaturen, und mehr als 7.000 Menschen nutzen sie und helfen sich gegenseitig in unserer Community."
   },
   "quote": {
-    "title": "Angebot anfordern.",
+    "title": "Angebot anfordern",
     "intro": "Für mehrere Tastaturen oder individuelle Optionen. Wir antworten innerhalb von 2 Tagen mit einem Angebot und einem Zahlungslink. Zahlen Sie per Karte oder Überweisung, die Rechnung wird für Sie erstellt.",
     "orEmail": "Kopieren Sie die E-Mail-Vorlage, füllen Sie sie aus und senden Sie sie an {email}.",
     "subject": "Angebotsanfrage",
@@ -206,7 +212,7 @@
     "template": "Guten Tag,\n\nich bitte um ein Angebot für:\n\nTastatur (Charybdis / Dilemma):\nAnzahl:\nIndividuelle Optionen oder Layouts:\n\nName:\nFirma:\nUSt-IdNr.:\nLand:\nLieferadresse:\nTermin:\n\nVielen Dank,"
   },
   "faq": {
-    "title": "Fragen.",
+    "title": "Fragen",
     "items": {
       "payment": {
         "q": "Wie bezahlt mein Unternehmen?",
@@ -249,7 +255,7 @@
   "features": {
     "description": "Hardware- und Firmware-Funktionen der {brand}-Tastaturen.",
     "privacy": {
-      "title": "Privatsphäre ab Werk.",
+      "title": "Privatsphäre ab Werk",
       "intro": "Nichts zu installieren, nichts in der Cloud, nichts kabellos.",
       "items": {
         "noSoftware": {
@@ -275,7 +281,7 @@
       }
     },
     "customization": {
-      "title": "Was Sie anpassen können.",
+      "title": "Was Sie anpassen können",
       "intro": "Alles in Argos, direkt im Browser. Die Einstellungen werden auf der Tastatur gespeichert und funktionieren an jedem Computer.",
       "items": {
         "keymap": {
@@ -301,16 +307,20 @@
       }
     },
     "included": {
-      "title": "Das alles bekommen Sie.",
+      "title": "Das alles bekommen Sie",
       "intro": "Hardware und Firmware, gebaut für die Dauer.",
       "items": {
+        "madeInEu": {
+          "title": "Hergestellt in der Europäischen Union",
+          "text": "In den Niederlanden entwickelt und gebaut."
+        },
         "firmware": {
           "title": "Vollständige Firmware",
           "text": "Drag-Scroll, Makros, Ebenen, DPI: alles inklusive. Regelmäßige Updates."
         },
         "warranty": {
           "title": "3 Jahre Garantie",
-          "text": "Handgefertigt in den Niederlanden, EU. Voll abgedeckt. Wir lassen Sie nicht im Stich."
+          "text": "Voll abgedeckt. Wir lassen Sie nicht im Stich."
         },
         "materials": {
           "title": "Materialien, die halten",
@@ -320,13 +330,9 @@
           "title": "Strenge Qualitätskontrolle",
           "text": "Mehrere Prüfpunkte während der Montage. Ersatzteile in jeder Box."
         },
-        "guides": {
-          "title": "Anleitungen ohne Vorwissen",
-          "text": "Bebildert, Schritt für Schritt: Tastenbelegung mühelos anpassen."
-        },
-        "futureProof": {
-          "title": "Platz für Updates",
-          "text": "RP2040, 16 MB Speicher. Neue Funktionen kommen laufend hinzu, abwärtskompatibel."
+        "longTermSupport": {
+          "title": "Langfristiger Support",
+          "text": "Firmware-Updates für mehrere Jahre inklusive."
         },
         "support": {
           "title": "Support von echten Menschen",
@@ -339,7 +345,7 @@
       }
     },
     "specs": {
-      "title": "Technische Daten.",
+      "title": "Technische Daten",
       "questions": "Noch Fragen? Schreiben Sie uns an {email}.",
       "groups": {
         "physical": "Bauweise",
