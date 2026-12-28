@@ -68,7 +68,7 @@ watchEffect(() => {
 @reference '../style.css';
 
 .legal h2 {
-  @apply mt-10 mb-3 font-display text-xl leading-[1.15] font-black tracking-[-0.02em];
+  @apply mt-10 mb-3 font-display text-xl leading-[1.15] font-semibold;
 }
 .legal p {
   @apply mt-3;

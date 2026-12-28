@@ -11,7 +11,10 @@
     "comingSoon": "Demnächst verfügbar"
   },
   "header": {
-    "tagline": "Ergonomische Tastaturen für Profis, die den ganzen Tag tippen"
+    "tagline": "Ergonomische Tastaturen für Profis",
+    "personal": "Private Nutzung",
+    "menu": "Menü",
+    "features": "Funktionen"
   },
   "hero": {
     "title": "Ergonomische Tastaturen mit integriertem Trackball."
@@ -23,7 +26,7 @@
     "requestQuote": "Angebot anfordern",
     "dilemmaMax": {
       "description": "Flache, niedrige Tasten, die sich fast wie ein Laptop anfühlen, damit der Umstieg leichtfällt. Ein Trackball sitzt direkt neben Zeige- und Mittelfinger.",
-      "spec": "Kabelgebunden USB-C · 36 Tasten · Tenting-Füße inklusive · RGB pro Taste",
+      "spec": "Kabelgebunden USB-C · 36 Tasten · Tenting-Füße inklusive · Transporttasche · RGB pro Taste",
       "alt": "Geteilte Tastatur Dilemma mit rotem Trackball auf der rechten Hälfte"
     },
     "charybdis": {
@@ -44,37 +47,37 @@
     "returns": "Die Kosten für den Rückversand tragen Sie."
   },
   "trackball": {
-    "title": "Ein Trackball, der mehr kann als zeigen.",
+    "title": "Ein Trackball, der mehr kann als zeigen",
     "intro": "Wechseln Sie den Modus, und der Trackball wird zum Werkzeug für Ihr Programm. Überall sonst ist er ein normaler Zeiger.",
     "items": {
       "orbit": {
         "label": "Blender · Fusion 360 · CAD",
-        "title": "Modell drehen und verschieben.",
+        "title": "Modell drehen und verschieben",
         "text": "Rollen Sie, um die 3D-Ansicht zu drehen, ohne die Hand von der Tastatur zu nehmen."
       },
       "scrub": {
         "label": "Premiere · DaVinci Resolve",
-        "title": "Durch die Timeline scrubben.",
+        "title": "Durch die Timeline scrubben",
         "text": "Rollen Sie seitwärts, um sich durch Ihren Schnitt zu bewegen."
       },
       "brush": {
         "label": "Photoshop",
-        "title": "Pinselgröße ändern.",
+        "title": "Pinselgröße ändern",
         "text": "Rollen Sie, um den Pinsel größer oder kleiner zu machen, direkt beim Malen."
       },
       "pan": {
         "label": "Figma",
-        "title": "Arbeitsfläche verschieben.",
+        "title": "Arbeitsfläche verschieben",
         "text": "Rollen Sie in jede Richtung, um sich durch Ihre Datei zu bewegen."
       },
       "shortcuts": {
         "label": "App-Shortcuts",
-        "title": "Shortcuts, sofort einsatzbereit.",
+        "title": "Shortcuts, sofort einsatzbereit",
         "text": "Radialmenüs sind schon mit den Shortcuts für Ihre Software belegt. Die Tasten, die Sie brauchen, sind nur eine Bewegung entfernt."
       },
       "custom": {
         "label": "Jede Software",
-        "title": "Ganz nach Ihren Wünschen.",
+        "title": "Ganz nach Ihren Wünschen",
         "text": "Legen Sie Tasten auf Trackball-Bewegungen: in eine Richtung rollen für einen Shortcut, in eine andere für den nächsten. Eingerichtet wird das auf derselben Webseite wie Ihre Tasten."
       }
     }
@@ -82,33 +85,34 @@
   "benefits": {
     "imgWrists": "Seitlich abgeknickte Handgelenke auf einer normalen Tastatur, daneben gerade Handgelenke auf einer geteilten Tastatur",
     "imgMouse": "Seitliches Greifen nach der Maus, daneben ein Trackball unter dem Daumen",
-    "title": "Für Ihre Hände gebaut, nicht für eine Schreibmaschine.",
-    "intro": "Eine flache Tastatur und eine Maus ziehen Ihre Hände zusammen und Ihren Arm zur Seite, den ganzen Tag. Das bringt sie dorthin zurück, wo sie hingehören.",
+    "title": "Für Ihre Hände gebaut, nicht für eine Schreibmaschine",
+    "intro": "Eine flache Tastatur und eine Maus ziehen Ihre Hände zusammen und Ihren Arm zur Seite, den ganzen Tag. Über die Jahre kann diese Belastung zu RSI führen. Diese Tastaturen bringen Ihre Hände dorthin zurück, wo sie hingehören.",
     "items": {
       "mouse": {
-        "title": "Integrierte Maus.",
+        "title": "Integrierte Maus",
         "text": "Ein Trackball sitzt direkt in der Tastatur. Kein seitliches Greifen mehr, dutzende Male pro Stunde."
       },
       "split": {
-        "title": "Geteilt, damit Ihre Schultern offen bleiben.",
+        "title": "Geteilt, damit Ihre Schultern offen bleiben",
         "text": "Stellen Sie jede Hälfte auf Schulterbreite. Ihre Hände drängen sich nicht mehr vor der Brust zusammen."
       },
       "tented": {
-        "title": "Angewinkelt, damit Ihre Handgelenke gerade bleiben.",
+        "title": "Angewinkelt, damit Ihre Handgelenke gerade bleiben",
         "text": "Heben Sie die Innenkanten an, und Ihre Unterarme müssen sich nicht mehr flach verdrehen. Die Füße sind inklusive und lassen sich jederzeit abnehmen."
       },
       "custom": {
-        "title": "Umfassend anpassbar.",
+        "title": "Umfassend anpassbar",
         "text": "Ändern Sie die Tastenbelegung, um jede Taste dorthin zu legen, wo Sie sie wollen, und fügen Sie Makros für Ihre täglichen Tastenkürzel hinzu."
       },
       "noInstall": {
-        "title": "Mit ein paar Klicks eingerichtet. Nichts zu installieren.",
+        "title": "Mit ein paar Klicks eingerichtet. Nichts zu installieren",
         "text": "Ändern Sie Tasten auf einer Webseite, die Einstellungen werden auf der Tastatur gespeichert. Funktioniert auch auf abgesicherten Firmenlaptops."
       }
-    }
+    },
+    "imgArgos": "Argos, die Webseite zum Einrichten Ihrer Tasten, mit dem Layout einer geteilten Tastatur"
   },
   "details": {
-    "title": "Details",
+    "title": "Für IT und Einkauf",
     "items": {
       "invoice": {
         "title": "Rechnung und Zahlung",
@@ -137,16 +141,17 @@
     }
   },
   "reviews": {
-    "title": "Was andere sagen."
+    "title": "Was andere sagen"
   },
   "compare": {
-    "title": "Die Tastaturen im Vergleich.",
+    "title": "Die Tastaturen im Vergleich",
     "feature": "Merkmal",
     "price": "Preis",
+    "allFeatures": "Alle Funktionen ansehen",
     "rows": {
       "bestFor": {
         "label": "Ideal für",
-        "dilemmaMax": "Ihre erste geteilte Tastatur",
+        "dilemmaMax": "Ein leichter Umstieg vom Laptop",
         "charybdis": "Das komplette ergonomische Setup"
       },
       "keyShape": {
@@ -163,6 +168,11 @@
         "label": "Trackball",
         "dilemmaMax": "Neben Zeige- und Mittelfinger",
         "charybdis": "Unter dem rechten Daumen"
+      },
+      "adaptation": {
+        "label": "Eingewöhnungszeit",
+        "dilemmaMax": "Etwa 2 Wochen",
+        "charybdis": "Etwa einen Monat"
       },
       "keys": {
         "label": "Tasten",
@@ -187,13 +197,13 @@
     }
   },
   "about": {
-    "title": "Wer dahintersteht.",
-    "text": "Jede Tastatur wird in den Niederlanden vom Team hinter BKB gebaut. Wir entwickeln und verkaufen seit Jahren geteilte Tastaturen, und mehr als 5.000 Menschen nutzen sie und helfen sich gegenseitig in unserer Community."
+    "title": "Wer dahintersteht",
+    "text": "Jede Tastatur wird in den Niederlanden vom Team hinter BKB gebaut. Wir entwickeln und verkaufen seit Jahren geteilte Tastaturen, und mehr als 7.000 Menschen nutzen sie und helfen sich gegenseitig in unserer Community."
   },
   "quote": {
-    "title": "Angebot anfordern.",
+    "title": "Angebot anfordern",
     "intro": "Für mehrere Tastaturen oder individuelle Optionen. Wir antworten innerhalb von 2 Tagen mit einem Angebot und einem Zahlungslink. Zahlen Sie per Karte oder Überweisung, die Rechnung wird für Sie erstellt.",
-    "orEmail": "Kopieren Sie die Vorlage unten, füllen Sie sie aus und senden Sie sie an {email}.",
+    "orEmail": "Kopieren Sie die E-Mail-Vorlage, füllen Sie sie aus und senden Sie sie an {email}.",
     "subject": "Angebotsanfrage",
     "templateTitle": "E-Mail-Vorlage",
     "copy": "Vorlage kopieren",
@@ -202,7 +212,7 @@
     "template": "Guten Tag,\n\nich bitte um ein Angebot für:\n\nTastatur (Charybdis / Dilemma):\nAnzahl:\nIndividuelle Optionen oder Layouts:\n\nName:\nFirma:\nUSt-IdNr.:\nLand:\nLieferadresse:\nTermin:\n\nVielen Dank,"
   },
   "faq": {
-    "title": "Fragen.",
+    "title": "Fragen",
     "items": {
       "payment": {
         "q": "Wie bezahlt mein Unternehmen?",
@@ -239,6 +249,141 @@
       "volume": {
         "q": "Bieten Sie Großbestellungen an?",
         "a": "Ja. Fordern Sie ein Angebot mit der Anzahl der Tastaturen und eventuellen individuellen Optionen an, und wir antworten innerhalb von 2 Tagen."
+      }
+    }
+  },
+  "features": {
+    "description": "Hardware- und Firmware-Funktionen der {brand}-Tastaturen.",
+    "privacy": {
+      "title": "Privatsphäre ab Werk",
+      "intro": "Nichts zu installieren, nichts in der Cloud, nichts kabellos.",
+      "items": {
+        "noSoftware": {
+          "title": "Keine Software nötig",
+          "text": "Der Computer erkennt eine normale Tastatur und Maus. Keine Treiber, kein Konto, nichts zu installieren."
+        },
+        "onKeyboard": {
+          "title": "Alles liegt auf der Tastatur",
+          "text": "Ihre Tastenbelegung und Einstellungen werden auf der Tastatur selbst gespeichert, nicht in der Cloud oder auf dem Computer."
+        },
+        "openSource": {
+          "title": "Prüfbarer Open-Source-Code",
+          "text": "Der Quellcode der Firmware ist öffentlich, sodass Ihre IT-Abteilung genau prüfen kann, was auf der Tastatur läuft."
+        },
+        "localTool": {
+          "title": "Konfigurationstool, das lokal läuft",
+          "text": "Argos ist eine Web-App, die in Ihrem Browser läuft und sich auf Ihrem eigenen Rechner oder in Ihrem Netzwerk betreiben lässt."
+        },
+        "noBluetooth": {
+          "title": "Kein Bluetooth",
+          "text": "Nur kabelgebunden über USB-C. Nichts wird drahtlos gesendet, und sie funktioniert auch dort, wo Bluetooth deaktiviert ist."
+        }
+      }
+    },
+    "customization": {
+      "title": "Was Sie anpassen können",
+      "intro": "Alles in Argos, direkt im Browser. Die Einstellungen werden auf der Tastatur gespeichert und funktionieren an jedem Computer.",
+      "items": {
+        "keymap": {
+          "title": "Tastenbelegung",
+          "text": "Legen Sie jede Taste dorthin, wo Sie sie wollen. Änderungen wirken sofort und werden auf Ihrer Tastatur gespeichert: Sie funktionieren überall, ganz ohne Kompilieren."
+        },
+        "layers": {
+          "title": "Ebenen",
+          "text": "Drücken Sie eine Ebenentaste, und die gesamte Tastenbelegung wechselt, so wie die Umschalttaste zu Großbuchstaben wechselt. Bis zu 8 Ebenen, jede frei konfigurierbar."
+        },
+        "pointer": {
+          "title": "Zeigermodi und DPI",
+          "text": "Stellen Sie die Zeiger-DPI und eine Präzisions-DPI ein. Halten Sie eine Modustaste gedrückt, um zu ändern, was der Trackball tut: Präzision, Drag-Scroll, Pfeiltasten, Zoom, Lautstärke, Tab-Wechsel, Rückgängig/Wiederholen oder vier eigene Tasten. Jeder Modus hat seine eigene DPI."
+        },
+        "macros": {
+          "title": "Makros",
+          "text": "Erstellen Sie beliebige Kombinationen aus Text, Tasten und Pausen, für die Tastenkürzel, die Sie täglich nutzen."
+        },
+        "languages": {
+          "title": "Unterstützung für mehrere Sprachen",
+          "text": "Sie nutzen QWERTZ, AZERTY oder ein anderes Landeslayout? Stellen Sie es direkt in der Oberfläche um. Wählen Sie dieselbe Sprache in Ihrem Betriebssystem, und die Belegung funktioniert ohne weitere Änderungen."
+        }
+      }
+    },
+    "included": {
+      "title": "Das alles bekommen Sie",
+      "intro": "Hardware und Firmware, gebaut für die Dauer.",
+      "items": {
+        "madeInEu": {
+          "title": "Hergestellt in der Europäischen Union",
+          "text": "In den Niederlanden entwickelt und gebaut."
+        },
+        "firmware": {
+          "title": "Vollständige Firmware",
+          "text": "Drag-Scroll, Makros, Ebenen, DPI: alles inklusive. Regelmäßige Updates."
+        },
+        "warranty": {
+          "title": "3 Jahre Garantie",
+          "text": "Voll abgedeckt. Wir lassen Sie nicht im Stich."
+        },
+        "materials": {
+          "title": "Materialien, die halten",
+          "text": "Prusament PLA, eigene Platinen, ausgewählte Hardware."
+        },
+        "qa": {
+          "title": "Strenge Qualitätskontrolle",
+          "text": "Mehrere Prüfpunkte während der Montage. Ersatzteile in jeder Box."
+        },
+        "longTermSupport": {
+          "title": "Langfristiger Support",
+          "text": "Firmware-Updates für mehrere Jahre inklusive."
+        },
+        "support": {
+          "title": "Support von echten Menschen",
+          "text": "Per E-Mail. Keine Bots, keine KI, nur Menschen, die die Tastatur kennen."
+        },
+        "openSource": {
+          "title": "Open Source",
+          "text": "3D-Modelle, Platinenschaltpläne, Stücklisten und Firmware sind öffentlich. Leicht zu reparieren, kein Lock-in."
+        }
+      }
+    },
+    "specs": {
+      "title": "Technische Daten",
+      "questions": "Noch Fragen? Schreiben Sie uns an {email}.",
+      "groups": {
+        "physical": "Bauweise",
+        "electronics": "Elektronik",
+        "trackball": "Trackball",
+        "compatibility": "Kompatibilität",
+        "box": "Lieferumfang",
+        "support": "Support"
+      },
+      "labels": {
+        "material": "Material",
+        "tenting": "Neigung",
+        "keys": "Tasten",
+        "mcu": "MCU",
+        "memory": "Speicher",
+        "connectivity": "Anschlüsse",
+        "position": "Position",
+        "dpi": "DPI",
+        "features": "Funktionen",
+        "switches": "Switches",
+        "keycaps": "Keycaps",
+        "os": "OS",
+        "prebuilt": "Vormontiert",
+        "warranty": "Garantie",
+        "support": "Support",
+        "origin": "Herkunft"
+      },
+      "values": {
+        "tenting": "30 Grad, inklusive, verstellbar",
+        "memory": "16 MB Flash",
+        "position": "Rechter Daumen (links optional)",
+        "dpi": "400-3600, per Firmware einstellbar",
+        "features": "Links- und Rechtsklick, Scrollen, Präzisionsbewegung",
+        "switches": "MX-Format (Cherry, Gateron, Kailh…)",
+        "prebuilt": "Montierte Tastatur, Keycaps, Neigungsfüße, Kabel, Ersatz-Switches und -Hardware",
+        "warranty": "3 Jahre",
+        "support": "E-Mail",
+        "origin": "Dordrecht, Niederlande"
       }
     }
   },

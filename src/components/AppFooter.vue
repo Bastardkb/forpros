@@ -7,10 +7,10 @@ const { t } = useI18n()
 </script>
 
 <template>
-  <footer class="border-t-[3px] border-base-content pt-8 pb-10 text-sm">
+  <footer class="border-t border-base-content pt-8 pb-10 text-sm">
     <div class="wrap space-y-3">
       <p>
-        <strong class="font-display font-black">{{ BRAND }}</strong>
+        <strong class="font-display font-semibold">{{ BRAND }}</strong>
         <span class="muted ml-1">{{ t('footer.operatedBy', { operator: company.operator }) }}</span>
       </p>
       <p class="muted">
