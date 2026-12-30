@@ -19,12 +19,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 24
-          cache: npm
-      - run: npm ci
-      - run: npm run build
+      # The site only redirects to bastardkb.com. GitHub Pages has no server-side
+      # redirects, so the same page is served at every old URL, and as the 404 page.
+      # To bring the Vue site back, replace this step with setup-node, npm ci, npm run build.
+      - name: Assemble redirect pages
+        run: |
+          mkdir dist
+          cp redirect/index.html dist/index.html
+          cp redirect/index.html dist/404.html
+          for page in features privacy returns terms; do
+            mkdir "dist/$page"
+            cp redirect/index.html "dist/$page/index.html"
+          done
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
